@@ -1,0 +1,4661 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-01",
+ "timezone": "Asia/Shanghai",
+ "entries": [
+  {
+   "id": "107805245",
+   "name": "好吃的香芋蒸排骨😋",
+   "url": "https://www.xiachufang.com/recipe/107805245/",
+   "author": "阿敏很爱吃",
+   "score": null,
+   "made": 0,
+   "desc": "广式家常蒸菜！排骨嫩滑，香芋吸饱肉汁，粉糯绵密，不用爆炒，健康又省事，全家都爱吃😋😋",
+   "ingredients": [
+    {
+     "name": "排骨",
+     "amount": "400克"
+    },
+    {
+     "name": "芋头",
+     "amount": "半个"
+    }
+   ],
+   "stepCount": 7,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 7
+   },
+   "image": {
+    "local": "images/2026-12-01/107805245.jpg",
+    "source": "https://i2.chuimg.com/140f9222af7c4cbda394a12b08e1a232_1920w_2560h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "排骨剁小块，加一勺面粉和盐抓洗，泡10分钟泡出血水，再用清水冲洗干净，充分沥干不要焯水",
+     "image": {
+      "local": "images/2026-12-01/steps/107805245-1.jpg",
+      "source": "https://i2.chuimg.com/dbae8305772f456c9585b19648a55e21_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "腌料：3颗蒜瓣切成蒜末，淋热油激发出香味，再加入半勺盐、鸡精、生抽、蚝油搅拌均匀",
+     "image": {
+      "local": "images/2026-12-01/steps/107805245-2.jpg",
+      "source": "https://i2.chuimg.com/4d56c46fffa140dcac7539a5a525188a_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "排骨放入一勺淀粉，加全部腌料，抓匀，腌制20分钟入味",
+     "image": {
+      "local": "images/2026-12-01/steps/107805245-3.jpg",
+      "source": "https://i2.chuimg.com/7c1cc6e4cc514afeb3856db2dd19c149_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "香芋去皮切小块洗净，铺在盘底",
+     "image": {
+      "local": "images/2026-12-01/steps/107805245-4.jpg",
+      "source": "https://i2.chuimg.com/26864654420647338574f1e4990631db_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "把腌好的排骨平铺在香芋上面，蒸锅水烧开，放入盘子，大火蒸20分钟",
+     "image": {
+      "local": "images/2026-12-01/steps/107805245-5.jpg",
+      "source": "https://i2.chuimg.com/222572114283458ca9c3c4f46fdeb5e6_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "出锅撒上葱花就完成✅",
+     "image": {
+      "local": "images/2026-12-01/steps/107805245-6.jpg",
+      "source": "https://i2.chuimg.com/6f5f687b3420434a9c93f070d864dc87_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "超好吃😋",
+     "image": {
+      "local": "images/2026-12-01/steps/107805245-7.jpg",
+      "source": "https://i2.chuimg.com/16c9943d315746c9b27071df8326116a_1920w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "104604407",
+   "name": "100%煎出完美千层皮",
+   "url": "https://www.xiachufang.com/recipe/104604407/",
+   "author": "Vcherry",
+   "score": 8.7,
+   "made": 44,
+   "desc": "千层是我个人比较爱的一样美食，试过各种方子，这个方子比较简单易学。",
+   "ingredients": [
+    {
+     "name": "牛奶",
+     "amount": "250ml"
+    },
+    {
+     "name": "低筋面粉",
+     "amount": "100克"
+    },
+    {
+     "name": "鸡蛋",
+     "amount": "2个"
+    },
+    {
+     "name": "黄油",
+     "amount": "30克"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "30克"
+    },
+    {
+     "name": "奶油夹心：",
+     "amount": ""
+    },
+    {
+     "name": "淡奶油",
+     "amount": "450克"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "36g（每150克12克的细砂糖）"
+    }
+   ],
+   "stepCount": 14,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 10
+   },
+   "image": {
+    "local": "images/2026-12-01/104604407.jpg",
+    "source": "https://i2.chuimg.com/3ca623c11a5648d7a2048025977feb34_4032w_3024h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "将所有食材都按比例准备好备用",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-1.jpg",
+      "source": "https://i2.chuimg.com/db06dcb75df447a2993ae0ec6051ca03_3024w_4032h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "黄油隔水融化",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-2.jpg",
+      "source": "https://i2.chuimg.com/fb9371bbe23f4dd0b876a399c8c72c0c_1536w_2046h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "鸡蛋加入白砂糖，用搅拌器搅拌至颜色变淡，再依次倒入黄油牛奶搅拌至油跟蛋液完全融合。",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-3.jpg",
+      "source": "https://i2.chuimg.com/20ff03bb5b57407092d9d5aa3216c345_3024w_4032h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "面粉过筛，搅拌均匀，搅拌好的面粉糊再过一次筛，保证面粉的细腻，放入冰箱冷藏一会。",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-4.jpg",
+      "source": "https://i2.chuimg.com/8ded3c8e3ff74f6ebf3facc9612eb347_828w_828h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "冷藏完的面糊拿出来，搅拌均匀，避免地下堆积，晃动锅摊平，煎到中间开始冒小泡泡时就可以了，可以在边上放一块湿抹布，给平底锅降温。",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-5.jpg",
+      "source": "https://i2.chuimg.com/2924af34fa9a4c26af99169ecbbdd135_3025w_3025h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "所有的面皮煎好后放入冰箱冷藏一会，在冷藏的时候我们就可以拿出淡奶油",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-6.jpg",
+      "source": "https://i2.chuimg.com/24308080799546d2b94b4bebeb824236_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "每150g的淡奶油加入12g的细砂糖，（喜欢甜的可以看自己适量调整）我用了450g淡奶油，用电动打蛋器打至提起有弯钩就可以了。",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-7.jpg",
+      "source": "https://i2.chuimg.com/58892ea4c03c426fa6ab15bec2752a7a_3024w_4032h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "准备好需要的材料",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-8.jpg",
+      "source": "https://i2.chuimg.com/203ea90df35b4d3e8999ee6dab99557f_3024w_3024h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "在地盘稍微抹点奶油防止皮乱跑",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-9.jpg",
+      "source": "https://i2.chuimg.com/5780a4a039d043ad8a49f0f847f85f38_3024w_4032h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "然后我们就一层奶油一层皮的叠加上去（有条件的可以加入喜欢的水果😂）",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-10.jpg",
+      "source": "https://i2.chuimg.com/4c2c1bbe845746c4a603a078910ed8a4_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "完成后放入冰箱把奶油再冷藏会，为了更好的切面",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-11.jpg",
+      "source": "https://i2.chuimg.com/25f381e2d8434b9fa594d3b8a8df7cca_1920w_1080h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "被老妈一直催着想吃，冷藏了大概半个多小时拿出来的切面好像也还行😁",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-12.jpg",
+      "source": "https://i2.chuimg.com/d427e867c5cc4f328fd89f2046278dc3_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-13.jpg",
+      "source": "https://i2.chuimg.com/03e9ff8cde3e4d40b65333a6f17fc3bd_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 14,
+     "text": "最近一次做换了专门摊饼的机器，出来的皮还是很薄的，就是抹奶油的时候边上会塌😌",
+     "image": {
+      "local": "images/2026-12-01/steps/104604407-14.jpg",
+      "source": "https://i2.chuimg.com/1f5630b45f4b4de892f313432b5568bb_1280w_960h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107697326",
+   "name": "免揉迷你佛卡夏",
+   "url": "https://www.xiachufang.com/recipe/107697326/",
+   "author": "-薄荷糖的味道-",
+   "score": 8.3,
+   "made": 32,
+   "desc": "不想揉面就来做这个吧，比披萨还好吃。简单易上手，新手小白一次成功！",
+   "ingredients": [
+    {
+     "name": "高筋面粉",
+     "amount": "300克"
+    },
+    {
+     "name": "水",
+     "amount": "270克"
+    },
+    {
+     "name": "干酵母",
+     "amount": "3克"
+    },
+    {
+     "name": "蜂蜜",
+     "amount": "10克"
+    },
+    {
+     "name": "橄榄油",
+     "amount": "15克"
+    },
+    {
+     "name": "盐",
+     "amount": "3克"
+    }
+   ],
+   "stepCount": 6,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 15
+   },
+   "image": {
+    "local": "images/2026-12-01/107697326.jpg",
+    "source": "https://i2.chuimg.com/9ec058454c3942e99aa3fe074e479b06_1920w_2560h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "邪修懒人Mini佛卡夏，外脆内软嘎嘎香",
+     "image": {
+      "local": "images/2026-12-01/steps/107697326-1.jpg",
+      "source": "https://i2.chuimg.com/e24a26493f52466d8ce2ab7df185bb38_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "水+酵母+蜂蜜+橄榄油搅匀，倒入面粉和盐拌至无干粉，冰箱冷藏水合40分钟",
+     "image": {
+      "local": "images/2026-12-01/steps/107697326-2.jpg",
+      "source": "https://i2.chuimg.com/980e60c4fca64855a87b68e54bcb749f_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "手沾水，将面团从四周折叠2圈，光滑面朝上，继续水合40分钟，进行第2次折叠，面团收圆放冰箱冷藏10-15小时。揉面垫上撒多多的面粉防粘，倒入面团，表面也撒点粉，分成6份，捏圆、收口朝下放入烤盘。",
+     "image": {
+      "local": "images/2026-12-01/steps/107697326-3.jpg",
+      "source": "https://i2.chuimg.com/6777a4f98c8e49ad91769baf22507b7e_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "32度发酵50分钟左右至1.5倍大。放上喜欢的食材，撒点海盐黑胡椒和橄榄油，放入预热好的高比克80s烤箱，上下火230度烤18分钟左右。",
+     "image": {
+      "local": "images/2026-12-01/steps/107697326-4.jpg",
+      "source": "https://i2.chuimg.com/60a8b50cf0184c54acb5123fc9df82e9_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "好吃是好吃，就是有点耗时",
+     "image": {
+      "local": "images/2026-12-01/steps/107697326-5.jpg",
+      "source": "https://i2.chuimg.com/74e06bcf27f349b08bc032c63a69cc2b_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "流口水的宝子，快安排",
+     "image": {
+      "local": "images/2026-12-01/steps/107697326-6.jpg",
+      "source": "https://i2.chuimg.com/7c3eab8803e24bcda3bfaf0412204d13_1920w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107169126",
+   "name": "做了几百次的的巴斯克芝士蛋糕",
+   "url": "https://www.xiachufang.com/recipe/107169126/",
+   "author": "樱菡食记",
+   "score": 8.6,
+   "made": 339,
+   "desc": "我是芝士脑袋。6年的时间里做了几百次巴斯克蛋糕，这个配方我觉得最适合新手操作‼️就算是没有任何烘焙基础的小白也能💯成功。",
+   "ingredients": [
+    {
+     "name": "奶油奶酪",
+     "amount": "260克"
+    },
+    {
+     "name": "淡奶油",
+     "amount": "130克"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "60克"
+    },
+    {
+     "name": "蛋黄",
+     "amount": "1个"
+    },
+    {
+     "name": "鸡蛋",
+     "amount": "2个"
+    },
+    {
+     "name": "玉米淀粉",
+     "amount": "12克"
+    }
+   ],
+   "stepCount": 9,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 18
+   },
+   "image": {
+    "local": "images/2026-12-01/107169126.jpg",
+    "source": "https://i2.chuimg.com/934cf83d38eb4f749c30c372ec57dc79_1920w_2560h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "1️⃣奶油奶酪室温软化到手戳轻松推动。",
+     "image": {
+      "local": "images/2026-12-01/steps/107169126-1.jpg",
+      "source": "https://i2.chuimg.com/3a1c25b4c391434887679885e622b69b_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "2️⃣开打蛋器低速打发至细腻。",
+     "image": {
+      "local": "images/2026-12-01/steps/107169126-2.jpg",
+      "source": "https://i2.chuimg.com/a77dbccc9ddd41cbb80780a5348e6887_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "鸡蛋液分3-4次加入，每次打发均匀后再加下一次。",
+     "image": {
+      "local": "images/2026-12-01/steps/107169126-3.jpg",
+      "source": "https://i2.chuimg.com/3010e0469f4b45f4b569d5241a0aa207_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "3️⃣加淡奶油搅匀、过筛玉米淀粉搅匀至无颗粒状态。",
+     "image": {
+      "local": "images/2026-12-01/steps/107169126-4.jpg",
+      "source": "https://i2.chuimg.com/b9529f3171d94ddfa7ca0c9bee787571_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "4️⃣戚风模具中加入油纸（⚠️需要叠纸方法评论区可以告诉我‼️‼️）",
+     "image": {
+      "local": "images/2026-12-01/steps/107169126-5.jpg",
+      "source": "https://i2.chuimg.com/8716aa0f4b4449b29a9270e5cf12437f_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "5️⃣烤箱预热200度5-6分钟即可。",
+     "image": {
+      "local": "images/2026-12-01/steps/107169126-6.jpg",
+      "source": "https://i2.chuimg.com/c9119cba23144838adf844a52d4d7958_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "6️⃣最终烤箱220度—230度，20分钟即可。",
+     "image": {
+      "local": "images/2026-12-01/steps/107169126-7.jpg",
+      "source": "https://i2.chuimg.com/603e6755cdfe4b94a4ae6bfb086b5c58_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "7️⃣出炉后震热气，冷藏后食用风味更佳❤️",
+     "image": {
+      "local": "images/2026-12-01/steps/107169126-8.jpg",
+      "source": "https://i2.chuimg.com/b17ce3ef9fef4339bd9c101b1041f3b5_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "做一次就知道了。",
+     "image": {
+      "local": "images/2026-12-01/steps/107169126-9.jpg",
+      "source": "https://i2.chuimg.com/9a7f2ea944c447c6bea5a9bb20255d15_1920w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "106973290",
+   "name": "5种口味曲奇｜一次搞定｜拿捏了｜私房量产｜新年礼盒",
+   "url": "https://www.xiachufang.com/recipe/106973290/",
+   "author": "王太家",
+   "score": 8.0,
+   "made": 139,
+   "desc": "下午茶点心～送人礼盒～幼儿园分享～都可以哦～原味香草❤️❤️甜橙巧克力海盐奥利奥❤️❤️抹茶杏仁肉桂核桃❤️5种口味，适合批量制作，方便打包运输，无色素，无需磨具，零基础，易上手～宝子们选择自己喜欢的味道做即可～更可以举一反三，做出更多口味",
+   "ingredients": [
+    {
+     "name": "共同材料：",
+     "amount": "⬇️"
+    },
+    {
+     "name": "黄油",
+     "amount": "500克"
+    },
+    {
+     "name": "砂糖",
+     "amount": "200克"
+    },
+    {
+     "name": "常温蛋液",
+     "amount": "60克"
+    },
+    {
+     "name": "✅抹茶杏仁味：",
+     "amount": "⬇️"
+    },
+    {
+     "name": "抹茶粉",
+     "amount": "4克"
+    },
+    {
+     "name": "杏仁片",
+     "amount": "50克"
+    },
+    {
+     "name": "低筋面粉",
+     "amount": "175克"
+    },
+    {
+     "name": "✅香草原味：",
+     "amount": "⬇️"
+    },
+    {
+     "name": "香草膏",
+     "amount": "3克"
+    },
+    {
+     "name": "低筋面粉",
+     "amount": "175克"
+    },
+    {
+     "name": "✅甜橙巧克力味：",
+     "amount": "⬇️"
+    },
+    {
+     "name": "耐高温巧克力豆",
+     "amount": "25克"
+    },
+    {
+     "name": "糖渍橙皮丁",
+     "amount": "25克"
+    },
+    {
+     "name": "可可粉",
+     "amount": "10克"
+    },
+    {
+     "name": "低筋面粉",
+     "amount": "175克"
+    },
+    {
+     "name": "✅肉桂核桃味：",
+     "amount": "⬇️"
+    },
+    {
+     "name": "肉桂粉",
+     "amount": "8克"
+    },
+    {
+     "name": "核桃仁碎",
+     "amount": "45克"
+    },
+    {
+     "name": "低筋面粉",
+     "amount": "175克"
+    },
+    {
+     "name": "✅海盐奥利奥味：",
+     "amount": "⬇️"
+    },
+    {
+     "name": "海盐",
+     "amount": "1克"
+    },
+    {
+     "name": "奥利奥碎",
+     "amount": "40克"
+    },
+    {
+     "name": "低筋面粉",
+     "amount": "175克"
+    }
+   ],
+   "stepCount": 25,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 21
+   },
+   "image": {
+    "local": "images/2026-12-01/106973290.jpg",
+    "source": "https://i2.chuimg.com/8a3b3e24004b40ccb2eeafdd1c3ace42_1707w_2560h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "要用到的其他材料提前准备～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-1.jpg",
+      "source": "https://i2.chuimg.com/e4aedd2c4e5a4f6fbe268539c6fbf880_1280w_854h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "黄油提前切块软化～天冷可以发酵箱，烤箱，电吹风，微波炉各种方法来助力～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-2.jpg",
+      "source": "https://i2.chuimg.com/6a2803677cc24735966c9c6cd4775d57_3841w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "✅软化至手指可以轻松搓洞，刮刀可以轻易搅拌顺滑的状态即可～❌切记不要隔热水化成液体",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-3.jpg",
+      "source": "https://i2.chuimg.com/753fc4a76b634b7683f34c5f3bd026ed_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "加入细砂糖～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-4.jpg",
+      "source": "https://i2.chuimg.com/945f579aa10f4251bc170ee0be1a7cf3_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "刮刀按压搅拌均匀～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-5.jpg",
+      "source": "https://i2.chuimg.com/cbac8a3c83c24bb89a6b33808e155655_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "打蛋器搅拌均匀也可以～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-6.jpg",
+      "source": "https://i2.chuimg.com/83f0703f04d44cfd90e973bbb9e1906d_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "分2-3次加入❗️常温蛋液，每次用打蛋器搅拌均匀❌冰的鸡蛋液会使黄油水油分离",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-7.jpg",
+      "source": "https://i2.chuimg.com/60236107b295420180c30c91e34eddfe_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "打至体积膨胀，微微发白羽毛状～❌不要过度打发～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-8.jpg",
+      "source": "https://i2.chuimg.com/7a19164b5f9e44058ce6ab7737357481_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "均匀分成5份～每份约150克",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-9.jpg",
+      "source": "https://i2.chuimg.com/f88fd4b2740d47638e09e8c500bd71dc_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "香草原味：过筛加入低筋面粉175克，再加入3克香草膏",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-10.jpg",
+      "source": "https://i2.chuimg.com/a2db4fed71fd4b22a8d455d6027ab059_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "抹茶杏仁：过筛加入低筋面粉175克和抹茶粉4克，加入杏仁片50克",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-11.jpg",
+      "source": "https://i2.chuimg.com/a17baa10b28f45f1bb1b268fe0f04f73_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "海盐奥利奥：过筛加入低筋面粉175克，加入海盐1克和奥利奥饼干碎40克",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-12.jpg",
+      "source": "https://i2.chuimg.com/186167e9c43243b5a43f9f38baad24b3_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "甜橙巧克力：过筛加入低筋面粉175克，加入耐高温巧克力豆25克和糖渍橙皮丁25克",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-13.jpg",
+      "source": "https://i2.chuimg.com/f02923af6cb749e9badc92ecf44c4362_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 14,
+     "text": "肉桂核桃：过筛加入低筋面粉175克，加入肉桂粉8克和烤熟核桃碎40克✅核桃提前150度烘烤10分钟烤香烤熟❌生核桃直接使用吃起来会苦会瑟",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-14.jpg",
+      "source": "https://i2.chuimg.com/a738b2ee7f4f48b5bdfe1bd0746d49b9_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 15,
+     "text": "大合照～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-15.jpg",
+      "source": "https://i2.chuimg.com/397ff839d2ab4ecb83c05529c7258f56_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 16,
+     "text": "下手戴手套，按压的手法，不见干粉成团即可～也可以在案板上，用掌根，搓衣服的手法，使面粉和黄油充分融合吸收～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-16.jpg",
+      "source": "https://i2.chuimg.com/a3d854bf72be451ab4679fe9fa8c72e4_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 17,
+     "text": "稍微搓长～扯一张烘焙纸垫上～盖上～保证下方的烘焙纸露出来，比上方略长～盖起来～一手扯住底部偏长一些的烘焙纸～一手用刮板，往内挤压～曲奇面团会变得越来越圆溜溜，越来越长～收到直径约3-4厘米的圆柱体即可～✅收紧收圆蛋糕卷也是这个手法～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-17.jpg",
+      "source": "https://i2.chuimg.com/7b1339f84bc94622912f64819294d864_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 18,
+     "text": "打开给你们瞧瞧～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-18.jpg",
+      "source": "https://i2.chuimg.com/fc74009bd1b0451dab0eeabd3481d09d_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 19,
+     "text": "包上～冰箱冷冻半小时～或者冷藏1小时以上～❌冻太久的话，一切就碎",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-19.jpg",
+      "source": "https://i2.chuimg.com/7c969bacad3b4b1b9e231e6a299d2537_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 20,
+     "text": "切成大约1厘米的片～每种大约能切到24片左右～你们瞧瞧圆不圆～在早两年的配方里我分享过保险膜桶整形的办法，但是还是没有这个方便～后来换到这个方法，个人认为更方便～时隔两年～再一次分享给大家❗️一切就碎就是冻太久太硬了，常温缓缓8分钟左右就会好切不爱碎～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-20.jpg",
+      "source": "https://i2.chuimg.com/eac706e76a1a4815a7e64ef1c75b7539_1280w_721h.jpg"
+     }
+    },
+    {
+     "n": 21,
+     "text": "均匀摆放在烤盘上～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-21.jpg",
+      "source": "https://i2.chuimg.com/2f42ae453d594da59069074a39c40d1b_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 22,
+     "text": "预热烤箱140度，咱们今天用的是高比克T60S风炉～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-22.jpg",
+      "source": "https://i2.chuimg.com/b95905d82a6b47b6bf9f657224cd6f8c_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 23,
+     "text": "140度烘烤20-25分钟观察上色满意即可～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-23.jpg",
+      "source": "https://i2.chuimg.com/b9fecf9f2fcb4215ac63bc8ea8a8a1bb_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 24,
+     "text": "5层同烤～5种口味～太快乐了简直～",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-24.jpg",
+      "source": "https://i2.chuimg.com/bf333ad081414cd3888a748c0cef1843_1280w_720h.jpg"
+     }
+    },
+    {
+     "n": 25,
+     "text": "有你爱的口味吗？新年礼盒你想好装什么了嘛？",
+     "image": {
+      "local": "images/2026-12-01/steps/106973290-25.jpg",
+      "source": "https://i2.chuimg.com/e0027e4e80544c52af099f4fedec702f_1707w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107824485",
+   "name": "萝卜干咸菜",
+   "url": "https://www.xiachufang.com/recipe/107824485/",
+   "author": "她的小厨日常",
+   "score": null,
+   "made": 0,
+   "desc": "到了腌咸菜的季节，萝卜干咸菜安排上，色香味俱全。",
+   "ingredients": [
+    {
+     "name": "绿萝卜",
+     "amount": "4个"
+    },
+    {
+     "name": "腌制用料：",
+     "amount": ""
+    },
+    {
+     "name": "盐",
+     "amount": "4勺"
+    },
+    {
+     "name": "生抽",
+     "amount": "5勺"
+    },
+    {
+     "name": "白糖",
+     "amount": "2勺"
+    },
+    {
+     "name": "味素",
+     "amount": "适量"
+    },
+    {
+     "name": "芝麻",
+     "amount": "3勺"
+    },
+    {
+     "name": "粗辣椒面",
+     "amount": "2勺"
+    },
+    {
+     "name": "细辣椒面",
+     "amount": "4勺"
+    },
+    {
+     "name": "蒜末",
+     "amount": "一头或者两头"
+    },
+    {
+     "name": "陈醋",
+     "amount": "2勺"
+    },
+    {
+     "name": "料油：",
+     "amount": ""
+    },
+    {
+     "name": "葱姜",
+     "amount": "适量"
+    },
+    {
+     "name": "洋葱",
+     "amount": "适量"
+    },
+    {
+     "name": "香菜",
+     "amount": "适量"
+    },
+    {
+     "name": "八角",
+     "amount": "适量"
+    },
+    {
+     "name": "香叶",
+     "amount": "适量"
+    },
+    {
+     "name": "花椒",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 11,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 23
+   },
+   "image": {
+    "local": "images/2026-12-01/107824485.jpg",
+    "source": "https://i2.chuimg.com/6d6bdd7b88384400b55832a4d9e375bc_1160w_2560h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "买了四个绿萝卜，只适合用这种萝卜腌制。萝卜我们清洗干净不要去皮切粗一点点的圆片，再切条直接拿去晒干。楼房阳台上晾晒了三四天就晒成干了。",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-1.jpg",
+      "source": "https://i2.chuimg.com/cca51059fa1b4131ac2dc1b1736f9d52_1160w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "晒干后就没有多少了～",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-2.jpg",
+      "source": "https://i2.chuimg.com/607d7624125d4a139dce7fef97747d1d_1160w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "晒好的萝卜干我们清洗两次用热水泡发 ，然后攥干水分装盆(不喜欢太长的就用刀切一下吃着更省事)。",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-3.jpg",
+      "source": "https://i2.chuimg.com/1899433cb24a49c4aeae27be5e7dc98c_1160w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "锅中倒入食用油，油热，用洋葱 大葱 姜 香菜 桂皮 八角 花椒 香叶炸一个料油，小火慢炸，炸至微焦状态捞出。",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-4.jpg",
+      "source": "https://i2.chuimg.com/56f080790c9d457b8edcb175b97f7c94_1080w_2383h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "粗辣椒面 细辣椒面 白芝麻 蒜末 盐放入碗中",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-5.jpg",
+      "source": "https://i2.chuimg.com/23882e42d0f24235bf082a2cc18780f6_1160w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "炸好的料油倒入辣椒碗中拌匀，加生抽 陈醋 白糖 味精 少许香油，少许耗油搅拌均匀即可。",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-6.jpg",
+      "source": "https://i2.chuimg.com/ca46a23a560341eabdf5faa1daebd112_1160w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "倒入萝卜干中拌匀后冷藏",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-7.jpg",
+      "source": "https://i2.chuimg.com/b0b7cca9e9714cc48444c3263f72b884_1160w_2560h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "又脆又好吃",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-8.jpg",
+      "source": "https://i2.chuimg.com/6e586e846bd74b938d5ac36973fb74ea_1160w_2560h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "配粥的最好搭档",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-9.jpg",
+      "source": "https://i2.chuimg.com/2dd6582fa9b24544be79f7a2a080af20_1160w_2560h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "都去做",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-10.jpg",
+      "source": "https://i2.chuimg.com/ab334158acc54bf79ea1e148eb427f66_1160w_2560h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "",
+     "image": {
+      "local": "images/2026-12-01/steps/107824485-11.jpg",
+      "source": "https://i2.chuimg.com/74a04c2abbc24717817593a91728e40d_1160w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "105998058",
+   "name": "江南（干蒸鸡）吊鸡露，适合感冒进补",
+   "url": "https://www.xiachufang.com/recipe/105998058/",
+   "author": "CHEN小厨",
+   "score": 8.2,
+   "made": 11,
+   "desc": "奶奶教的无锡名菜吊鸡露，很适合感冒的人补身体。本身也很好吃，制作简单，在无锡的饭店里一般可以卖一百五的菜。算是硬菜，主要也很简单，最难步骤是把鸡分解，不过菜场买的鸡可以让店主切。我这是京东买的就只能自己剁了。",
+   "ingredients": [
+    {
+     "name": "鸡",
+     "amount": "1只"
+    },
+    {
+     "name": "葱",
+     "amount": "5根"
+    },
+    {
+     "name": "料酒",
+     "amount": "5勺"
+    },
+    {
+     "name": "盐",
+     "amount": "12克"
+    },
+    {
+     "name": "鸡精",
+     "amount": "2勺"
+    },
+    {
+     "name": "姜",
+     "amount": "3片"
+    }
+   ],
+   "stepCount": 8,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 1
+   },
+   "image": {
+    "local": "images/2026-12-01/105998058.jpg",
+    "source": "https://i2.chuimg.com/79b1ba395a0b4f77a14ecdb9db831ad4_912w_684h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "分解鸡，切成块，如果厨房新手不好弄，建议使用好的厨房剪刀。就会好操作不少。切好鸡后蒸锅烧一锅开水。",
+     "image": {
+      "local": "images/2026-12-01/steps/105998058-1.jpg",
+      "source": "https://i2.chuimg.com/b6217712e44f450eb6bfb377a284f416_684w_912h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "鸡肉洗干净放入以上所有材料",
+     "image": {
+      "local": "images/2026-12-01/steps/105998058-2.jpg",
+      "source": "https://i2.chuimg.com/1bd5f5bdd5814c06b80d323ecf505d93_912w_684h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "黄酒不要用深色的喝的黄酒，浅色的五块钱一瓶料酒足矣，多加点，这鸡肉不加水，里面汤全靠酒，蒸发酒精后不会有酒精度，只有香味。",
+     "image": {
+      "local": "images/2026-12-01/steps/105998058-3.jpg",
+      "source": "https://i2.chuimg.com/04a01ee8670741338acb65335f9e1f55_684w_912h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "葱埋在鸡块里。蒸锅水开后，放鸡开蒸。时间按自的价格来。如果鸡是三黄鸡之类十几块钱一斤的嫩鸡的话，就中大火蒸半个小时，用筷子扎一下肉，肉软了就停火，不软就再蒸15分钟。如果是接近30块一斤的老母鸡的话，要蒸一个半小时以上。",
+     "image": {
+      "local": "images/2026-12-01/steps/105998058-4.jpg",
+      "source": "https://i2.chuimg.com/0f8785b8a5f8433fa434781ae01a3a36_684w_912h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "蒸锅里的水最好开始要加够。因为时间比较长。如果和我是同款锅的话，还可以在上面再加个锅。用米饭和水弄个泡饭",
+     "image": {
+      "local": "images/2026-12-01/steps/105998058-5.jpg",
+      "source": "https://i2.chuimg.com/7a52b9c3b6c941b8b8a3e2c6d4581450_684w_912h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "鸡好了，泡饭同步完成",
+     "image": {
+      "local": "images/2026-12-01/steps/105998058-6.jpg",
+      "source": "https://i2.chuimg.com/c7255eddd7a04f91abc5b3caf03b410a_684w_912h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "一开盖。鲜香扑鼻。最好是用老母鸡来做。最好快可以切的再小一点，这样可以减少蒸的时间，也容易入味。",
+     "image": {
+      "local": "images/2026-12-01/steps/105998058-7.jpg",
+      "source": "https://i2.chuimg.com/349c879d14d1418d8df262ee0f9f726d_912w_684h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "给大家先吃，啊～",
+     "image": {
+      "local": "images/2026-12-01/steps/105998058-8.jpg",
+      "source": "https://i2.chuimg.com/275716c0fe344592b83e7eaa19ecb1d2_912w_684h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "104760010",
+   "name": "ins风花束蛋糕 鲜奶油也可以做到",
+   "url": "https://www.xiachufang.com/recipe/104760010/",
+   "author": "ESAsweet",
+   "score": 7.8,
+   "made": 10,
+   "desc": null,
+   "ingredients": [
+    {
+     "name": "6寸蛋糕",
+     "amount": "1个"
+    },
+    {
+     "name": "鲜奶油",
+     "amount": "大约600克"
+    },
+    {
+     "name": "俄罗斯花嘴",
+     "amount": "no.4号，1个"
+    },
+    {
+     "name": "叶子花嘴",
+     "amount": "1个"
+    }
+   ],
+   "stepCount": 7,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 2
+   },
+   "image": {
+    "local": "images/2026-12-01/104760010.jpg",
+    "source": "https://i2.chuimg.com/219d5cce08fa47669f652424171374ed_640w_512h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "6寸蛋糕，夹心2层。做基础抹面",
+     "image": {
+      "local": "images/2026-12-01/steps/104760010-1.jpg",
+      "source": "https://i2.chuimg.com/6815a6ffc88f41f2bf97c689d8a8690e_640w_512h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "再抹一层",
+     "image": {
+      "local": "images/2026-12-01/steps/104760010-2.jpg",
+      "source": "https://i2.chuimg.com/bffcb7ec277240b79d8833535b5cd096_640w_512h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "鲜奶油打发 ，不要太软。粉色鲜奶油。俄罗斯花嘴 no.4",
+     "image": {
+      "local": "images/2026-12-01/steps/104760010-3.jpg",
+      "source": "https://i2.chuimg.com/1a83b762e54e40ed9047628427bed2c4_640w_512h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "围上慕斯边",
+     "image": {
+      "local": "images/2026-12-01/steps/104760010-4.jpg",
+      "source": "https://i2.chuimg.com/9ba864dffaaa4258b123837daa7176dc_640w_512h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "绿色鲜奶油，叶子花嘴挤叶子",
+     "image": {
+      "local": "images/2026-12-01/steps/104760010-5.jpg",
+      "source": "https://i2.chuimg.com/f05a2848e0514d8d8335ea7d3e312279_640w_512h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "四周围上雪梨纸，或者好看的包装纸。系上美丽的丝带",
+     "image": {
+      "local": "images/2026-12-01/steps/104760010-6.jpg",
+      "source": "https://i2.chuimg.com/ca0d32cb5f334d20afadbd07eb40699d_640w_512h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "贴一些金箔，最后调整好纸的位置。完成。",
+     "image": {
+      "local": "images/2026-12-01/steps/104760010-7.jpg",
+      "source": "https://i2.chuimg.com/2b89a660f531483f95c12726518be8c5_1077w_1297h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107744301",
+   "name": "巨好吃的菠萝布里欧修面包",
+   "url": "https://www.xiachufang.com/recipe/107744301/",
+   "author": "女神Goddess",
+   "score": 8.6,
+   "made": 11,
+   "desc": "配方可做9个面包谁还没试过这个搭配，真的一口封神！纯布里欧修面团，不加一滴水，添加大量鸡蛋、黄油，奶香直接焊在面包里。奶香柔软的面包体，搭配丝滑的奶酪，酸甜多汁的菠萝片，一圈滚满椰香浓郁的椰蓉，一口咬下去，层次丰富，每一口都有惊喜，巨好吃！颜值高，简单好做又好吃，谁做谁成功！快来安排吧！其它好吃的面包👇https://www.xiachufang.com/recipe/107747013/https://www.xiachufang.com/recipe/107620540/https://www.xiachufang.com/recipe/107544579/https://www.xiachufang.com/recipe/107591128/https://www.xiachufang.com/recipe/106609116/https://www.xiachufang.com/recipe/107518947/https://www.xiachufang.com/recipe/107511105/https://www.xiachufang.com/recipe/107474044/https://www.xiachufang.com/recipe/107332329/https://www.xiachufang.com/recipe/107337612/https://www.xiachufang.com/recipe/107505986/https://www.xiachufang.com/recipe/107319262/https://www.xiachufang.com/recipe/107425542/https://www.xiachufang.com/recipe/107624188/",
+   "ingredients": [
+    {
+     "name": "高筋面粉",
+     "amount": "250克"
+    },
+    {
+     "name": "奶粉",
+     "amount": "10克"
+    },
+    {
+     "name": "全蛋液",
+     "amount": "100克"
+    },
+    {
+     "name": "牛奶",
+     "amount": "100克"
+    },
+    {
+     "name": "鲜酵母（或耐高糖干酵母3克）",
+     "amount": "7克"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "25克"
+    },
+    {
+     "name": "盐",
+     "amount": "3克"
+    },
+    {
+     "name": "黄油",
+     "amount": "70克"
+    },
+    {
+     "name": "奶油奶酪",
+     "amount": "150克"
+    },
+    {
+     "name": "糖粉",
+     "amount": "10克"
+    },
+    {
+     "name": "菠萝",
+     "amount": "9片"
+    },
+    {
+     "name": "椰蓉",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 25,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 3
+   },
+   "image": {
+    "local": "images/2026-12-01/107744301.jpg",
+    "source": "https://i2.chuimg.com/233b2b4a95c74f4a8435af6f0a8a69f5_1707w_2560h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "除去盐、黄油，其它食材加入焙士达es7厨师机。⚠️天气越来越热了，打面要严格控温了，有冰桶的用冰桶，或者提前冷冻部分液体，冷冻面粉，防止打面时温度升高。⚠️特别热的地区，如果只冷藏食材，温度不够低，不是万无一失哦，尤其是加黄油后容易升温，而且配方黄油多，中途最好多次测温，温度高了就冷冻降温后再打。",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-1.jpg",
+      "source": "https://i2.chuimg.com/6c62f40161f949218f51199939dd0ca1_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "机器定时6-8分，3档打30秒，4档打30秒，6档打5-7分，面团扩展7-8成筋，可拉出破洞锯齿的厚膜",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-2.jpg",
+      "source": "https://i2.chuimg.com/e8b90d8f2e45440ab6149e118fc2ae15_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "加盐、黄油（黄油切小粒分3次加入，更好吸收）",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-3.jpg",
+      "source": "https://i2.chuimg.com/388a05fcfa184218b4bc1bdde635ee7b_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "机器定时6-8分，一次黄油，4档打1分，二次黄油，4档打1分，三次黄油，4档打1分，最后6档打3-5分，面团扩展9-10成筋，可拉出破洞相对光滑的薄膜",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-4.jpg",
+      "source": "https://i2.chuimg.com/0c30c2ad8ebc41c3ad1d70c492bae9a0_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "出缸收圆，面温控制在24-26度之间",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-5.jpg",
+      "source": "https://i2.chuimg.com/f21b8e08064d46269d91d3eff918ceb0_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "高比克f110s发酵箱，温度28，湿度75%，进行第一次发酵",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-6.jpg",
+      "source": "https://i2.chuimg.com/ef70491b50b440f7af1d5e8c411c1081_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "发酵期间准备奶酪馅和菠萝：软化的奶油奶酪加入糖粉拌匀，装入裱花袋备用（里面的黑点不是坏的，是糖粉里的香草籽）（夏天室温高的地区可以冷藏备用）菠萝去皮切片，剪刀把边缘修剪成圆形，中间硬芯部分用慕斯圈或者瓶盖挖空，纸巾蘸干水分备用。",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-7.jpg",
+      "source": "https://i2.chuimg.com/4fa62ef7e46d4a0ba15eff628663f5e0_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "发酵至体积2倍大，时间参考40-50分",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-8.jpg",
+      "source": "https://i2.chuimg.com/765d22c717db4439a88dda95ba7bdf25_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "移到操作台上，尽量不破坏光滑面，分割9等份，约62克/个，撒干粉防粘",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-9.jpg",
+      "source": "https://i2.chuimg.com/a9fc283abbb94dfd9b66fc2aaf5db546_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "按压排气后收圆，密封26度松弛15分钟左右",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-10.jpg",
+      "source": "https://i2.chuimg.com/8968842b4c174237888467a8b4392a6a_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "松弛后撒干粉防粘",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-11.jpg",
+      "source": "https://i2.chuimg.com/7bf88e9d009d46f5b5b8c771ab986a0c_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "面团直接按扁成圆形，或者用擀面杖轻轻擀开。直径8.5cm左右，不用太大太扁。",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-12.jpg",
+      "source": "https://i2.chuimg.com/a1f412e2d22d4835830154528afd0d14_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "留出缝隙，摆入烤盘。小烤箱如果摆不下9个，可以分两次烤，第一盘摆5个，第二盘4个冷藏发酵，错开发酵时间。",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-13.jpg",
+      "source": "https://i2.chuimg.com/9a811ab24ae14621a567c2da13cb7ed9_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 14,
+     "text": "放入发酵箱，温度32度，湿度80%，二次发酵至体积1.5-2倍大，时间参考30-50分。",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-14.jpg",
+      "source": "https://i2.chuimg.com/38eb9e68e41842eba041b6880f9b1fb4_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 15,
+     "text": "发酵后，用擀面杖蘸水防粘，给面团中间按压出洞",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-15.jpg",
+      "source": "https://i2.chuimg.com/29f6636c66bd465b96bd98db33ada2e3_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 16,
+     "text": "裱花袋剪大口，挤入奶酪馅，17.7克/个。（面团一圈可以刷蛋液方便上色，我没刷）",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-16.jpg",
+      "source": "https://i2.chuimg.com/5d81253646c24477bb7cefe5a7fda662_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 17,
+     "text": "摆上菠萝片。手指蘸水，把中间露着的奶酪稍微抹平一下",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-17.jpg",
+      "source": "https://i2.chuimg.com/68bce0fadd304f9094aad93b5ba779e2_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 18,
+     "text": "放入预热好的烤箱，新艾瑞斯E8，上火160-180度，下210-220度，烤20分钟左右。我上170下210烤了21分，上色比较浅，下次可以用220下火。（温度时间仅同款烤箱可参考哦）⚠️大部分家用烤箱，上下火180度，烤18-22分钟，上色及时盖锡纸。⚠️或者上火160-180度，下火180-200度，烤20分钟左右。⚠️如果烤盘小，面包都挤在一起，变成了挤挤面包，烘烤时间要比非挤挤面包延长2-3分钟。⚠️每台烤箱脾气不同，具体根据平时烤60-70克有馅的软面包经验来，随时观察颜色。出炉前可测温，面包中心温度95度以上就熟了。",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-18.jpg",
+      "source": "https://i2.chuimg.com/95692ae0e282423f9ff1a2b4aaa07289_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 19,
+     "text": "出炉立刻震热气，冷却。不烫手后表面侧面一圈刷蜂蜜水后蘸满椰蓉，完成",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-19.jpg",
+      "source": "https://i2.chuimg.com/1a101a57f123466a8fdc7c18733b32bf_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 20,
+     "text": "高颜值，可爱",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-20.jpg",
+      "source": "https://i2.chuimg.com/995de470390e4e02a0ef703e252caa20_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 21,
+     "text": "(˶‾᷄ ⁻̫ ‾᷅˵)",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-21.jpg",
+      "source": "https://i2.chuimg.com/03768198702f4267b8f9e88ea12b3b11_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 22,
+     "text": "切开，面包体柔软，奶酪丝滑，菠萝酸甜，还有椰香，这个组合太好吃了，口感很惊喜。（奶酪里面的黑点不是坏的，是糖粉里的香草籽）",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-22.jpg",
+      "source": "https://i2.chuimg.com/c7523b0501e542829ac4aab496b191e3_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 23,
+     "text": "谁还没试过这个搭配，真的一口封神！纯布里欧修面团，不加一滴水，添加大量鸡蛋、黄油，奶香直接焊在面包里。奶香柔软的面包体，搭配丝滑的奶酪，酸甜多汁的菠萝片，一圈滚满椰香浓郁的椰蓉，一口咬下去，层次丰富，每一口都有惊喜，巨好吃！颜值高，简单好做又好吃，谁做谁成功！快来安排吧！",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-23.jpg",
+      "source": "https://i2.chuimg.com/c905fb6336dd41fd989940bea5f7b696_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 24,
+     "text": "颜值高，简单又好吃的面包，姐妹们快去做吧！记得来交作业哦，帮我点个“好极了”，感谢大家🙏，祝大家每年都发财！💵💵💵️",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-24.jpg",
+      "source": "https://i2.chuimg.com/4c1521e6745244f8a245004f25fc37e7_3840w_2560h.jpg"
+     }
+    },
+    {
+     "n": 25,
+     "text": "⚠️保存方法：装袋密封起来，放入冰箱-18°C冷冻保存。不能冷藏，冷藏面包老化快，容易变硬。室温彻底解冻后直接吃，依旧很柔软。微波炉中火叮30-50秒，面包更软更好吃。",
+     "image": {
+      "local": "images/2026-12-01/steps/107744301-25.jpg",
+      "source": "https://i2.chuimg.com/de221ab0e5294ae2a0c9f893ba38f578_3840w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "104063403",
+   "name": "元气早餐·珐琅锅金汤野米海参粥",
+   "url": "https://www.xiachufang.com/recipe/104063403/",
+   "author": "101美食美刻",
+   "score": 8.0,
+   "made": 11,
+   "desc": "海参同人参、燕窝、鱼翅齐名，是世界八大珍品之一。海参有美容养颜、滋阴补肾、提高免疫力、促进生长发育还有延缓性腺衰老和防止动脉硬化等功效，所以是老少皆宜的滋补品，对于女孩子来说更是补充胶原蛋白的食物。这个海参粥的做法主要是前面的准备工作比较多，平时我都得上班，并没有太多的时间去弄，所以像野米这种需要浸泡的，我都会一次性弄多一点，然后放冰箱里，而海参的泡发是我亲爱的妈妈帮我泡发的，所以后面煮粥这个环节就显得轻松多啦，自己动手，就可以常常吃到又营养又美味的养生粥啦～～",
+   "ingredients": [
+    {
+     "name": "海参",
+     "amount": "2只"
+    },
+    {
+     "name": "冰湖1号野米",
+     "amount": "1/2杯"
+    },
+    {
+     "name": "小米",
+     "amount": "1米杯"
+    },
+    {
+     "name": "鸡汤",
+     "amount": "1份"
+    },
+    {
+     "name": "南瓜",
+     "amount": "半个"
+    },
+    {
+     "name": "干贝",
+     "amount": "若干"
+    },
+    {
+     "name": "干香菇",
+     "amount": "若干"
+    },
+    {
+     "name": "姜",
+     "amount": "3片"
+    },
+    {
+     "name": "盐",
+     "amount": "少许"
+    }
+   ],
+   "stepCount": 6,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 5
+   },
+   "image": {
+    "local": "images/2026-12-01/104063403.jpg",
+    "source": "https://i2.chuimg.com/4f3a031b096143dc82e3a54341fe1e94_1124w_1500h.jpg"
+   },
+   "category": "汤羹",
+   "steps": [
+    {
+     "n": 1,
+     "text": "海参提前几天泡发好，我用的是大连的刺参，口感饱满有弹性。",
+     "image": {
+      "local": "images/2026-12-01/steps/104063403-1.jpg",
+      "source": "https://i2.chuimg.com/4379ced4e21447f1a409b81637dc85a0_1080w_864h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "海参粥加点野米会使粥的口感更加丰富有嚼劲。我用的是冰湖的1号野米，在某宝买的，1号是最长粒的，野米需要提前泡发，买来的野米先淘洗干净后，浸泡12小时，然后到蒸炉里蒸半熟（我一大盘大概蒸10分钟），放凉备用。",
+     "image": {
+      "local": "images/2026-12-01/steps/104063403-2.jpg",
+      "source": "https://i2.chuimg.com/03866e7189d24af2b561880d7b42a198_687w_549h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "接下来准备黄金汤：南瓜洗净去皮后切成块，装盘放入蒸炉蒸熟后压泥，再加入鸡汤（鸡汤只要原味就行，我提前在炖盅里炖好，这里就省略介绍哈），这样黄金汤就完成啦～",
+     "image": {
+      "local": "images/2026-12-01/steps/104063403-3.jpg",
+      "source": "https://i2.chuimg.com/b1197d6cb9ff4461a56d31bc78ec30ea_1124w_1500h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "小米、干贝、香菇（我用的是干香菇，味道比较好，这个也需要提前泡发，大概有1个小时就好）洗净切条，加上泡发好的海参和蒸好的野米装盘备用。",
+     "image": {
+      "local": "images/2026-12-01/steps/104063403-4.jpg",
+      "source": "https://i2.chuimg.com/13135db129164e05b0c391d0b8362a22_1280w_1024h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "准备好珐琅锅（我是个珐琅锅控，一般熬粥熬汤我都喜欢用珐琅锅，因为它能最大化地将食物的营养成分保留），先加入前面准备好的黄金汤倒入，再把野米、小米、香菇、干贝一起加入开煮。煮到一半再加入海参，这样海参的口感会更好，最后快熟的时候加点盐（我喜欢鱼露，所以我是加鱼露的）就可以啦。",
+     "image": {
+      "local": "images/2026-12-01/steps/104063403-5.jpg",
+      "source": "https://i2.chuimg.com/33574a73ef0e4295bc6881efcba44dc3_1078w_1344h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "最后展示一下我的珐琅锅家族～～～～～～～～～～～～～～～～～～～～～～～～～来说说为什么我喜欢用珐琅锅煮粥和汤吧，喜欢珐琅锅，始于颜值，忠于品质！珐琅锅导热快，受热均匀，密封性好，可以把它当成一个微型的高压锅！烹调的食物美味又营养，珐琅锅特别适合长时间炖煮菜肴，营养又入味。也可以煎炸，甚至还能放在烤箱里使用，烹饪烧烤、盐焗等各式中西菜肴。独特的循环烹饪，能够保持肉质鲜美，食材原汁原味。珐琅锅就是天然铸铁材料与高品位优质珐琅的完美结合！",
+     "image": {
+      "local": "images/2026-12-01/steps/104063403-6.jpg",
+      "source": "https://i2.chuimg.com/7936da413e124fb5b5385a4f4e0ac4e5_1124w_899h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "104371570",
+   "name": "【炳胜盐焗】那个黄脚立‼️煮鱼简易版",
+   "url": "https://www.xiachufang.com/recipe/104371570/",
+   "author": "一只85年的老鼠",
+   "score": 7.8,
+   "made": 10,
+   "desc": "在潮汕，多数鱼都是很简单的做法，酱油水煮加芹菜。我们觉得是最简单最鲜的处理方式，原汁原味。直到去炳胜吃了盐焗黄脚立，我觉得这个做法也非常的棒，不仅没有腥味，焗干后鱼肉口感十分弹性，也依然保持鱼最原汁原味的味道。今天凭感觉试了一番，十分成功，所以分享给大家。",
+   "ingredients": [
+    {
+     "name": "黄立鱼",
+     "amount": "3条"
+    },
+    {
+     "name": "蒜头",
+     "amount": "若干"
+    },
+    {
+     "name": "姜片",
+     "amount": "若干"
+    },
+    {
+     "name": "料酒",
+     "amount": "4勺"
+    },
+    {
+     "name": "盐",
+     "amount": "30克"
+    },
+    {
+     "name": "油",
+     "amount": "100克"
+    }
+   ],
+   "stepCount": 9,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 6
+   },
+   "image": {
+    "local": "images/2026-12-01/104371570.jpg",
+    "source": "https://i2.chuimg.com/13e99e1514e6423088a747e4a4a4d1d1_4032w_3024h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "将新鲜的黄立处理清洗干净",
+     "image": {
+      "local": "images/2026-12-01/steps/104371570-1.jpg",
+      "source": "https://i2.chuimg.com/6728d6de335748839871481998b0a996_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "把黄立鱼切成小段，我是用剪肉刀操作的，加盐、料酒、来回翻几下让他们均匀，腌制40分钟",
+     "image": {
+      "local": "images/2026-12-01/steps/104371570-2.jpg",
+      "source": "https://i2.chuimg.com/1613c3c05e574a67adc843ad303cb09c_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "用厨房用纸把鱼一块块吸走水分，不需要冲洗，只要吸干身上的水分即可，可以保留身上的盐。",
+     "image": {
+      "local": "images/2026-12-01/steps/104371570-3.jpg",
+      "source": "https://i2.chuimg.com/c791751d817c4a0093b6e716c4a32b8b_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "砂锅‼️敲黑板，这道菜必须用砂锅。砂锅加热，用手在上面感觉下温度，够热了倒些油，然后开到小火，先把蒜头、姜片放下去小火慢慢煎煮金黄，出味道。",
+     "image": {
+      "local": "images/2026-12-01/steps/104371570-4.jpg",
+      "source": "https://i2.chuimg.com/1504da89dbab4f8cb3b30409ad6e1eb9_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "把鱼一件件架在姜和蒜上面，可以选骨头放下面，然后在鱼上面再滴少许油、再加强少许盐，‼️不需要加水，鱼本身会出水，担心太干的可以撒一勺料酒（我有加料酒）",
+     "image": {
+      "local": "images/2026-12-01/steps/104371570-5.jpg",
+      "source": "https://i2.chuimg.com/02937b2fe069494d8ad94fcd241e2df0_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "盖上盖子，全程小火‼️切记全程小火，慢慢细火慢焗20分钟",
+     "image": {
+      "local": "images/2026-12-01/steps/104371570-6.jpg",
+      "source": "https://i2.chuimg.com/0714e95487dd4defb4e32141efa7d1c3_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "焗干后趁高温撒根香菜，吸吸味道",
+     "image": {
+      "local": "images/2026-12-01/steps/104371570-7.jpg",
+      "source": "https://i2.chuimg.com/821c53e712ef4701bc03d71b31979e08_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "大功告成了，这道菜底部的姜片蒜头有小小烧糊都为正常，要做到干身，会有一点交木有问题。",
+     "image": {
+      "local": "images/2026-12-01/steps/104371570-8.jpg",
+      "source": "https://i2.chuimg.com/08c316be7dc7454e94468750a210ad99_4032w_3024h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "鱼肉弹性鲜甜，原汁原味。咸而不腻。",
+     "image": {
+      "local": "images/2026-12-01/steps/104371570-9.jpg",
+      "source": "https://i2.chuimg.com/7e7e918a528d4ec08346fd7d0a4a9383_4032w_3024h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "102251191",
+   "name": "奶粉土司",
+   "url": "https://www.xiachufang.com/recipe/102251191/",
+   "author": "烘培hongpei",
+   "score": 7.7,
+   "made": 10,
+   "desc": "这个是第四次做了，第一次用四方盒子做的，上面颜色有点深，第二次做的也成功，第三次做了双份，因盒子不同，考出的颜色也不同，而且牛奶控制不好，面活的有点硬，考出来也差一点，这次我是小心再小心，总算有点成就，180上下火35分钟，刚好，不同烤箱温度都会有不同，我也是参照各个大厨的经验摸索出来的😁",
+   "ingredients": [
+    {
+     "name": "高筋面粉",
+     "amount": "230克"
+    },
+    {
+     "name": "鸡蛋一个+水《或者换牛奶》",
+     "amount": "140克"
+    },
+    {
+     "name": "奶粉",
+     "amount": "20克"
+    },
+    {
+     "name": "白糖",
+     "amount": "30克"
+    },
+    {
+     "name": "玉米油",
+     "amount": "30克"
+    },
+    {
+     "name": "孝母粉",
+     "amount": "3克"
+    },
+    {
+     "name": "盐",
+     "amount": "5克"
+    }
+   ],
+   "stepCount": 2,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 8
+   },
+   "image": {
+    "local": "images/2026-12-01/102251191.jpg",
+    "source": "https://i2.chuimg.com/63b2ad761a1311e7947d0242ac110002_1508w_1757h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "步骤没有拍图片，只有做成的成品，大家可以参照别人的方子来就可以了，步骤都是一样的，，😜",
+     "image": {
+      "local": "images/2026-12-01/steps/102251191-1.jpg",
+      "source": "https://i2.chuimg.com/15052f941a1511e7947d0242ac110002_1508w_1757h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "我这个的普通面粉，高筋粉没了 ，就是小麦粉做的，是手揉的出模的，而且是一次发酵的，没有二次发酵哦，",
+     "image": {
+      "local": "images/2026-12-01/steps/102251191-2.jpg",
+      "source": "https://i2.chuimg.com/18fce5921a1511e7947d0242ac110002_2016w_1508h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107424938",
+   "name": "蒜香烤鱼",
+   "url": "https://www.xiachufang.com/recipe/107424938/",
+   "author": "七月姐姐家的小厨房",
+   "score": 7.8,
+   "made": 11,
+   "desc": "天气越来越凉，秋冬季节吃个暖烘烘的烤鱼，别提有多美了～家里买了一口浅口砂锅，今天学着第一次来做烤鱼，因为家里人有老人小孩，所以这次没有放辣椒🌶，做的是蒜香烤鱼，非常成功，也很好吃～用心学做菜的姐姐们，总能做好～",
+   "ingredients": [
+    {
+     "name": "鲈鱼/草鱼",
+     "amount": "1条（两斤以下）"
+    },
+    {
+     "name": "洋葱",
+     "amount": "1个"
+    },
+    {
+     "name": "芹菜",
+     "amount": "1根/1把"
+    },
+    {
+     "name": "莲藕",
+     "amount": "1节"
+    },
+    {
+     "name": "金针菇",
+     "amount": "1把"
+    },
+    {
+     "name": "豆腐皮",
+     "amount": "1张（1.5元）"
+    },
+    {
+     "name": "黄豆芽",
+     "amount": "1把（适量）"
+    },
+    {
+     "name": "腐竹",
+     "amount": "适量"
+    },
+    {
+     "name": "淀粉",
+     "amount": "适量"
+    },
+    {
+     "name": "姜葱蒜",
+     "amount": "适量"
+    },
+    {
+     "name": "红花椒",
+     "amount": "适量"
+    },
+    {
+     "name": "青花椒",
+     "amount": "适量"
+    },
+    {
+     "name": "料酒",
+     "amount": "适量"
+    },
+    {
+     "name": "啤酒",
+     "amount": "1听"
+    },
+    {
+     "name": "烤鱼酱料（蒜香味）",
+     "amount": "半包"
+    },
+    {
+     "name": "白胡椒粉",
+     "amount": "适量"
+    },
+    {
+     "name": "孜然",
+     "amount": "适量"
+    },
+    {
+     "name": "鸡精",
+     "amount": "适量"
+    },
+    {
+     "name": "盐",
+     "amount": "适量"
+    },
+    {
+     "name": "白芝麻",
+     "amount": "适量"
+    },
+    {
+     "name": "香菜",
+     "amount": "适量"
+    },
+    {
+     "name": "花生米",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 43,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 9
+   },
+   "image": {
+    "local": "images/2026-12-01/107424938.jpg",
+    "source": "https://i2.chuimg.com/544f6a0c7b2f4e3c87937ab817c5ec5f_750w_924h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "首先先从处理鱼开始，市场上买的鱼，让师傅开个背，不要从肚子上剖开，要从背部剖开，内脏、黑膜、鱼的牙齿等都去除，用小刀刮去鱼身上的粘液，这粘液会增加腥味，所以刮去比较好。鱼鳍全部剪掉，尾巴也修剪一下。接下来是刀花，鱼背斜着打上刀花，到鱼尾巴处就不要打了，容易断，肚子上的刀花稍微短一点、浅一点。",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-1.jpg",
+      "source": "https://i2.chuimg.com/d0f0205582a546b480ab39979cc813d0_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "盆里加强姜、葱、盐和适量的胡椒粉，注意不喜欢胡椒粉的少放，不能放太多",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-2.jpg",
+      "source": "https://i2.chuimg.com/5f905e7d591747daa0c5b8733738b9a5_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "放上料酒",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-3.jpg",
+      "source": "https://i2.chuimg.com/3adb80f5b49a4ff6ab595f2574f7d2da_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "带上手套用手抓出料汁",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-4.jpg",
+      "source": "https://i2.chuimg.com/216fd5e867f64c22a73a16eb146d71ab_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "把鱼放入腌制，全身都抹上腌鱼料汁，大概腌制20-30分钟就好",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-5.jpg",
+      "source": "https://i2.chuimg.com/86cc1410ec7d46b3b8d5a894becf1cc2_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "腌制中的鱼",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-6.jpg",
+      "source": "https://i2.chuimg.com/8328accc708b433bb18df74427119164_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "然后准备配菜，金针菇洗好",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-7.jpg",
+      "source": "https://i2.chuimg.com/20557444dae8413e8251b4baf24f63bb_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "莲藕切好，用水去掉多余淀粉",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-8.jpg",
+      "source": "https://i2.chuimg.com/c45c9ba2197c4add9dba5bbd1f775197_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "黄豆芽洗好",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-9.jpg",
+      "source": "https://i2.chuimg.com/2adae9ad9f6d4f99a4191d464a2c363f_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "洋葱和芹菜洗好、切好",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-10.jpg",
+      "source": "https://i2.chuimg.com/eb0c31c8b4a24b1387dfad550224445b_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "豆皮切好，切豆皮如果是重叠切的，切好以后要一张张分开。这里也可以换成腐竹，腐竹更好吃～",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-11.jpg",
+      "source": "https://i2.chuimg.com/445586ad47d64350a119b9e319c87023_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "姜葱蒜准备好，都要准备大颗粒的，方便下油锅剪。葱花准备好，有香菜的、白芝麻、花生米的也准备好",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-12.jpg",
+      "source": "https://i2.chuimg.com/c5d3937db0654cfc9fe03b9d70616453_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "准备好一个砂锅，先放上洋葱和芹菜打底，平铺锅底",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-13.jpg",
+      "source": "https://i2.chuimg.com/628d949666d847588af061decc63e6d4_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 14,
+     "text": "放莲藕",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-14.jpg",
+      "source": "https://i2.chuimg.com/695e4317459c470eb6b93e006a5a3adc_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 15,
+     "text": "放豆芽",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-15.jpg",
+      "source": "https://i2.chuimg.com/1a74d84304764ab0bbd88caa20dadb94_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 16,
+     "text": "放金针菇",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-16.jpg",
+      "source": "https://i2.chuimg.com/b920d45dfe7f43ef96b96029f8684e5a_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 17,
+     "text": "放豆皮或者腐竹",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-17.jpg",
+      "source": "https://i2.chuimg.com/9b95da2c45d647a5b94270044c3aca9d_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 18,
+     "text": "这个时候鱼腌制得差不多了，捞出鱼，去掉料汁，控干鱼的水分，用厨房纸巾去掉多鱼的水分，防止煎鱼的时候不会蹦油",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-18.jpg",
+      "source": "https://i2.chuimg.com/436cae349c484dfbbf6d583424273402_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 19,
+     "text": "准备足量的淀粉，玉米淀粉或者红薯淀粉都可以，用淀粉抹均鱼身",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-19.jpg",
+      "source": "https://i2.chuimg.com/a063fae17c834943a51e7e23f7d86f49_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 20,
+     "text": "前后、里外都抹上，准备开始煎鱼",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-20.jpg",
+      "source": "https://i2.chuimg.com/2500a8c7ad5144fbac6b5d1d79002660_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 21,
+     "text": "煎鱼鱼皮不破的秘诀就是“热锅冷油”，先准备一只锅，先放在炉上烤干水分，再烤热，烤到锅有点泛白，锅体已经很热了",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-21.jpg",
+      "source": "https://i2.chuimg.com/fccdaa52e3ed4e57bb2e7aba056e76df_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 22,
+     "text": "放入油再热锅，使油充分浸润锅体，油也加热到冒烟",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-22.jpg",
+      "source": "https://i2.chuimg.com/9dc013cc747343ea99550af26ac9bd88_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 23,
+     "text": "把热油倒出来，用小碗装起来，这个油也不要倒掉，后面有用处不浪费",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-23.jpg",
+      "source": "https://i2.chuimg.com/6915b16310d54b3d99cc344b98aee7ce_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 24,
+     "text": "锅里再加上冷油，先提着鱼头，先煎鱼尾巴，大的鱼后面几乎都煎不到了，所以先把鱼尾巴煎好",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-24.jpg",
+      "source": "https://i2.chuimg.com/2572d1d12f8344c88cbc31bb145c541e_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 25,
+     "text": "鱼尾巴差不多了，放入整个鱼身，开始煎鱼身和鱼头，最开始不要去动它，很容易破皮，慢慢煎至定型，动一动锅体，它就能动了，转一转锅体，它就能在里面转动了，非常的丝滑",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-25.jpg",
+      "source": "https://i2.chuimg.com/00dbdb11c1c3443db33b7b90fdef6db3_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 26,
+     "text": "煎好一面再煎另外一面",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-26.jpg",
+      "source": "https://i2.chuimg.com/4343354d6c6e449281121070977bb37b_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 27,
+     "text": "煎至金黄色以后，就可以放到砂锅上面了，趁热撒上孜然粉，增加香味",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-27.jpg",
+      "source": "https://i2.chuimg.com/df9c9f7d5fef43f0a4748c5f6759f196_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 28,
+     "text": "接下来是炒酱料，油锅下姜、葱白、蒜",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-28.jpg",
+      "source": "https://i2.chuimg.com/f17fc4fdb71645c2aa73d9d490eb181b_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 29,
+     "text": "加入一点红花椒和青花椒，增加麻味，炒的时候用小火，大火容易炒糊",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-29.jpg",
+      "source": "https://i2.chuimg.com/921813295d7b43579ec6854931afd6a3_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 30,
+     "text": "加入半包烤鱼酱料，炒香。喜欢辣椒🌶的，这个环节可以加入辣椒，炒香",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-30.jpg",
+      "source": "https://i2.chuimg.com/bdefcfd885e340318c41c1c2808087dc_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 31,
+     "text": "加入一听啤酒",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-31.jpg",
+      "source": "https://i2.chuimg.com/464ad21ad5c542b285cd1e25fbeea0a3_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 32,
+     "text": "再加上适量的清水",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-32.jpg",
+      "source": "https://i2.chuimg.com/a9ae4224e6294e44b5afdec2d2816fd0_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 33,
+     "text": "煮开，放入适当的盐和鸡精，也可以加点胡椒粉，不喜欢的也可以不放，煮2-3分钟。喜欢吃辣的朋友们，这个料汁烧好以后，可以另起油锅，放入辣椒干稍微热一下就行，在倒完料汁后，再倒辣椒干油到鱼表面",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-33.jpg",
+      "source": "https://i2.chuimg.com/b3b0e551c4e8435aa594d8eda5c42d0c_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 34,
+     "text": "烧好的调料倒入砂锅，倒入后大概半锅的样子，不要太多，也不要太少。有油炒辣椒🌶的这个时候可以浇在鱼身上了。",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-34.jpg",
+      "source": "https://i2.chuimg.com/b61b527bcbb949b3a1ad0aad3eb49f82_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 35,
+     "text": "盖上锅盖煮开，再煮一会儿，配菜都熟了就可以了",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-35.jpg",
+      "source": "https://i2.chuimg.com/a9764660921e40eaa455c5b4db12010b_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 36,
+     "text": "撒上葱花，有白芝麻、花生米和香菜的撒上也可以",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-36.jpg",
+      "source": "https://i2.chuimg.com/2a653b84d5024f99ae374704c10f699c_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 37,
+     "text": "一锅香喷喷的烤鱼就做好了",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-37.jpg",
+      "source": "https://i2.chuimg.com/92e2dc48a33c4248a90b704acc6aebea_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 38,
+     "text": "真的非常香～一上桌就是主角～",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-38.jpg",
+      "source": "https://i2.chuimg.com/26bd8faa01f448e39805a5f89cdfa983_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 39,
+     "text": "这是放上辣椒干的烤鱼",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-39.jpg",
+      "source": "https://i2.chuimg.com/cb32b4561838439fa61d7f84630814e2_619w_429h.jpg"
+     }
+    },
+    {
+     "n": 40,
+     "text": "放花生米和白芝麻，很香",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-40.jpg",
+      "source": "https://i2.chuimg.com/05f819522aff4e29b482381e53e9d4ca_750w_924h.jpg"
+     }
+    },
+    {
+     "n": 41,
+     "text": "重口的多放辣椒，特别下饭",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-41.jpg",
+      "source": "https://i2.chuimg.com/c56c85c6bcf0484bb157ef2967a45b71_800w_800h.jpg"
+     }
+    },
+    {
+     "n": 42,
+     "text": "味道美极了～",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-42.jpg",
+      "source": "https://i2.chuimg.com/9de18265277543eb975cd486f0a0a0b2_800w_1066h.jpg"
+     }
+    },
+    {
+     "n": 43,
+     "text": "这是第二次做的，放了土豆、腐竹、花生和香菜～",
+     "image": {
+      "local": "images/2026-12-01/steps/107424938-43.jpg",
+      "source": "https://i2.chuimg.com/98ef57f31f94407daf3c29a664fa734d_1280w_960h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "106840533",
+   "name": "红糖开花馒头",
+   "url": "https://www.xiachufang.com/recipe/106840533/",
+   "author": "haiven-简单美食",
+   "score": null,
+   "made": 10,
+   "desc": "相信大家都吃过馒头吧，馒头的做法有多种，如白面大馒头，奶香小馒头，刀切馒头，杂粮馒头等，而今天要分享的这款红糖开花馒头，大家可能比较少吃。之所以叫开花馒头，就是因为做出来的馒头都是炸开了一样，像开了花一样的效果，不仅好看，而且好吃。自己在家做红糖开花馒头其实也是比较容易的，和普通白面馒头做法差别不大，不同的是最后把面剂做成一个个馒头生胚的时候，揉面手法有所不同，这也是馒头开花的关键，下面就一起来看看是如何制作的吧。",
+   "ingredients": [
+    {
+     "name": "中筋面粉",
+     "amount": "500克"
+    },
+    {
+     "name": "红糖",
+     "amount": "100克"
+    },
+    {
+     "name": "热水",
+     "amount": "260克"
+    },
+    {
+     "name": "酵母（耐高糖）",
+     "amount": "5克"
+    },
+    {
+     "name": "小苏打（可选）",
+     "amount": "5克"
+    },
+    {
+     "name": "食用油",
+     "amount": "30克"
+    },
+    {
+     "name": "红枣碎（可选）",
+     "amount": "1大把"
+    }
+   ],
+   "stepCount": 12,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 10
+   },
+   "image": {
+    "local": "images/2026-12-01/106840533.jpg",
+    "source": "https://i2.chuimg.com/02e3738ac11641a28fc712703eee95f9_1500w_1080h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "碗中放100克【红糖】，加260克【温水】搅拌融化，等放凉到35度以下，加5克耐高糖【酵母】，搅拌融化。",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-1.jpg",
+      "source": "https://i2.chuimg.com/4aefd1c752f54c26b404ed5ce6161ae5_482w_500h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "加500克【面粉】，搅拌成絮状，加30克【食用油】，揉成光滑的面团。",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-2.jpg",
+      "source": "https://i2.chuimg.com/1ec74ae38002412e9ca61415527a2190_481w_500h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "盖上保鲜膜或盖子，放温暖处发酵至2~2.5倍大（夏天约40分钟，冬天1个多小时或放温暖处发酵）。",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-3.jpg",
+      "source": "https://i2.chuimg.com/dce6e9baab194a28b24d9ca92f2d5c54_482w_490h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "醒发好后，加5克的【小苏打水】(小苏打加少量水融化)，揉均匀。",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-4.jpg",
+      "source": "https://i2.chuimg.com/1e6508a3717d4842920049a7ce144def_530w_540h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "再移到揉面垫上（先撒一层干面粉防粘），加1把准备好的【红枣碎】一起揉面排气（约3分钟左右）。",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-5.jpg",
+      "source": "https://i2.chuimg.com/25a0042af7b44f4891a4f2222707fb3b_482w_490h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "再然后搓成长条，切成均匀大小的剂子（也可以用手直接揪成剂子）。",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-6.jpg",
+      "source": "https://i2.chuimg.com/10ae22d0d1c649d3b9d7619835f6620d_530w_556h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "把每个剂子由外向内的折叠揉面（这是蒸出来开花的关键），大概要折叠十几次。☆末尾有动态图.gif",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-7.jpg",
+      "source": "https://i2.chuimg.com/2063ef9b4b474372b85d06d96d040b85_389w_391h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "最后在顶部虎口处不需要收太紧，稍微捏一下就可以，如图。",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-8.jpg",
+      "source": "https://i2.chuimg.com/f720f5ff45ce4f799cc60964f621d407_410w_413h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "剂口朝上，放入蒸屉中，二次醒发10分钟。",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-9.jpg",
+      "source": "https://i2.chuimg.com/3a2fd3b8440446258a776c8c2582f29e_527w_550h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "锅中水烧开，大火蒸15分钟，关火焖5分钟，即可出锅。",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-10.jpg",
+      "source": "https://i2.chuimg.com/039cf69775034edcbd5d499173d7a97c_530w_550h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "蓬松宣软，比面包还好吃！",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-11.jpg",
+      "source": "https://i2.chuimg.com/9571cd0bb84b4e70b02cdbd110465d08_503w_511h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "☆揉馒头动态图.gif",
+     "image": {
+      "local": "images/2026-12-01/steps/106840533-12.jpg",
+      "source": "https://i2.chuimg.com/60b07101d4bc4cf1b78a336458725352_262w_267h.gif"
+     }
+    }
+   ]
+  },
+  {
+   "id": "102272144",
+   "name": "鲍鱼仔海珍花菇汤，鲜掉眉毛香掉下巴，护肝健肾",
+   "url": "https://www.xiachufang.com/recipe/102272144/",
+   "author": "一品汤盛煲喜欢",
+   "score": 8.0,
+   "made": 10,
+   "desc": "老话说“鲜得眉毛掉下来，香掉下巴“，吃的就是它-鲍鱼!海珍花菇黄芪汤不光有海味珍品的鲍鱼仔，还有味道香郁的茶花菇、形影不离的沙参与玉竹，甘甜的无花果和枸杞，鲜美的味道你尝了才算知道？",
+   "ingredients": [
+    {
+     "name": "鲍鱼仔",
+     "amount": "10g"
+    },
+    {
+     "name": "花菇",
+     "amount": "20g"
+    },
+    {
+     "name": "枸杞",
+     "amount": "5g"
+    },
+    {
+     "name": "无花果",
+     "amount": "10g"
+    },
+    {
+     "name": "玉竹",
+     "amount": "10g"
+    },
+    {
+     "name": "蜜枣",
+     "amount": "20g"
+    },
+    {
+     "name": "鸡肉",
+     "amount": "500g"
+    },
+    {
+     "name": "盐",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 7,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 11
+   },
+   "image": {
+    "local": "images/2026-12-01/102272144.jpg",
+    "source": "https://i2.chuimg.com/cfe1919387a141758c78eccfc5065dec_1280w_1024h.jpg"
+   },
+   "category": "汤羹",
+   "steps": [
+    {
+     "n": 1,
+     "text": "准备好食材；",
+     "image": {
+      "local": "images/2026-12-01/steps/102272144-1.jpg",
+      "source": "https://i2.chuimg.com/9fa0a67289c945578c9831019335d08d_1920w_1080h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "鲍鱼干用水加姜片泡一晚上，切花刀待用；",
+     "image": {
+      "local": "images/2026-12-01/steps/102272144-2.jpg",
+      "source": "https://i2.chuimg.com/480522e9e78b40b19659c569e548c4c2_1920w_1080h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "花菇泡2-3小时变软后洗净即可；",
+     "image": {
+      "local": "images/2026-12-01/steps/102272144-3.jpg",
+      "source": "https://i2.chuimg.com/602a553456f24a3abcee5a5346642972_1920w_1080h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "枸杞冲洗干净；",
+     "image": {
+      "local": "images/2026-12-01/steps/102272144-4.jpg",
+      "source": "https://i2.chuimg.com/e429ecbabc6e4b3b854b612dce53696f_1920w_1080h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "排骨冷水下锅，煮开3-5分钟；",
+     "image": {
+      "local": "images/2026-12-01/steps/102272144-5.jpg",
+      "source": "https://i2.chuimg.com/94336defd8a44410a0b169aad0397a31_1920w_1080h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "所有材料下锅，加2.5L冷水；",
+     "image": {
+      "local": "images/2026-12-01/steps/102272144-6.jpg",
+      "source": "https://i2.chuimg.com/249d9379c1f2457890492df0fa1ef6bd_1920w_1080h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "大火将汤煮开，转小火煮2小时，起锅前加适量的盐。",
+     "image": {
+      "local": "images/2026-12-01/steps/102272144-7.jpg",
+      "source": "https://i2.chuimg.com/374e074f394a43d6988fc7da06d4aaca_1920w_1080h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "103411264",
+   "name": "葱香啫排骨",
+   "url": "https://www.xiachufang.com/recipe/103411264/",
+   "author": "陈皮梅大嫂",
+   "score": 7.2,
+   "made": 10,
+   "desc": "有次家里煮排骨，本来是想煮我最爱的高升排骨，结果发现家里没有糖了(๑°⌓°๑)，然后临时改变了做法，结果被老黄夸了好多次，说这样做真好吃，还问我这叫什么排骨，我说我还没想好呢…现在把做法整理出来，就当记录一下这个被老黄说比高升排骨还好吃的做法（老黄不爱甜口的菜），也分享给跟老黄同样口味的人~",
+   "ingredients": [
+    {
+     "name": "排骨",
+     "amount": "一根"
+    },
+    {
+     "name": "酱油",
+     "amount": "三汤匙（喝汤那种陶瓷汤匙）"
+    },
+    {
+     "name": "生粉",
+     "amount": "少许"
+    },
+    {
+     "name": "葱白",
+     "amount": "五六根"
+    },
+    {
+     "name": "葱",
+     "amount": "两棵"
+    },
+    {
+     "name": "蒜头",
+     "amount": "三四瓣"
+    },
+    {
+     "name": "料酒",
+     "amount": "一汤匙"
+    }
+   ],
+   "stepCount": 3,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 12
+   },
+   "image": {
+    "local": "images/2026-12-01/103411264.jpg",
+    "source": "https://i2.chuimg.com/d68adab655ae412c988233f984ff73c5_2133w_1600h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "排骨清洗干净之后用冷水浸泡半个小时左右去除血水，然后加入酱油和生粉腌十分钟以上，生粉不要太多，太多容易糊锅。",
+     "image": {
+      "local": "images/2026-12-01/steps/103411264-1.jpg",
+      "source": "https://i2.chuimg.com/995c2b36b2794c569e42921076c4fa78_1440w_1080h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "锅里放油爆香葱白和蒜瓣，保持大火，将排骨下锅翻炒，炒至表面变色之后加入一勺料酒，翻炒至酒精挥发，调至中火，盖上锅盖焖大概三分钟。",
+     "image": {
+      "local": "images/2026-12-01/steps/103411264-2.jpg",
+      "source": "https://i2.chuimg.com/3667d9ec7f7840b6ad91aa90790d0a1a_1346w_1010h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "把葱段放进去，翻炒均匀既可出锅。",
+     "image": {
+      "local": "images/2026-12-01/steps/103411264-3.jpg",
+      "source": "https://i2.chuimg.com/d4d8b16cacea4ef1baee88ef15bfa318_2133w_1600h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "106960032",
+   "name": "柿柿如意椰香拿铁",
+   "url": "https://www.xiachufang.com/recipe/106960032/",
+   "author": "辰辰妈8665",
+   "score": 9.0,
+   "made": 11,
+   "desc": null,
+   "ingredients": [
+    {
+     "name": "咖啡",
+     "amount": "10克"
+    },
+    {
+     "name": "柿子",
+     "amount": "1个"
+    },
+    {
+     "name": "椰奶",
+     "amount": "150克"
+    }
+   ],
+   "stepCount": 6,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 13
+   },
+   "image": {
+    "local": "images/2026-12-01/106960032.jpg",
+    "source": "https://i2.chuimg.com/01a81667ff1d403990b868d3cd8cabe4_1280w_1706h.jpg"
+   },
+   "category": "饮品",
+   "steps": [
+    {
+     "n": 1,
+     "text": "食材",
+     "image": {
+      "local": "images/2026-12-01/steps/106960032-1.jpg",
+      "source": "https://i2.chuimg.com/5f8f5fa199c24c24ac11111305675f86_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "柿子去皮后放入碗内捣成泥",
+     "image": {
+      "local": "images/2026-12-01/steps/106960032-2.jpg",
+      "source": "https://i2.chuimg.com/c0ed11f3868a41ed94514120fa8fc393_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "用勺子刮着柿子泥涂到杯壁上",
+     "image": {
+      "local": "images/2026-12-01/steps/106960032-3.jpg",
+      "source": "https://i2.chuimg.com/0d97c761ce504a91971ebeaf8d31548d_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "加入椰奶",
+     "image": {
+      "local": "images/2026-12-01/steps/106960032-4.jpg",
+      "source": "https://i2.chuimg.com/9a69b344273747b59c67e2a51bcf30d5_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "黑咖啡冲好后沿勺子壁倒入杯内",
+     "image": {
+      "local": "images/2026-12-01/steps/106960032-5.jpg",
+      "source": "https://i2.chuimg.com/0528b7a10640412f9d247b245d38f614_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "做好啦",
+     "image": {
+      "local": "images/2026-12-01/steps/106960032-6.jpg",
+      "source": "https://i2.chuimg.com/d518a422408a47238bda088fd0a78985_1280w_1706h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107500105",
+   "name": "海鲜粉丝煲",
+   "url": "https://www.xiachufang.com/recipe/107500105/",
+   "author": "艾_米尔",
+   "score": 8.1,
+   "made": 11,
+   "desc": "粉丝松散不粘连的秘笈就是先干蒸再浸泡；",
+   "ingredients": [
+    {
+     "name": "粉丝",
+     "amount": "4把（180克）"
+    },
+    {
+     "name": "虾仁、鱿鱼",
+     "amount": "适量"
+    },
+    {
+     "name": "鸡蛋黄",
+     "amount": "1个"
+    },
+    {
+     "name": "大蒜",
+     "amount": "4瓣"
+    },
+    {
+     "name": "配菜",
+     "amount": "自选"
+    },
+    {
+     "name": "盐、花椒粉、白砂糖、老抽",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 10,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 14
+   },
+   "image": {
+    "local": "images/2026-12-01/107500105.jpg",
+    "source": "https://i2.chuimg.com/9d7505a7e7fc4b09a4721b9ef6a575d2_3236w_2560h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "最好选豌豆粉丝；",
+     "image": {
+      "local": "images/2026-12-01/steps/107500105-1.jpg",
+      "source": "https://i2.chuimg.com/ba23e947530d486796f09f47c65b4a15_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "干蒸10分钟；",
+     "image": {
+      "local": "images/2026-12-01/steps/107500105-2.jpg",
+      "source": "https://i2.chuimg.com/e2ad0255f86945cfbd15f2b2d1848d08_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "浸泡在凉水中，10-15分钟，泡软即可；",
+     "image": {
+      "local": "images/2026-12-01/steps/107500105-3.jpg",
+      "source": "https://i2.chuimg.com/b793046e4e6d404388f2766ba8b8385e_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "控干水分，剪成寸段；",
+     "image": {
+      "local": "images/2026-12-01/steps/107500105-4.jpg",
+      "source": "https://i2.chuimg.com/b5d0a3210b214c77a861caf3d1fd754c_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "加入蛋黄、老抽，搅拌均匀；",
+     "image": {
+      "local": "images/2026-12-01/steps/107500105-5.jpg",
+      "source": "https://i2.chuimg.com/78b7735c4aa646f2961e1a6554ac7bbf_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "就地取材，准备喜欢的配菜；",
+     "image": {
+      "local": "images/2026-12-01/steps/107500105-6.jpg",
+      "source": "https://i2.chuimg.com/f524156ef4ca4224aac0975b08d48427_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "热锅凉油，放入配菜和海鲜；",
+     "image": {
+      "local": "images/2026-12-01/steps/107500105-7.jpg",
+      "source": "https://i2.chuimg.com/eb52b8b11b74449db618460427892d3e_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "加入粉丝，转小火继续翻炒；",
+     "image": {
+      "local": "images/2026-12-01/steps/107500105-8.jpg",
+      "source": "https://i2.chuimg.com/9a2a1456085c4ec0912b7b85b9f783c2_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "调味，放入蒜末；",
+     "image": {
+      "local": "images/2026-12-01/steps/107500105-9.jpg",
+      "source": "https://i2.chuimg.com/6907349dc26b4820bc6e19c117298423_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "出锅装盘，粉丝入味松散不粘连；不控制的话可以炫一大盘，🤗🎶",
+     "image": {
+      "local": "images/2026-12-01/steps/107500105-10.jpg",
+      "source": "https://i2.chuimg.com/b0fb09c602ff4be49ae2b5e7982515d0_3236w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107229967",
+   "name": "生日蛋糕图合集",
+   "url": "https://www.xiachufang.com/recipe/107229967/",
+   "author": "hhh爱美食",
+   "score": null,
+   "made": 11,
+   "desc": "简单易上手的生日蛋糕图欣赏用于做蛋糕时灵感来源……不定时更新，看到好看的就会往上面加图源网络侵删🎂🔗https://www.xiachufang.com/recipe/107229761/；🔗https://www.xiachufang.com/recipe/107252444/；",
+   "ingredients": [
+    {
+     "name": "戚风蛋糕",
+     "amount": ""
+    },
+    {
+     "name": "奶油",
+     "amount": ""
+    },
+    {
+     "name": "水果",
+     "amount": ""
+    }
+   ],
+   "stepCount": 38,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 15
+   },
+   "image": {
+    "local": "images/2026-12-01/107229967.jpg",
+    "source": "https://i2.chuimg.com/f26e51b395d4410cbb629bad627111ce_827w_824h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "水果拼盘合集🍓🫐🥭",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-1.jpg",
+      "source": "https://i2.chuimg.com/9bbdb8ccb3bd415f9403f7fe52f84ccd_828w_1094h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "水果拼盘🥭🍓🫐",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-2.jpg",
+      "source": "https://i2.chuimg.com/1ded254fef5d4f9cb443f283a2a63f47_828w_1047h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "水果拼盘🥭🫐",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-3.jpg",
+      "source": "https://i2.chuimg.com/8c181a1966a94c27b800437be1e596ff_828w_1098h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "水果拼盘🥭🫐",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-4.jpg",
+      "source": "https://i2.chuimg.com/7e068689c36d424fbd81fa39132e9a47_827w_1100h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "花心拼盘🥭",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-5.jpg",
+      "source": "https://i2.chuimg.com/e8005b98c82d4522b0045f0894c9bb74_828w_1337h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "花心四叶草拼盘🥭",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-6.jpg",
+      "source": "https://i2.chuimg.com/239c50c895004930a5604aa6fa2bba54_828w_1094h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "芒果🥭蛋糕",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-7.jpg",
+      "source": "https://i2.chuimg.com/9f4d7db914d14217b44d8fef1b2cd961_827w_846h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "芒果🥭青提",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-8.jpg",
+      "source": "https://i2.chuimg.com/16d742606d794dd4b4e0fcf3da6d3c69_828w_1099h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "草莓🍓合集",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-9.jpg",
+      "source": "https://i2.chuimg.com/0d451ee4d9c04f719422c12557836391_827w_824h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "草莓🍓",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-10.jpg",
+      "source": "https://i2.chuimg.com/a7c9b549c2ea45d4943fc7171a470e2c_827w_1099h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "草莓🍓",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-11.jpg",
+      "source": "https://i2.chuimg.com/ed1e26dd644b4b66810cdeece0b9be61_828w_1100h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "草莓🍓",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-12.jpg",
+      "source": "https://i2.chuimg.com/5a160e1a9b204c54b3e396e28e14f090_827w_1096h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "草莓🍓",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-13.jpg",
+      "source": "https://i2.chuimg.com/41fdd2748e46402ea57ea7677abd4da3_827w_1096h.jpg"
+     }
+    },
+    {
+     "n": 14,
+     "text": "草莓🍓",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-14.jpg",
+      "source": "https://i2.chuimg.com/7cbf736a147f4e6196f92b4df6d34901_827w_1098h.jpg"
+     }
+    },
+    {
+     "n": 15,
+     "text": "草莓🍓",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-15.jpg",
+      "source": "https://i2.chuimg.com/430442ca0518438cbafcf8868e83b970_827w_1098h.jpg"
+     }
+    },
+    {
+     "n": 16,
+     "text": "草莓🍓雪人☃️",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-16.jpg",
+      "source": "https://i2.chuimg.com/b6320ce2110e447daa48158775be319f_827w_1097h.jpg"
+     }
+    },
+    {
+     "n": 17,
+     "text": "圣诞草莓🍓☃️",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-17.jpg",
+      "source": "https://i2.chuimg.com/4539733ca14245009d993af7b73c5c7f_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 18,
+     "text": "草莓🍓圣诞🎄☃️",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-18.jpg",
+      "source": "https://i2.chuimg.com/cc43b1df6b2d4c7db12deb3a8dbeed6e_828w_1102h.jpg"
+     }
+    },
+    {
+     "n": 19,
+     "text": "草莓🍓圣诞🎄☃️",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-19.jpg",
+      "source": "https://i2.chuimg.com/2b217bcd4dfc4d88b0748541f0695774_827w_1099h.jpg"
+     }
+    },
+    {
+     "n": 20,
+     "text": "草莓🍓圣诞🎄",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-20.jpg",
+      "source": "https://i2.chuimg.com/60719fdc4e2c46fd9af332136f5d7eb9_828w_1100h.jpg"
+     }
+    },
+    {
+     "n": 21,
+     "text": "蓝莓🫐果酱奶油蛋糕",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-21.jpg",
+      "source": "https://i2.chuimg.com/bd1fc0568fbc49e9a10fb111925bdb1e_827w_1099h.jpg"
+     }
+    },
+    {
+     "n": 22,
+     "text": "奥利奥 蓝莓🫐饼干～",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-22.jpg",
+      "source": "https://i2.chuimg.com/2c32beebf42a4f1abfc4ea6a6c5e8ad6_827w_1094h.jpg"
+     }
+    },
+    {
+     "n": 23,
+     "text": "4寸奥利奥萌黑小蛋糕",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-23.jpg",
+      "source": "https://i2.chuimg.com/ffa14be0efa149358cc0e8cc21aabbee_828w_1101h.jpg"
+     }
+    },
+    {
+     "n": 24,
+     "text": "火龙果🫐",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-24.jpg",
+      "source": "https://i2.chuimg.com/46aeda667a01453892ed36fd49db1843_828w_1103h.jpg"
+     }
+    },
+    {
+     "n": 25,
+     "text": "火龙果",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-25.jpg",
+      "source": "https://i2.chuimg.com/ccb6435d1c10491ba382e09f63c55e13_828w_1336h.jpg"
+     }
+    },
+    {
+     "n": 26,
+     "text": "火龙果🫐",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-26.jpg",
+      "source": "https://i2.chuimg.com/01805968a1374285b8a8d6f1efd91766_828w_1097h.jpg"
+     }
+    },
+    {
+     "n": 27,
+     "text": "火龙果青提双拼",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-27.jpg",
+      "source": "https://i2.chuimg.com/b7354337504d4ef7a93020cac773cb01_828w_1028h.jpg"
+     }
+    },
+    {
+     "n": 28,
+     "text": "青提合集",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-28.jpg",
+      "source": "https://i2.chuimg.com/230f839a26c24af29c1d70c316edb48b_827w_1099h.jpg"
+     }
+    },
+    {
+     "n": 29,
+     "text": "下图：香蕉🍌巧克力",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-29.jpg",
+      "source": "https://i2.chuimg.com/d2e74953f08d479188df65dd08bf7e6d_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 30,
+     "text": "香蕉🍌巧克力",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-30.jpg",
+      "source": "https://i2.chuimg.com/152bc07cac0f4d5cb15d05d8b43dff50_828w_1337h.jpg"
+     }
+    },
+    {
+     "n": 31,
+     "text": "焦糖香蕉🍌",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-31.jpg",
+      "source": "https://i2.chuimg.com/aecc08cba40e475fbe70be974ad8c844_828w_1333h.jpg"
+     }
+    },
+    {
+     "n": 32,
+     "text": "香蕉🍌",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-32.jpg",
+      "source": "https://i2.chuimg.com/f8b0813bc0314edd9d330c597abe167a_828w_1102h.jpg"
+     }
+    },
+    {
+     "n": 33,
+     "text": "香蕉🍌",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-33.jpg",
+      "source": "https://i2.chuimg.com/d48be4d3d08d4bdf8d7537d3ae5f14cc_828w_824h.jpg"
+     }
+    },
+    {
+     "n": 34,
+     "text": "巧克力香蕉🍌",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-34.jpg",
+      "source": "https://i2.chuimg.com/cd4b387a6eee44ed8655f25474be4c06_828w_1100h.jpg"
+     }
+    },
+    {
+     "n": 35,
+     "text": "红柚",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-35.jpg",
+      "source": "https://i2.chuimg.com/1d71910c3e0a4a748e02e16bef1d0e2f_828w_1096h.jpg"
+     }
+    },
+    {
+     "n": 36,
+     "text": "红柚",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-36.jpg",
+      "source": "https://i2.chuimg.com/21bed5d38eea46aba5f6b0b0860e5ea0_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 37,
+     "text": "红柚",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-37.jpg",
+      "source": "https://i2.chuimg.com/3d3e10011b1242efb7bedb49c3ebc074_827w_1096h.jpg"
+     }
+    },
+    {
+     "n": 38,
+     "text": "小狗🐶",
+     "image": {
+      "local": "images/2026-12-01/steps/107229967-38.jpg",
+      "source": "https://i2.chuimg.com/41b2eab61cac4a118fbd4c8eb8b8b204_828w_1099h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "105891630",
+   "name": "花生酱核桃卷",
+   "url": "https://www.xiachufang.com/recipe/105891630/",
+   "author": "王光光光光",
+   "score": 8.8,
+   "made": 10,
+   "desc": "有点古早感觉的甜口花卷，里面撒了砂糖颗粒，和花生酱淡淡的咸味很匹配，核桃稍微碾碎点再加进去这样每一口都是香浓好味道～制作这次的花卷用到的机器是美美的松下DS900微蒸烤一体机，看名字就知道是集合了三种电器的一体机了。做这款面点需要的蒸、烤还有发酵功能，用它就能一台机器都搞定，比传统蒸锅更便捷、安全、有效率，加满水直接就能蒸，30秒快速出蒸汽，而且是直喷蒸汽能使加热更透彻。烤的方面，松下DS900腔体容积有27l，我们家庭最常用的28x28金盘和450g吐司盒放进去妥妥儿的，日常烤蛋糕卷、小面包什么都可以的。",
+   "ingredients": [
+    {
+     "name": "中筋面粉",
+     "amount": "200克"
+    },
+    {
+     "name": "水",
+     "amount": "100克"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "25克"
+    },
+    {
+     "name": "耐高糖酵母",
+     "amount": "2克"
+    },
+    {
+     "name": "食用油",
+     "amount": "8克"
+    },
+    {
+     "name": "泡打粉",
+     "amount": "2克"
+    },
+    {
+     "name": "花生酱",
+     "amount": "30-50g"
+    },
+    {
+     "name": "核桃仁",
+     "amount": "30g"
+    },
+    {
+     "name": "熟白芝麻",
+     "amount": "5g克"
+    },
+    {
+     "name": "白砂糖",
+     "amount": "少许"
+    }
+   ],
+   "stepCount": 15,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 16
+   },
+   "image": {
+    "local": "images/2026-12-01/105891630.jpg",
+    "source": "https://i2.chuimg.com/53991045c85d4d2facd624aeb90e5c39_2500w_1667h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "食材可以预先准备好，提前做好准备工作，在制作过程不容易失误。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-1.jpg",
+      "source": "https://i2.chuimg.com/fa33f01571784b03a6558172647ae7b9_2500w_1667h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "首先选择蒸烤箱的烘烤/预热功能，调到160度预热烤箱，预热完成后将核桃仁放入烤箱烘烤十分钟后取出。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-2.jpg",
+      "source": "https://i2.chuimg.com/fd48e65f8fa14911a6487d5c7dbc9a86_3132w_2349h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "稍微降温以后放入保鲜袋中敲碎一些，倒出放凉备用。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-3.jpg",
+      "source": "https://i2.chuimg.com/a55a629e8d0c421293b3910fbde49256_3132w_3132h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "面团材料全部放入厨师机中，搅拌至面团光滑。（手揉也是一样的，需要揉光滑）",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-4.jpg",
+      "source": "https://i2.chuimg.com/282160c4f99f4d158b17b0468314d913_3132w_3132h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "整理一下盖上保鲜膜，松弛10-分钟。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-5.jpg",
+      "source": "https://i2.chuimg.com/0e6b82438748408aab2371d503bbfb8a_2500w_1667h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "松弛完成后将面团取出，拍扁。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-6.jpg",
+      "source": "https://i2.chuimg.com/0d0035ccb7ec408ebf867b39e0b0e47e_2500w_1667h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "擀成长方形面皮，涂抹上花生酱，喜欢吃花生酱可以稍微多涂抹一些，注意底部不要涂抹到。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-7.jpg",
+      "source": "https://i2.chuimg.com/294a72414a874ac0b117b3b8dd50a4bc_2500w_1667h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "在花生酱上均匀的撒上核桃碎、熟白芝麻、细砂糖。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-8.jpg",
+      "source": "https://i2.chuimg.com/b4270d92b1e74974be847b7a225c3271_3132w_3132h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "卷起来，最后接合处捏紧。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-9.jpg",
+      "source": "https://i2.chuimg.com/2aef590ad6f54a1fb89cbcbb7c155e55_2500w_1667h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "卷起来以后再切开，切面朝上。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-10.jpg",
+      "source": "https://i2.chuimg.com/baa235f691504b5aa6764f41ab50144e_3132w_3132h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "每一个面坯底部都垫上一张小油纸，放入烤箱中准备发酵。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-11.jpg",
+      "source": "https://i2.chuimg.com/c04f676bd72c445d9e5d383aba2c1e6c_2500w_1667h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "选择发酵档位，时间30分钟，发酵到两倍大即可。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-12.jpg",
+      "source": "https://i2.chuimg.com/25e33b18e4c8480f801598de5a2f3588_3132w_3132h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "发酵到两倍大后就把机器水箱加满水，再安装回去。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-13.jpg",
+      "source": "https://i2.chuimg.com/ed5f8677cfab4398a49173a659d7075b_2500w_1667h.jpg"
+     }
+    },
+    {
+     "n": 14,
+     "text": "选择“纯蒸”-“3档蒸汽”-“12分钟”，最后按下开始键即可。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-14.jpg",
+      "source": "https://i2.chuimg.com/f64a8a19e0a04362a8181dae7cc61680_3132w_3132h.jpg"
+     }
+    },
+    {
+     "n": 15,
+     "text": "蒸好以后再闷3分钟就可以取出啦。",
+     "image": {
+      "local": "images/2026-12-01/steps/105891630-15.jpg",
+      "source": "https://i2.chuimg.com/18462488defa437c95d031baeb693b3e_2500w_1667h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "103819191",
+   "name": "巴黎布丁塔（flan parisien)",
+   "url": "https://www.xiachufang.com/recipe/103819191/",
+   "author": "杜纯纯洁",
+   "score": 8.2,
+   "made": 10,
+   "desc": "巴黎布丁塔、法式蛋奶派，超大号蛋挞简直超级美味～（此配方可制作2个直径20cm的布丁塔）",
+   "ingredients": [
+    {
+     "name": "低筋面粉",
+     "amount": "250g"
+    },
+    {
+     "name": "无盐黄油",
+     "amount": "180g"
+    },
+    {
+     "name": "食盐",
+     "amount": "4g"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "5g"
+    },
+    {
+     "name": "蛋黄",
+     "amount": "1个"
+    },
+    {
+     "name": "牛奶",
+     "amount": "50g"
+    },
+    {
+     "name": "香草精",
+     "amount": "少许"
+    },
+    {
+     "name": "橙皮屑",
+     "amount": "1/2个"
+    },
+    {
+     "name": "全脂牛奶",
+     "amount": "500g"
+    },
+    {
+     "name": "清水",
+     "amount": "450g"
+    },
+    {
+     "name": "全蛋",
+     "amount": "5个"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "200g"
+    },
+    {
+     "name": "玉米淀粉",
+     "amount": "70g"
+    },
+    {
+     "name": "香草荚",
+     "amount": "1-2根"
+    },
+    {
+     "name": "朗姆酒",
+     "amount": "13g"
+    },
+    {
+     "name": "镜面果胶",
+     "amount": "20g"
+    },
+    {
+     "name": "清水",
+     "amount": "5-8g"
+    }
+   ],
+   "stepCount": 9,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 17
+   },
+   "image": {
+    "local": "images/2026-12-01/103819191.jpg",
+    "source": "https://i2.chuimg.com/57bae29797f3422abfa56101d43f2c40_1620w_1080h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "一、首先制作甜酥塔皮面团部分：先将搓好的橙皮屑、蛋黄、牛奶、香草精、食盐、砂糖混合拌匀，备用",
+     "image": {
+      "local": "images/2026-12-01/steps/103819191-1.jpg",
+      "source": "https://i2.chuimg.com/269b644b19954773949b908834b431fb_1620w_1080h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "冷藏的无盐黄油切成小块，与过筛低粉混合倒入厨师机中，厨师机中速k字桨将二者混合搅打至如杏仁粉般的粗屑状",
+     "image": {
+      "local": "images/2026-12-01/steps/103819191-2.jpg",
+      "source": "https://i2.chuimg.com/71d6f92e513040afa609599bee15fc2f_1620w_1080h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "将步骤1中的混合液体加入到步骤2的粗屑中，厨师机继续中低速将混合物打匀，将混合好的面团倒在操作台上，用掌心将面团反复搓匀2-3次，至面团中没有黄油颗粒感即可（揉搓过多会导致面团变硬）",
+     "image": {
+      "local": "images/2026-12-01/steps/103819191-3.jpg",
+      "source": "https://i2.chuimg.com/3c035e01fc43428abdc33e75c2462e19_1620w_1080h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "将揉搓好的塔皮面团等分成两份，包入保鲜膜中送入冰箱冷藏至少30min，备用（冷藏过久面团会过硬，冷藏不应超过2h）",
+     "image": {
+      "local": "images/2026-12-01/steps/103819191-4.jpg",
+      "source": "https://i2.chuimg.com/5d700c8b37c0464ca240297bdf551423_1620w_1080h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "将冷藏好的面团取出，操作台撒上少许手粉防粘（低粉，配方份额外），将面团略为擀开后将面团夹在撒有手粉的油纸中擀成厚约2mm的面片（擀面皮时只要感觉面皮粘油纸，就撒手粉防粘，不要吝惜手粉），将面皮擀开后用小刀比照模具大小，裁出比模具大两指宽的圆形面片，用毛刷扫去面皮正反面多余手粉后送入冰箱冷藏约10min使其略为变硬，以方便后续嵌模",
+     "image": {
+      "local": "images/2026-12-01/steps/103819191-5.jpg",
+      "source": "https://i2.chuimg.com/8756eff2c7a64f6cb355611d06c69914_1620w_1080h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "将冷藏好的面皮取出，待其略微回温变软后嵌入模具中（模具内侧提前刷软化黄油，并送入冰箱冷藏一会儿），将嵌好模的塔皮送入冰箱冷藏至少1h，使其充分受冷回缩，将塔皮取出后用小刀削去多余塔皮，继续送回冰箱冷冻备用",
+     "image": {
+      "local": "images/2026-12-01/steps/103819191-6.jpg",
+      "source": "https://i2.chuimg.com/2aaa42b5269b49cab8a7974a040fb546_1640w_1080h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "二、接下来制作香草卡仕达酱：首先将牛奶、清水、一半的细纱糖、香草荚（刮籽带荚一起煮）混合加热至冒蒸气的状态，备用；将全蛋打散，加剩下的砂糖与过筛的淀粉混合打匀；将煮好的液态混合物冲入蛋液中拌匀，过筛后重新倒回锅中，电磁炉以100-120摄氏度的温度重新将混合物加热煮沸约1min，至混合物粘稠后倒入搅拌盆中（回火期间用蛋抽快速搅拌混合物避免混合物糊掉），隔冰水降温至手温后加入朗姆酒拌匀（搅拌降温过程中改用刮刀拌混合物，避免过度充入空气，防止后续烘烤时开裂）",
+     "image": {
+      "local": "images/2026-12-01/steps/103819191-7.jpg",
+      "source": "https://i2.chuimg.com/afa7ff72f27f46e19354bec141a059c5_1620w_1080h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "若制作好的香草卡仕达酱过粘，可用均质机或料理棒将混合物打稀后填入冷冻的塔皮中，用小号曲柄抹刀磨平卡仕达酱表面（卡仕达酱填入高度应与派皮等高或略低于塔皮1-2m，烘烤后才能与塔皮持平",
+     "image": {
+      "local": "images/2026-12-01/steps/103819191-8.jpg",
+      "source": "https://i2.chuimg.com/ddbbbfd778364a9fb1c2830d5c36b611_1620w_1080h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "烤箱预热上下火180摄氏度，烤箱中层烘烤布丁塔约40-50min，至蛋奶液表面上色后取出，室温放凉后脱模，移入冰箱冷藏至少3h，将光亮液所需镜面果胶加清水煮沸，刷在布丁塔表面，即可享用",
+     "image": {
+      "local": "images/2026-12-01/steps/103819191-9.jpg",
+      "source": "https://i2.chuimg.com/3335941a84424759a19473a4341d7894_1620w_1080h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "104094577",
+   "name": "润肺去燥汤/雪梨+无花果+海底椰+猪瘦肉",
+   "url": "https://www.xiachufang.com/recipe/104094577/",
+   "author": "蔡菜籽CL",
+   "score": 7.6,
+   "made": 10,
+   "desc": "不知不觉已经立秋了立秋已至酷热未退秋老虎肆虐无常……这个季节适合煲个润肺去燥汤作为广东师奶煲汤就跟煲粥那么简单一会建好菜谱不知有没有人看🙈🙈煲一个汤炒几个小菜然后静静等那个日出而作/日落未归值得你守候一生的爱人.......诶，诶，回来国庆长假不是让你煲剧哈煲汤、煲汤、煲汤.......🤣🤣",
+   "ingredients": [
+    {
+     "name": "猪瘦肉",
+     "amount": "200g"
+    },
+    {
+     "name": "海底椰",
+     "amount": "数片"
+    },
+    {
+     "name": "无花果",
+     "amount": "5个"
+    },
+    {
+     "name": "雪梨",
+     "amount": "1个"
+    },
+    {
+     "name": "陈皮",
+     "amount": "1小片"
+    },
+    {
+     "name": "鲜百合",
+     "amount": "1个"
+    },
+    {
+     "name": "太子参",
+     "amount": "少许"
+    },
+    {
+     "name": "食盐",
+     "amount": "少许"
+    },
+    {
+     "name": "清水",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 10,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 18
+   },
+   "image": {
+    "local": "images/2026-12-01/104094577.jpg",
+    "source": "https://i2.chuimg.com/0353d994f2e4477da29034a077a8d743_2448w_1836h.jpg"
+   },
+   "category": "汤羹",
+   "steps": [
+    {
+     "n": 1,
+     "text": "海底椰功效：止咳润肺",
+     "image": {
+      "local": "images/2026-12-01/steps/104094577-1.jpg",
+      "source": "https://i2.chuimg.com/224058a4768b445dbd9f9a15fdfdf621_1920w_1440h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "无花果功效：清热解毒、润肠通便、抗炎利咽",
+     "image": {
+      "local": "images/2026-12-01/steps/104094577-2.jpg",
+      "source": "https://i2.chuimg.com/adb095f1b4e0498a9a20e7c48df604a5_1920w_1767h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "材料一览图",
+     "image": {
+      "local": "images/2026-12-01/steps/104094577-3.jpg",
+      "source": "https://i2.chuimg.com/af4bdb2ab58d4fa783f82e9704fd3d75_3264w_2448h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "雪梨洗净，切块去芯，不用去皮",
+     "image": {
+      "local": "images/2026-12-01/steps/104094577-4.jpg",
+      "source": "https://i2.chuimg.com/f4a9ee681be04e0b978fb60a7a68f830_3264w_2448h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "材料冼净，浸泡一小会",
+     "image": {
+      "local": "images/2026-12-01/steps/104094577-5.jpg",
+      "source": "https://i2.chuimg.com/863338f61aab4b3694c841114f46ff48_3264w_2448h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "猪瘦肉洗净，冷水入锅，锅里放入两片姜，水开煮一分钟取出冲冷水。所有煲汤的肉类都应该这样焯水过冷河处理，去血水、去腥骚味。",
+     "image": {
+      "local": "images/2026-12-01/steps/104094577-6.jpg",
+      "source": "https://i2.chuimg.com/ceecbc71c0264bb9a24a0e23dcd50df2_3264w_2448h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "将雪🍐、瘦肉一起放入汤煲炖煮，水量自己掂量，中小火半小时，小火一小时",
+     "image": {
+      "local": "images/2026-12-01/steps/104094577-7.jpg",
+      "source": "https://i2.chuimg.com/bf34450f89244c7f824743a1f9cc2826_480w_384h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "这是煲了半小时的状态……",
+     "image": {
+      "local": "images/2026-12-01/steps/104094577-8.jpg",
+      "source": "https://i2.chuimg.com/9a2b397266da418194d70fb119f62044_480w_384h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "汤快喝完了，才想起煲好的状态没有拍图😂😂，赶紧补一张",
+     "image": {
+      "local": "images/2026-12-01/steps/104094577-9.jpg",
+      "source": "https://i2.chuimg.com/801f986d0ae04e388b6266976d2b1bc3_2448w_1836h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "此汤比较清淡，也不油腻，调入些许盐即可食用。",
+     "image": {
+      "local": "images/2026-12-01/steps/104094577-10.jpg",
+      "source": "https://i2.chuimg.com/20fe147bca6b46df97ff5ab872601642_2448w_1836h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "106583336",
+   "name": "腊鸭髀煲仔饭+生炒西兰花",
+   "url": "https://www.xiachufang.com/recipe/106583336/",
+   "author": "阿李厨房",
+   "score": 9.2,
+   "made": 11,
+   "desc": "又要到吃腊味的季节啦，今天就来个腊味煲仔饭！但这次用的是腊鸭髀做主角，还是多人分享装的。 这是阿李自创的一个方法，利用家里的煤气灶，和一个很普通都砂煲，就能很快速的煲好一锅煲仔饭。家里偶尔做一两顿腊味煲仔饭，不用转锅，不用管火力，也不用什么太高深的技术，更不用冒着烧手的风险，只需要卡住时间开关火，就能轻松做出来了。其他几款煲仔饭：瓦煲鸡饭：https://www.xiachufang.com/recipe/105980637/冬菇滑鸡煲仔饭：https://www.xiachufang.com/recipe/104205402/油盐饭：https://www.xiachufang.com/recipe/104704291/砂锅米饭：https://www.xiachufang.com/recipe/104080211/",
+   "ingredients": [
+    {
+     "name": "籼米",
+     "amount": "500克"
+    },
+    {
+     "name": "腊鸭髀",
+     "amount": "1只"
+    },
+    {
+     "name": "腊肠",
+     "amount": "2根"
+    },
+    {
+     "name": "猪油",
+     "amount": "10克"
+    },
+    {
+     "name": "生姜",
+     "amount": "20克"
+    },
+    {
+     "name": "小葱",
+     "amount": "2根"
+    },
+    {
+     "name": "花生油",
+     "amount": "25克"
+    },
+    {
+     "name": "糖",
+     "amount": "5克"
+    },
+    {
+     "name": "开水",
+     "amount": "15克"
+    },
+    {
+     "name": "生抽",
+     "amount": "15克"
+    },
+    {
+     "name": "蚝油",
+     "amount": "15克"
+    },
+    {
+     "name": "鱼露",
+     "amount": "2克"
+    },
+    {
+     "name": "老抽",
+     "amount": "2克"
+    },
+    {
+     "name": "西兰花",
+     "amount": "500克"
+    },
+    {
+     "name": "姜汁",
+     "amount": "适量"
+    },
+    {
+     "name": "料酒",
+     "amount": "30克"
+    },
+    {
+     "name": "蚝油",
+     "amount": "10克"
+    },
+    {
+     "name": "盐",
+     "amount": "2克"
+    },
+    {
+     "name": "糖",
+     "amount": "1克"
+    },
+    {
+     "name": "玉米淀粉",
+     "amount": "1克"
+    }
+   ],
+   "stepCount": 3,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 19
+   },
+   "image": {
+    "local": "images/2026-12-01/106583336.jpg",
+    "source": "https://i2.chuimg.com/9870ad2989fa472dbc0194d191c1a681_1350w_1080h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "详细做法和流程，视频里已经相当清晰了，就不再上图文了。",
+     "image": {
+      "local": "images/2026-12-01/steps/106583336-1.jpg",
+      "source": "https://i2.chuimg.com/3a4e3d4dee694bf49bfa5bf8b85fc6d0_3840w_2160h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "这些锅巴真心酥脆，焦香味浓……",
+     "image": {
+      "local": "images/2026-12-01/steps/106583336-2.jpg",
+      "source": "https://i2.chuimg.com/2b434ddbb8824b719556e04e6e6136d7_3840w_2160h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "西兰花也是翠绿翠绿的吃起来非常的爽脆……",
+     "image": {
+      "local": "images/2026-12-01/steps/106583336-3.jpg",
+      "source": "https://i2.chuimg.com/1bba7808da2b432a9eb10f9343c8effb_3840w_2160h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107352090",
+   "name": "消耗干香菇的超级无敌下饭能香迷糊人的香菇酱",
+   "url": "https://www.xiachufang.com/recipe/107352090/",
+   "author": "简食66",
+   "score": 7.8,
+   "made": 10,
+   "desc": "起这个标题真不是我夸张，是真的很香，不过这个版本也是有点麻烦，如果想简单版，推荐这款www.xiachufang.com/recipe/107057043/，没这款香，但是省力。",
+   "ingredients": [
+    {
+     "name": "干香菇（鲜的也行，干的更香）",
+     "amount": "200克"
+    },
+    {
+     "name": "辣椒（辣度根据自己口味）",
+     "amount": "10克"
+    },
+    {
+     "name": "姜",
+     "amount": "30克"
+    },
+    {
+     "name": "大蒜",
+     "amount": "200克"
+    },
+    {
+     "name": "洋葱",
+     "amount": "200克"
+    },
+    {
+     "name": "食用油",
+     "amount": "300克"
+    },
+    {
+     "name": "豆瓣酱",
+     "amount": "一勺"
+    },
+    {
+     "name": "白糖",
+     "amount": "22克左右"
+    },
+    {
+     "name": "生抽",
+     "amount": "22克左右"
+    },
+    {
+     "name": "老抽",
+     "amount": "22克左右"
+    },
+    {
+     "name": "蚝油",
+     "amount": "22克左右"
+    },
+    {
+     "name": "五香粉（或十三香）",
+     "amount": "一勺"
+    }
+   ],
+   "stepCount": 7,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 20
+   },
+   "image": {
+    "local": "images/2026-12-01/107352090.jpg",
+    "source": "https://i2.chuimg.com/48a729a3fab5490f9d92053bb2c82f6d_976w_732h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "200克干香菇泡水，着急的用温水或热水泡，不着急就冷水泡好了，上面记得拿个盆压着，让它们全部泡在水里。",
+     "image": {
+      "local": "images/2026-12-01/steps/107352090-1.jpg",
+      "source": "https://i2.chuimg.com/b64d2b3696214574a4a409d8c91ff1db_1024w_768h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "10克辣椒切块，30克姜切末，200克洋葱切末，200克大蒜切末。tips:洋葱刀两边蘸水可以不流泪（水都流下去了又要重新蘸水的），省事的话直接机器打吧。大蒜先底部切一刀，去皮快一些，机器打成末会比手切省力。",
+     "image": {
+      "local": "images/2026-12-01/steps/107352090-2.jpg",
+      "source": "https://i2.chuimg.com/878f6bf4371340039e740e40885ca81b_1024w_768h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "香菇泡至没有硬心的时候洗净，挤下水，再开始切，我切了一些太累了后面就用机器打了，不要打太细，大块点好吃。",
+     "image": {
+      "local": "images/2026-12-01/steps/107352090-3.jpg",
+      "source": "https://i2.chuimg.com/3bd7b059d0694585b956bb6e691d8f40_1024w_1024h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "锅里倒入300克油，微微烧热，加入姜末、辣椒碎、一半蒜末，一勺豆瓣酱，炒出香味。",
+     "image": {
+      "local": "images/2026-12-01/steps/107352090-4.jpg",
+      "source": "https://i2.chuimg.com/c4ec20929dc14fd9906f91ac76712f80_1024w_1024h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "放入香菇碎，洋葱丁，翻炒均匀，加入各22克左右的白糖、生抽、老抽、蚝油，一勺五香粉或十三香，翻炒均匀。",
+     "image": {
+      "local": "images/2026-12-01/steps/107352090-5.jpg",
+      "source": "https://i2.chuimg.com/8b3767e7e58b4c44a4d90a32267e6410_1024w_768h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "小火熬，时不时翻一下，防止糊底，熬20分钟左右，20分钟后加入剩下的一半蒜末。",
+     "image": {
+      "local": "images/2026-12-01/steps/107352090-6.jpg",
+      "source": "https://i2.chuimg.com/3fff3abc08ee4f768af0e0688f8ecfbd_1024w_1024h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "再熬2-3分钟就好了，真的好香的，超级下饭。",
+     "image": {
+      "local": "images/2026-12-01/steps/107352090-7.jpg",
+      "source": "https://i2.chuimg.com/fef4cf0ae1b9472b8b9f3498840cd129_1024w_768h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "106859558",
+   "name": "自制绿豆沙馅【绿豆糕】",
+   "url": "https://www.xiachufang.com/recipe/106859558/",
+   "author": "linshiqiq",
+   "score": 7.5,
+   "made": 10,
+   "desc": "今天分享一款好吃又百搭的绿豆馅，也可以做成绿豆糕，做法和之前分享的芋泥馅红豆馅差不多、更多馅料食谱看这👇https://www.xiachufang.com/recipe/106889990/https://www.xiachufang.com/recipe/106889948/https://www.xiachufang.com/recipe/106889788/https://www.xiachufang.com/recipe/106740465/https://www.xiachufang.com/recipe/106740321/https://www.xiachufang.com/recipe/106890406/",
+   "ingredients": [
+    {
+     "name": "去皮绿豆",
+     "amount": "250克"
+    },
+    {
+     "name": "黄油",
+     "amount": "75克"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "80克"
+    },
+    {
+     "name": "麦芽糖",
+     "amount": "50克"
+    },
+    {
+     "name": "清水→可换成牛奶",
+     "amount": "200克"
+    }
+   ],
+   "stepCount": 10,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 21
+   },
+   "image": {
+    "local": "images/2026-12-01/106859558.jpg",
+    "source": "https://i2.chuimg.com/ec3b5187f77c4eeb9c1bb1ca6330703e_2176w_2176h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "去皮绿豆清洗干净浸泡一夜",
+     "image": {
+      "local": "images/2026-12-01/steps/106859558-1.jpg",
+      "source": "https://i2.chuimg.com/f16bd227ca6b46919af0c28f88383654_2560w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "第二天把泡过得绿豆清洗干净，冷水下锅水开蒸40分钟，蒸熟的绿豆一碾成粉装就行",
+     "image": {
+      "local": "images/2026-12-01/steps/106859558-2.jpg",
+      "source": "https://i2.chuimg.com/8544f6e82c3f416ea66260d46332abd5_2560w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "蒸好的绿豆倒入破壁机，200毫升清水分两次加入，用点动模式或者果蔬模式打，以破壁机打得动为主【想要有颗粒口感可以直接压烂不用破壁机】",
+     "image": {
+      "local": "images/2026-12-01/steps/106859558-3.jpg",
+      "source": "https://i2.chuimg.com/b171eb6ce5a845c0ab935fd210e0e60e_2560w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "打好的绿豆丝滑细腻",
+     "image": {
+      "local": "images/2026-12-01/steps/106859558-4.jpg",
+      "source": "https://i2.chuimg.com/2a17cb901fb846f7b57b7322aaa92b37_2560w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "打好的绿豆泥放不粘锅开中小火",
+     "image": {
+      "local": "images/2026-12-01/steps/106859558-5.jpg",
+      "source": "https://i2.chuimg.com/33ceec10549b49b2ba4275acd8b88488_2560w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "稍微炒干水分加入黄油不停翻炒至黄油融化",
+     "image": {
+      "local": "images/2026-12-01/steps/106859558-6.jpg",
+      "source": "https://i2.chuimg.com/eab47458e3a04b8e8bd90a5b3121d10f_2560w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "再加入细砂糖不停翻炒至白糖融化水份稍干",
+     "image": {
+      "local": "images/2026-12-01/steps/106859558-7.jpg",
+      "source": "https://i2.chuimg.com/93d7884e19c047e1a3109a33bb9888ba_2560w_2560h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "加入麦芽糖继续不停翻拌【加了白糖和麦芽糖绿豆变稀是正常的，继续翻炒就行】",
+     "image": {
+      "local": "images/2026-12-01/steps/106859558-8.jpg",
+      "source": "https://i2.chuimg.com/ce5557ea157f4f77a6d5e0a3feca1a32_2560w_2560h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "炒至绿豆报团不粘锅铲的状态绿豆馅就做好了【如果做绿豆糕就再多炒一会，插根筷子在绿豆上不倒的状态就行，模具刷点油，放入搓圆的绿豆压出自己喜欢的花纹，好吃的绿豆糕就做好了，也可以加入抹茶粉或可可粉揉匀】",
+     "image": {
+      "local": "images/2026-12-01/steps/106859558-9.jpg",
+      "source": "https://i2.chuimg.com/68edfb4d24a341b28d6742ee5fca0db0_2560w_2560h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "做好的绿豆馅可以分成自己喜欢的大小搓圆放密封袋保存，一下用不完可以放冰箱冷冻保存，分好搓圆是为了拿去方便，做好的绿豆馅成品818克",
+     "image": {
+      "local": "images/2026-12-01/steps/106859558-10.jpg",
+      "source": "https://i2.chuimg.com/b3174dd860eb44699853a475a086a25a_2560w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107644184",
+   "name": "牛肉酱",
+   "url": "https://www.xiachufang.com/recipe/107644184/",
+   "author": "上树学飞",
+   "score": 8.8,
+   "made": 11,
+   "desc": "📝记录这个菜谱是为了以后方便自己看，跟别人学的，很好的一个配方。",
+   "ingredients": [
+    {
+     "name": "牛里脊",
+     "amount": "2斤"
+    },
+    {
+     "name": "干香菇",
+     "amount": "20～30朵"
+    },
+    {
+     "name": "蒜",
+     "amount": "2整个"
+    },
+    {
+     "name": "姜",
+     "amount": "1大块"
+    },
+    {
+     "name": "小米辣",
+     "amount": "一盘子"
+    },
+    {
+     "name": "洋葱",
+     "amount": "半个"
+    },
+    {
+     "name": "熟白芝麻",
+     "amount": "一小碗"
+    },
+    {
+     "name": "熟花生",
+     "amount": "一碗"
+    },
+    {
+     "name": "香菜",
+     "amount": "一把"
+    },
+    {
+     "name": "香葱",
+     "amount": "一把"
+    },
+    {
+     "name": "桂皮",
+     "amount": "2块"
+    },
+    {
+     "name": "香叶",
+     "amount": "4.5片"
+    },
+    {
+     "name": "菜籽油",
+     "amount": "多多"
+    },
+    {
+     "name": "生抽",
+     "amount": "一大勺"
+    },
+    {
+     "name": "老抽",
+     "amount": "一小勺"
+    },
+    {
+     "name": "蚝油",
+     "amount": "一大勺"
+    },
+    {
+     "name": "白胡椒粉",
+     "amount": "一小勺"
+    },
+    {
+     "name": "白糖",
+     "amount": "一小把"
+    },
+    {
+     "name": "五香粉",
+     "amount": "一小勺"
+    },
+    {
+     "name": "豆瓣酱",
+     "amount": "1勺"
+    },
+    {
+     "name": "黄豆酱",
+     "amount": "2勺"
+    }
+   ],
+   "stepCount": 8,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 22
+   },
+   "image": {
+    "local": "images/2026-12-01/107644184.jpg",
+    "source": "https://i2.chuimg.com/9a4f0271eb714a8b96d40743d40f91ac_2112w_2560h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "大概是图上的量，小米辣根据个人口味添加，生姜蒜我是一起打碎了，花生碎不喜欢不加，加了不是脆的，但是很香很好吃",
+     "image": {
+      "local": "images/2026-12-01/steps/107644184-1.jpg",
+      "source": "https://i2.chuimg.com/6832a56360ca462b83ba2c91933d9792_2575w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "菜籽油温热下，香葱，香菜，洋葱，香叶，桂皮炸香，黄焦的状态即可",
+     "image": {
+      "local": "images/2026-12-01/steps/107644184-2.jpg",
+      "source": "https://i2.chuimg.com/52383b465c824dcab036044e9fe20dd1_1280w_1365h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "牛肉切丁，炸过后体积会变小，根据个人喜好切",
+     "image": {
+      "local": "images/2026-12-01/steps/107644184-3.jpg",
+      "source": "https://i2.chuimg.com/b82d54f987004fa19d5bf3b8861277b8_1280w_1442h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "牛肉炸的程度，把牛肉的水份炸干，油一定是清亮的，牛里脊很嫩，不用担心咬不动",
+     "image": {
+      "local": "images/2026-12-01/steps/107644184-4.jpg",
+      "source": "https://i2.chuimg.com/053b7c35a23240858211767b20049d7b_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "接着炸姜蒜末，小米辣，干香菇，炸的程度是水份熬干，油变清亮",
+     "image": {
+      "local": "images/2026-12-01/steps/107644184-5.jpg",
+      "source": "https://i2.chuimg.com/86eb3b6e77d4472bb5517386642a144c_2243w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "接着下花生碎，芝麻，调味→生抽，蚝油，老抽，白胡椒，五香粉，黄豆酱，豆瓣酱，粗辣椒面，细辣椒面，适量白糖（提鲜用）辣椒面多会是牛肉辣酱酱，辣椒面少是牛肉酱，用辣椒面是做出来的酱红亮",
+     "image": {
+      "local": "images/2026-12-01/steps/107644184-6.jpg",
+      "source": "https://i2.chuimg.com/a6a925d9abbb46ce990c56cef3ce9149_2234w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "接着熬，颜色红亮，香味也会闻到，尝一下味道可以就关火了",
+     "image": {
+      "local": "images/2026-12-01/steps/107644184-7.jpg",
+      "source": "https://i2.chuimg.com/f224ba3cf0844c34aebef92d1e7a5b70_2322w_2560h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "肉眼可见大颗粒牛肉，牛里脊很嫩，不会咬不动，等凉了后装无油无水的玻璃瓶，放一个月没有问题",
+     "image": {
+      "local": "images/2026-12-01/steps/107644184-8.jpg",
+      "source": "https://i2.chuimg.com/38cde8df4d884a0c82a3e73690cd3d63_2112w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "103798906",
+   "name": "《花花家的菜》韩式大酱汤――最爱那一口鲜辣",
+   "url": "https://www.xiachufang.com/recipe/103798906/",
+   "author": "0花灵0",
+   "score": 7.8,
+   "made": 11,
+   "desc": "喝过一次就会爱上的味道！下雨天最适合喝韩式大酱汤！温暖的晚餐！\\^O^/",
+   "ingredients": [
+    {
+     "name": "花蚬子",
+     "amount": "适量"
+    },
+    {
+     "name": "土豆",
+     "amount": "半个"
+    },
+    {
+     "name": "角瓜",
+     "amount": "1/5个"
+    },
+    {
+     "name": "金针菇",
+     "amount": "一把"
+    },
+    {
+     "name": "豆腐",
+     "amount": "一小块"
+    },
+    {
+     "name": "牛肉（最嫩的地方）",
+     "amount": "一小块"
+    },
+    {
+     "name": "豆芽",
+     "amount": "一小把"
+    },
+    {
+     "name": "洋葱",
+     "amount": "1/5个"
+    },
+    {
+     "name": "朝天椒（红绿最好都有）",
+     "amount": "2~3个"
+    },
+    {
+     "name": "韩国豆瓣酱",
+     "amount": "3勺"
+    },
+    {
+     "name": "韩国中辣酱",
+     "amount": "2勺"
+    }
+   ],
+   "stepCount": 14,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 23
+   },
+   "image": {
+    "local": "images/2026-12-01/103798906.jpg",
+    "source": "https://i2.chuimg.com/b471e694b327440b9bd3508763ad2604_620w_465h.jpg"
+   },
+   "category": "汤羹",
+   "steps": [
+    {
+     "n": 1,
+     "text": "花蚬子用淡盐水泡上，吐沙。金针菇，豆芽，朝天椒清洗干净，土豆切小块，牛肉切片放一匙生抽腌制一会，洋葱切条，角瓜切片，所有食材备好（图中的食材是做两次的量）",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-1.jpg",
+      "source": "https://i2.chuimg.com/dfa638c50aa74e6c855702e35305995b_750w_750h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "锅里倒入少许植物油",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-2.jpg",
+      "source": "https://i2.chuimg.com/2ed1f58a97d34f74b8fb9c219069e7e2_1440w_1080h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "洋葱和牛肉倒入锅里煸炒，炒到牛肉变色出香味",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-3.jpg",
+      "source": "https://i2.chuimg.com/040aa6018a7a44b7bf8e488787010a94_1440w_1080h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "倒入适量清水，改大火（其实应该用淘米水，我家今天没做米饭就用清水啦，味道不会差太多，同样很美味）",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-4.jpg",
+      "source": "https://i2.chuimg.com/ca91fce5f25e4e998743957cc7a2b213_1440w_1080h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "锅里加三匙韩国豆瓣酱（加第二匙时咸淡要尝一下，再加第三匙）",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-5.jpg",
+      "source": "https://i2.chuimg.com/a3c181d453204e479aa09fb200682a32_1440w_1080h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "两匙韩国辣酱",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-6.jpg",
+      "source": "https://i2.chuimg.com/a03e5398b0b54c53a3c545a7b526d702_1440w_1080h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "锅里水煮沸",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-7.jpg",
+      "source": "https://i2.chuimg.com/84be57f7d8e146719ede0e922f60a7a1_1440w_1080h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "下土豆块，煮1分钟，煮的时间长短取决于你土豆块的大小，土豆块大就多煮一会",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-8.jpg",
+      "source": "https://i2.chuimg.com/4d55f13588c647e38f59dfc8bd7edc60_1040w_780h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "接着下豆腐，后面的菜基本都是紧挨着下的，不需要等",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-9.jpg",
+      "source": "https://i2.chuimg.com/7d9078f673af42399da27ff8ed9b2105_1440w_1080h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "下豆芽",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-10.jpg",
+      "source": "https://i2.chuimg.com/2c5cc31b71464f82a1f3d73034b784c9_1040w_780h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "下金针菇",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-11.jpg",
+      "source": "https://i2.chuimg.com/568eaaafb6fb4e92af9f0bf509d198f0_720w_576h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "下角瓜片，待汤煮开",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-12.jpg",
+      "source": "https://i2.chuimg.com/2e525387092841faa6e42037453e8bdb_1040w_780h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "下花蚬子，花蚬子开口汤就好了，在汤上面放上朝天椒段即可上桌",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-13.jpg",
+      "source": "https://i2.chuimg.com/f231fb8a781144e8a0ac2b7480bd82c1_1040w_780h.jpg"
+     }
+    },
+    {
+     "n": 14,
+     "text": "一锅鲜咸辣的汤就做好了！两碗都不够喝！",
+     "image": {
+      "local": "images/2026-12-01/steps/103798906-14.jpg",
+      "source": "https://i2.chuimg.com/84f4f53a2631474393d6b4af51428e2a_1440w_1080h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "102869604",
+   "name": "淡奶油小餐包（一次发酵）",
+   "url": "https://www.xiachufang.com/recipe/102869604/",
+   "author": "林中谣",
+   "score": 8.2,
+   "made": 11,
+   "desc": "给孩子做生日蛋糕剩下的淡奶油，做成小餐包特别的柔软，一次发酵简单省时。以后就这么消耗淡奶油了，呵呵😊",
+   "ingredients": [
+    {
+     "name": "高筋面粉",
+     "amount": "380克"
+    },
+    {
+     "name": "淡奶油",
+     "amount": "100克"
+    },
+    {
+     "name": "牛奶",
+     "amount": "130-135克"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "50克"
+    },
+    {
+     "name": "黄油",
+     "amount": "20克"
+    },
+    {
+     "name": "鸡蛋",
+     "amount": "1个"
+    },
+    {
+     "name": "酵母",
+     "amount": "5克"
+    },
+    {
+     "name": "盐",
+     "amount": "3克"
+    },
+    {
+     "name": "杏仁片或芝麻",
+     "amount": "适量"
+    },
+    {
+     "name": "全蛋液",
+     "amount": "适量"
+    },
+    {
+     "name": "28*28烤盘",
+     "amount": ""
+    }
+   ],
+   "stepCount": 4,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 24
+   },
+   "image": {
+    "local": "images/2026-12-01/102869604.jpg",
+    "source": "https://i2.chuimg.com/484ee70220cf4089863ac869688ec6b5_1152w_864h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "除黄油外，把所有食材依次放入面包机，和面20分钟（2个和面程序，10分钟后按取消），放入黄油后继续和面15分钟（发面程序15分钟后按取消）。从面包机里拿出来排气揉匀，等分成16份，这次是46克/份。",
+     "image": {
+      "local": "images/2026-12-01/steps/102869604-1.jpg",
+      "source": "https://i2.chuimg.com/5d3dadcd2f5f479b979832b48637f2f8_1152w_864h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "放到温暖处或烤箱里（放一盘热水），发酵到2倍大后，刷一层蛋液，洒上杏仁片或芝麻。放入预热好的烤箱中层，上下170℃，20分钟。",
+     "image": {
+      "local": "images/2026-12-01/steps/102869604-2.jpg",
+      "source": "https://i2.chuimg.com/cc5c65497ea147fd997a960f375a441d_864w_1152h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "大功告成了！晾到还有余温时就装袋保存。",
+     "image": {
+      "local": "images/2026-12-01/steps/102869604-3.jpg",
+      "source": "https://i2.chuimg.com/c79de58f9d3c4b0ab955ffea4be9a5f8_1152w_864h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "如此简单省时，一次发酵还可以拉丝的小餐包。",
+     "image": {
+      "local": "images/2026-12-01/steps/102869604-4.jpg",
+      "source": "https://i2.chuimg.com/fb6d62f843e4497597477b548b453427_1080w_864h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107802941",
+   "name": "家庭版干煸豆角，下饭素菜",
+   "url": "https://www.xiachufang.com/recipe/107802941/",
+   "author": "三水吉吉",
+   "score": null,
+   "made": 1,
+   "desc": "饭店同款干煸豆角，在家也能做！外焦起皱，酱香浓郁，每次做都光盘。",
+   "ingredients": [
+    {
+     "name": "四季豆",
+     "amount": "250克"
+    },
+    {
+     "name": "蒜瓣",
+     "amount": "3颗"
+    },
+    {
+     "name": "小葱",
+     "amount": "两三根"
+    },
+    {
+     "name": "豆瓣酱",
+     "amount": "适量"
+    },
+    {
+     "name": "盐",
+     "amount": "少许"
+    }
+   ],
+   "stepCount": 9,
+   "lists": [
+    "homestyle"
+   ],
+   "rank": {
+    "homestyle": 32
+   },
+   "image": {
+    "local": "images/2026-12-01/107802941.jpg",
+    "source": "https://i2.chuimg.com/0adbfb8269694f58a49deb7ed3dd1906_1280w_1654h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "咸香浓郁，下饭高手",
+     "image": {
+      "local": "images/2026-12-01/steps/107802941-1.jpg",
+      "source": "https://i2.chuimg.com/4658ec9a941c46adb4abb58e30c111a8_1280w_1523h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "准备四季豆，蒜瓣，小葱",
+     "image": {
+      "local": "images/2026-12-01/steps/107802941-2.jpg",
+      "source": "https://i2.chuimg.com/071efc407641468fa740b5340c8cb79e_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "四季豆摘段洗净沥干水分备用，蒜拍成蒜末，葱切葱段",
+     "image": {
+      "local": "images/2026-12-01/steps/107802941-3.jpg",
+      "source": "https://i2.chuimg.com/68c97811ea7e4d07a6ca0b30314e5c89_1280w_1214h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "锅里放油，油热下入豆角煸炒（可以放点盐更入味，不过不要放多了，因为后面会放豆瓣酱）",
+     "image": {
+      "local": "images/2026-12-01/steps/107802941-4.jpg",
+      "source": "https://i2.chuimg.com/6fd7028b2e354a53b2ab9258d2712604_1280w_1274h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "中小火煸炒至每根豆角都起虎皮褶皱，盛出",
+     "image": {
+      "local": "images/2026-12-01/steps/107802941-5.jpg",
+      "source": "https://i2.chuimg.com/3ff8682f98fb432db89c81fad224f01e_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "油热下入蒜末爆香",
+     "image": {
+      "local": "images/2026-12-01/steps/107802941-6.jpg",
+      "source": "https://i2.chuimg.com/00f6f7190f464ed6ac33e64c1ae14a53_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "再下入豆瓣酱炒",
+     "image": {
+      "local": "images/2026-12-01/steps/107802941-7.jpg",
+      "source": "https://i2.chuimg.com/793cec9eb9024d6d8b69fca447f2f990_1280w_1513h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "接着加入豆角翻炒",
+     "image": {
+      "local": "images/2026-12-01/steps/107802941-8.jpg",
+      "source": "https://i2.chuimg.com/7f48dea0c3364401b74f6ef1c1fb5392_1280w_1404h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "撒入葱段翻炒均匀即可",
+     "image": {
+      "local": "images/2026-12-01/steps/107802941-9.jpg",
+      "source": "https://i2.chuimg.com/386d4254a9774615b20e65df90b2ff65_1280w_1282h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107829110",
+   "name": "✨鱼香肉丝是川菜里的招牌家常菜，没有鱼却有浓郁鱼香味，酸甜香辣平衡，汤汁拌饭一绝！",
+   "url": "https://www.xiachufang.com/recipe/107829110/",
+   "author": "素君老公是煮夫",
+   "score": null,
+   "made": 1,
+   "desc": "最近饮食太清淡了，晚上睡得也晚，就想吃一个酸甜口的菜，上次给家人做了菠萝排骨后大家都很喜欢，今天再做个鱼香肉丝挑战下！",
+   "ingredients": [
+    {
+     "name": "里脊肉",
+     "amount": "250g"
+    },
+    {
+     "name": "木耳",
+     "amount": "干木耳发泡四五个"
+    },
+    {
+     "name": "青椒",
+     "amount": "两个"
+    },
+    {
+     "name": "胡萝卜",
+     "amount": "一根"
+    },
+    {
+     "name": "其他辅助调料",
+     "amount": "看详细步骤"
+    }
+   ],
+   "stepCount": 6,
+   "lists": [
+    "homestyle"
+   ],
+   "rank": {
+    "homestyle": 37
+   },
+   "image": {
+    "local": "images/2026-12-01/107829110.jpg",
+    "source": "https://i2.chuimg.com/d67c68cc838f4364a88d6b5e00c58d80_1280w_1350h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "鱼香汁：生抽1勺、香醋2勺、蚝油1勺、白糖1勺、淀粉1勺、豆瓣酱1勺、半碗清水",
+     "image": {
+      "local": "images/2026-12-01/steps/107829110-1.jpg",
+      "source": "https://i2.chuimg.com/65a966f177444445851bb32d11169b43_1280w_1637h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "🍳腌制肉丝里脊切成细丝，加1勺生抽、1勺料酒、1勺淀粉抓匀，再淋一勺食用油锁住水分，静置腌制10分钟；葱姜蒜切碎备用。",
+     "image": {
+      "local": "images/2026-12-01/steps/107829110-2.jpg",
+      "source": "https://i2.chuimg.com/ebfcff969ead42138496bf9c7dfcf0f3_1280w_1550h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "📝烹饪步骤 青椒、胡萝卜、木耳全部切成细丝​热锅倒油，下入蒜末爆香​倒入腌好的肉丝，快速滑炒至变色​放入全部配菜，大火翻炒片刻​淋入提前调好的鱼香料汁，持续翻炒到汤汁浓稠、均匀裹住食材就可以出锅啦",
+     "image": {
+      "local": "images/2026-12-01/steps/107829110-3.jpg",
+      "source": "https://i2.chuimg.com/8c520119fcf745d588474ef6963089aa_1280w_1556h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "挂汁酸甜可口，太下饭开胃了",
+     "image": {
+      "local": "images/2026-12-01/steps/107829110-4.jpg",
+      "source": "https://i2.chuimg.com/a8ee82cbeba14a808a214ae36dab40d2_1280w_1528h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "",
+     "image": {
+      "local": "images/2026-12-01/steps/107829110-5.jpg",
+      "source": "https://i2.chuimg.com/8ce2902935234bca9850527c99564c0a_1280w_1621h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "老人小孩都爱吃",
+     "image": {
+      "local": "images/2026-12-01/steps/107829110-6.jpg",
+      "source": "https://i2.chuimg.com/b1c94c6995ce4a30a28da56ea29ce7e2_1280w_1606h.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
