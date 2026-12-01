@@ -1,0 +1,1321 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-02",
+ "timezone": "Asia/Shanghai",
+ "entries": [
+  {
+   "id": "107776430",
+   "name": "葱花火腿鸡蛋软饼",
+   "url": "https://www.xiachufang.com/recipe/107776430/",
+   "author": "李xiaoxiao",
+   "score": 7.4,
+   "made": 3,
+   "desc": "这个鸡蛋软饼真的很好吃，做法还特别简单，而且不容易失败，可以单吃，或者卷菜，软乎又劲道，早上时间紧，只需10分钟，美味早餐就做好了。",
+   "ingredients": [
+    {
+     "name": "中筋面粉",
+     "amount": "250g"
+    },
+    {
+     "name": "清水",
+     "amount": "500g"
+    },
+    {
+     "name": "鸡蛋",
+     "amount": "2个"
+    },
+    {
+     "name": "火腿肠",
+     "amount": "2根"
+    },
+    {
+     "name": "葱",
+     "amount": "50g"
+    },
+    {
+     "name": "盐",
+     "amount": "少许"
+    },
+    {
+     "name": "鸡精",
+     "amount": "少许"
+    },
+    {
+     "name": "五香粉",
+     "amount": "少许"
+    }
+   ],
+   "stepCount": 7,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 11
+   },
+   "image": {
+    "local": "images/2026-12-02/107776430.jpg",
+    "source": "https://i2.chuimg.com/9c83d9fe1a92448a81442f02a2a19278_1170w_1199h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "先把鸡蛋在盆中打散，加入面粉和鸡蛋搅拌成糊糊。",
+     "image": {
+      "local": "images/2026-12-02/steps/107776430-1.jpg",
+      "source": "https://i2.chuimg.com/196235a7c3a44fc3be9e03621bab8172_1170w_518h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "将葱和火腿肠切碎，放入面糊中搅拌。",
+     "image": {
+      "local": "images/2026-12-02/steps/107776430-2.jpg",
+      "source": "https://i2.chuimg.com/3475d94998d4439690d301e661acda97_1170w_521h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "加入清水，适当的盐、五香粉、鸡精（盐、五香粉、鸡精根据个人口味添加），充分搅拌均匀。",
+     "image": {
+      "local": "images/2026-12-02/steps/107776430-3.jpg",
+      "source": "https://i2.chuimg.com/5c5f9a4ef1234f28858d973d8e066134_1170w_516h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "不粘锅（电饼铛）烧热后，刷一层油，舀入一勺面糊快速摊平，煎到表面凝固起泡后，上面喷一点油翻一下面。",
+     "image": {
+      "local": "images/2026-12-02/steps/107776430-4.jpg",
+      "source": "https://i2.chuimg.com/df54fb97b9c0473ca27b91d5fdc6b6d3_1170w_691h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "翻过面的饼，继续烙一分钟左右即可出锅了。",
+     "image": {
+      "local": "images/2026-12-02/steps/107776430-5.jpg",
+      "source": "https://i2.chuimg.com/a96f0538a49444e49bcd94eac4a0a3b2_1170w_735h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "出锅",
+     "image": {
+      "local": "images/2026-12-02/steps/107776430-6.jpg",
+      "source": "https://i2.chuimg.com/175e882347b842bd8d320ef1b956d75b_1170w_1245h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "是不是看上去很有食欲，超级简单，动动手马上做起来吧！",
+     "image": {
+      "local": "images/2026-12-02/steps/107776430-7.jpg",
+      "source": "https://i2.chuimg.com/6f3a5a6c4f9e449c93f4365ba541eaf6_1170w_1292h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107820819",
+   "name": "冰山熔岩香草巴斯克芝士蛋糕｜Iceberg Cheesecake",
+   "url": "https://www.xiachufang.com/recipe/107820819/",
+   "author": "黑沙滩小鲨鱼",
+   "score": null,
+   "made": 1,
+   "desc": "来自@nahlahrsl 分享的Iceberg Cheesecake冰山熔岩香草巴斯克芝士蛋糕，或者你们叫它别的名字也行。做法超级简单，不需要电动打蛋器；一把刮刀和手动搅拌器就够了！🍫🧀>>这个配方用的是8×4英寸的长条吐司模具>>烤箱220摄氏度烘烤30分钟，内馅绵密流心。如果想要芝士蛋糕质地更扎实，可以多烤5-10分钟。",
+   "ingredients": [
+    {
+     "name": "奶油奶酪（室温）",
+     "amount": "500 克"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "100 克（0.5杯）"
+    },
+    {
+     "name": "红香草荚",
+     "amount": "半根"
+    },
+    {
+     "name": "淡奶油（室温）",
+     "amount": "370 毫升（1.5杯）"
+    },
+    {
+     "name": "大号鸡蛋（室温）",
+     "amount": "3 个"
+    },
+    {
+     "name": "中筋面粉",
+     "amount": "24 克（3 汤匙）"
+    },
+    {
+     "name": "淡奶油",
+     "amount": "120 毫升（0.5杯）"
+    },
+    {
+     "name": "全脂牛奶",
+     "amount": "120 毫升（0.5杯）"
+    },
+    {
+     "name": "白砂糖",
+     "amount": "25 克（2 汤匙）"
+    },
+    {
+     "name": "盐",
+     "amount": "0.25 茶匙"
+    },
+    {
+     "name": "蛋黄",
+     "amount": "2 个"
+    },
+    {
+     "name": "黑巧克力",
+     "amount": "150 克"
+    }
+   ],
+   "stepCount": 15,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 20
+   },
+   "image": {
+    "local": "images/2026-12-02/107820819.jpg",
+    "source": "https://i2.chuimg.com/c6499586c4e048a0878abdfbfb5fe413_672w_896h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "细砂糖里加入刮出来的香草籽，连香草皮一起，在糖里搓一搓",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-1.jpg",
+      "source": "https://i2.chuimg.com/7aa19763a4ac4cb6bdbd056ed4f10322_402w_363h.png"
+     }
+    },
+    {
+     "n": 2,
+     "text": "把香草糖加入软化好的奶油奶酪里",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-2.jpg",
+      "source": "https://i2.chuimg.com/198768e17f984667936baef90ffeeebc_405w_334h.png"
+     }
+    },
+    {
+     "n": 3,
+     "text": "混合均匀以后加入室温淡奶油，混合均匀",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-3.jpg",
+      "source": "https://i2.chuimg.com/87146827b8334edaa26982527440dba1_403w_340h.png"
+     }
+    },
+    {
+     "n": 4,
+     "text": "逐一加入鸡蛋，混合均匀",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-4.jpg",
+      "source": "https://i2.chuimg.com/db669f372c2a4ae09159080a25068917_405w_327h.png"
+     }
+    },
+    {
+     "n": 5,
+     "text": "一共分为三次，混合均匀",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-5.jpg",
+      "source": "https://i2.chuimg.com/c813788419e546bdbea5fa31bb7d6e69_414w_374h.png"
+     }
+    },
+    {
+     "n": 6,
+     "text": "撒入面粉，混合均匀",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-6.jpg",
+      "source": "https://i2.chuimg.com/0c3f442a5cdc4f249f5b4d60a6dadcb3_404w_323h.png"
+     }
+    },
+    {
+     "n": 7,
+     "text": "过筛",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-7.jpg",
+      "source": "https://i2.chuimg.com/afefe8dab10e45bb82c4a3de9854a06c_412w_399h.png"
+     }
+    },
+    {
+     "n": 8,
+     "text": "倒入模具",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-8.jpg",
+      "source": "https://i2.chuimg.com/bcfb34070e1147bcbd6204dac3144e8b_408w_372h.png"
+     }
+    },
+    {
+     "n": 9,
+     "text": "送入预热好的烤箱 220℃ 烤30-35分钟",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-9.jpg",
+      "source": "https://i2.chuimg.com/d0f9fc55e3fe46cd8e2225a6b9062170_417w_415h.png"
+     }
+    },
+    {
+     "n": 10,
+     "text": "淡奶油+牛奶+糖+盐+蛋黄，混合均匀以后哦，中小火加热",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-10.jpg",
+      "source": "https://i2.chuimg.com/3e53bbeb12d14d0b99fce9fde8d7c08e_405w_580h.png"
+     }
+    },
+    {
+     "n": 11,
+     "text": "倒入黑巧克力里",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-11.jpg",
+      "source": "https://i2.chuimg.com/2b6f8a11a97d40dea67874e737be791b_398w_358h.png"
+     }
+    },
+    {
+     "n": 12,
+     "text": "混合均匀",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-12.jpg",
+      "source": "https://i2.chuimg.com/e6ed48c2c9fc4e7ab290ac3127249654_412w_342h.png"
+     }
+    },
+    {
+     "n": 13,
+     "text": "倒入放凉的巴斯克上，冷藏6小时以上或过夜",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-13.jpg",
+      "source": "https://i2.chuimg.com/8f57da0768db4c94b3ea8dd16819f690_405w_401h.png"
+     }
+    },
+    {
+     "n": 14,
+     "text": "上桌前撒上可可粉",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-14.jpg",
+      "source": "https://i2.chuimg.com/dd51d789bb954aa9ad6173debb40764d_376w_462h.png"
+     }
+    },
+    {
+     "n": 15,
+     "text": "切糕",
+     "image": {
+      "local": "images/2026-12-02/steps/107820819-15.jpg",
+      "source": "https://i2.chuimg.com/678c8dc1658e4a8da250a5a948054145_402w_456h.png"
+     }
+    }
+   ]
+  },
+  {
+   "id": "106779737",
+   "name": "风味茄子",
+   "url": "https://www.xiachufang.com/recipe/106779737/",
+   "author": "你看起来很好吃Nancy",
+   "score": 7.3,
+   "made": 464,
+   "desc": "太想分享给你们了~ 秒杀之前所有的茄子做法，麻辣！鲜香！还带着一丢丢的酸甜，好吃到词穷，上桌就被扫盘，室友疯狂点赞！！如果不知道吃啥，这个风味茄子请一定不要错过，我详细写，祝各位宝子一次成功啊！！",
+   "ingredients": [
+    {
+     "name": "茄子",
+     "amount": "500g"
+    },
+    {
+     "name": "淀粉",
+     "amount": "1大勺"
+    },
+    {
+     "name": "干辣椒",
+     "amount": "5-6个"
+    },
+    {
+     "name": "花椒",
+     "amount": "1小把"
+    },
+    {
+     "name": "香菜",
+     "amount": "适量"
+    },
+    {
+     "name": "蒜",
+     "amount": "4瓣"
+    },
+    {
+     "name": "葱白",
+     "amount": "适量"
+    },
+    {
+     "name": "白芝麻",
+     "amount": "适量"
+    },
+    {
+     "name": "白糖",
+     "amount": "1勺"
+    },
+    {
+     "name": "醋",
+     "amount": "2勺"
+    },
+    {
+     "name": "蚝油",
+     "amount": "2勺"
+    },
+    {
+     "name": "生抽",
+     "amount": "2勺"
+    }
+   ],
+   "stepCount": 9,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 22
+   },
+   "image": {
+    "local": "images/2026-12-02/106779737.jpg",
+    "source": "https://i2.chuimg.com/e4a3c18f31174a1f8ec1fb9c13e85784_1920w_2560h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "茄子洗净后滚刀切成细长条，倒入淀粉后翻动下让每个茄子都均匀裹上粉~",
+     "image": {
+      "local": "images/2026-12-02/steps/106779737-1.jpg",
+      "source": "https://i2.chuimg.com/8f7d717743874993a1821d0fce784559_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "锅里油烧热后分批下入茄子，炸制略微焦黄后捞出",
+     "image": {
+      "local": "images/2026-12-02/steps/106779737-2.jpg",
+      "source": "https://i2.chuimg.com/7e6923a2c634470b933c6ad18698b32f_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "准备香料",
+     "image": {
+      "local": "images/2026-12-02/steps/106779737-3.jpg",
+      "source": "https://i2.chuimg.com/39e5c8d7bab44991b40d30ccd317f7d2_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "准备料汁：2勺生抽、2勺蚝油、2勺醋、1勺白糖",
+     "image": {
+      "local": "images/2026-12-02/steps/106779737-4.jpg",
+      "source": "https://i2.chuimg.com/1bb7aafcfcf54f3183cbf80a16263a5c_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "锅里少油爆香所有香料，然后倒入酱汁煮到有大泡泡",
+     "image": {
+      "local": "images/2026-12-02/steps/106779737-5.jpg",
+      "source": "https://i2.chuimg.com/245675b14e6a4373b180282d3f8d1c9d_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "然后倒入茄子，快速翻炒均匀~",
+     "image": {
+      "local": "images/2026-12-02/steps/106779737-6.jpg",
+      "source": "https://i2.chuimg.com/7cea6f39866c4d9c8a6505c42712c1ec_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "然后丢香菜末、白芝麻翻几下就关火出锅啦~",
+     "image": {
+      "local": "images/2026-12-02/steps/106779737-7.jpg",
+      "source": "https://i2.chuimg.com/58451dff50f24175abdd27189fcad096_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "香喷喷出锅~",
+     "image": {
+      "local": "images/2026-12-02/steps/106779737-8.jpg",
+      "source": "https://i2.chuimg.com/e2d24ce919364a72895eaa70d20942e1_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "有点焦焦的非常好吃",
+     "image": {
+      "local": "images/2026-12-02/steps/106779737-9.jpg",
+      "source": "https://i2.chuimg.com/e490f0635234441b933f83b81b9f0d78_1920w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "106804588",
+   "name": "豆豉蒸排骨，这个味太绝了！！",
+   "url": "https://www.xiachufang.com/recipe/106804588/",
+   "author": "古典美人美食",
+   "score": 8.1,
+   "made": 1419,
+   "desc": "今天做这个广式蒸排骨，这个味太绝了！获得全家一致好评，营养还是蒸的好～",
+   "ingredients": [
+    {
+     "name": "排骨",
+     "amount": "500克"
+    },
+    {
+     "name": "豆豉",
+     "amount": "半勺"
+    },
+    {
+     "name": "土豆",
+     "amount": "1个"
+    },
+    {
+     "name": "蒜瓣",
+     "amount": "1个瓣"
+    }
+   ],
+   "stepCount": 7,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 23
+   },
+   "image": {
+    "local": "images/2026-12-02/106804588.jpg",
+    "source": "https://i2.chuimg.com/dfaa025e39b54955b86769628fbcbd47_1125w_1475h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "1️⃣准备1斤猪肋排、剁好的排骨加1勺面粉和清水反复抓洗2分钟，洗出里面的血水和杂质，再用清水多清洗几遍，这样蒸出来的排骨才不会有腥味",
+     "image": {
+      "local": "images/2026-12-02/steps/106804588-1.jpg",
+      "source": "https://i2.chuimg.com/513037a7bff2409aba5dd8ae85fe6622_1603w_1283h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "2️⃣碗中放2勺蒜末，小半勺豆豉浇上热油激发香味，加2勺生抽➕1勺蚝油➕少许盐白糖调味",
+     "image": {
+      "local": "images/2026-12-02/steps/106804588-2.jpg",
+      "source": "https://i2.chuimg.com/cec4869f874d436d8998013dbf93b5d6_1588w_1271h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "搅拌均匀后倒入排骨中，再放1勺生粉抓拌均匀腌制30分钟左右",
+     "image": {
+      "local": "images/2026-12-02/steps/106804588-3.jpg",
+      "source": "https://i2.chuimg.com/ac27e07394aa46cc9db4330e5a58b2a2_1920w_1536h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "盘底铺上土豆片",
+     "image": {
+      "local": "images/2026-12-02/steps/106804588-4.jpg",
+      "source": "https://i2.chuimg.com/e36301f607744705a7942967ac2e7d64_560w_448h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "水开上锅蒸25分钟",
+     "image": {
+      "local": "images/2026-12-02/steps/106804588-5.jpg",
+      "source": "https://i2.chuimg.com/c0092a570b854831b5e81a1742c4079d_303w_242h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "好香呀😍😍又嫩又滑",
+     "image": {
+      "local": "images/2026-12-02/steps/106804588-6.jpg",
+      "source": "https://i2.chuimg.com/64c8a6dee0d54449a94ee5736c1914e2_1125w_1465h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "喜欢吃排骨的姐妹👭们，你也试试吧，这样做出来的排骨又嫩又滑，我明天准备又要买排骨了～😂😂",
+     "image": {
+      "local": "images/2026-12-02/steps/106804588-7.jpg",
+      "source": "https://i2.chuimg.com/d22168b731434cf68e97ddc495fde5d3_1125w_900h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "103380730",
+   "name": "番茄热狗面包",
+   "url": "https://www.xiachufang.com/recipe/103380730/",
+   "author": "安安爱吃面包",
+   "score": 8.1,
+   "made": 10,
+   "desc": "面团中揉入了番茄沙司，整个面包便有了酸酸甜甜的好口感，用来当热狗面包再合适不过。",
+   "ingredients": [
+    {
+     "name": "高筋面粉",
+     "amount": "250克"
+    },
+    {
+     "name": "鸡蛋",
+     "amount": "25克"
+    },
+    {
+     "name": "水",
+     "amount": "100克"
+    },
+    {
+     "name": "番茄沙司",
+     "amount": "50克"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "15克"
+    },
+    {
+     "name": "盐",
+     "amount": "3克"
+    },
+    {
+     "name": "酵母",
+     "amount": "3克"
+    },
+    {
+     "name": "黄油",
+     "amount": "15克"
+    },
+    {
+     "name": "火腿肠",
+     "amount": "5根"
+    },
+    {
+     "name": "沙拉酱",
+     "amount": "适量"
+    },
+    {
+     "name": "白芝麻",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 9,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 1
+   },
+   "image": {
+    "local": "images/2026-12-02/103380730.jpg",
+    "source": "https://i2.chuimg.com/cabe8c4fe21e4c8a837858dbb8a8b06d_850w_1275h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "将面包除黄油外混合放入面包机搅拌至面团光滑有弹性，然后加入软化的黄油，继续搅拌至黄油被完全吸收、面团能拉伸出半透明薄膜的状态。",
+     "image": {
+      "local": "images/2026-12-02/steps/103380730-1.jpg",
+      "source": "https://i2.chuimg.com/8217447c157445b89af86ac1076aa402_2448w_2448h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "将揉好的面团收圆，基础发酵至2-2.5倍大。排气分割成5份滚圆。（忘拍图，见谅！）",
+     "image": {
+      "local": "images/2026-12-02/steps/103380730-2.jpg",
+      "source": "https://i2.chuimg.com/34b81d47b2ab41bc9ce19f5ae7b3e38d_2448w_2448h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "取一份面团擀成椭圆形。",
+     "image": {
+      "local": "images/2026-12-02/steps/103380730-3.jpg",
+      "source": "https://i2.chuimg.com/a8ed565e4e4040caa27f591ca4b4eeba_2448w_2448h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "翻面，顺长将两边向中间翻折1/3。",
+     "image": {
+      "local": "images/2026-12-02/steps/103380730-4.jpg",
+      "source": "https://i2.chuimg.com/6c247a1a5bbd417caa9cbfce8bf2cff9_2448w_2448h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "再向中间对折，接缝处捏合起来。",
+     "image": {
+      "local": "images/2026-12-02/steps/103380730-5.jpg",
+      "source": "https://i2.chuimg.com/eed6debc8f7441e8af78d917918bc0fc_2448w_2448h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "在表面粘上白芝麻。",
+     "image": {
+      "local": "images/2026-12-02/steps/103380730-6.jpg",
+      "source": "https://i2.chuimg.com/7da7b1a78f2c465fb3b91ea934ecbaa2_2448w_2448h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "收口朝下放入热狗模。",
+     "image": {
+      "local": "images/2026-12-02/steps/103380730-7.jpg",
+      "source": "https://i2.chuimg.com/4c4cfe8d781b430da8963ea481388b1d_2448w_2448h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "依次做好其余4份面团。",
+     "image": {
+      "local": "images/2026-12-02/steps/103380730-8.jpg",
+      "source": "https://i2.chuimg.com/c7dfc081c97a4f7ab98bedb737477c1d_2448w_2448h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "最后发酵至1.5-2倍大，放入预热好的烤箱中层，上下火180度，18分钟。出炉冷却后在中间纵切一刀，不要切断，夹入一根火腿肠，来回挤上沙拉酱即可。",
+     "image": {
+      "local": "images/2026-12-02/steps/103380730-9.jpg",
+      "source": "https://i2.chuimg.com/53457319294e4130bb5182b9297c6c89_2448w_2448h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "102262263",
+   "name": "鲍鱼粥",
+   "url": "https://www.xiachufang.com/recipe/102262263/",
+   "author": "微信号_詹姆士的厨房",
+   "score": 8.5,
+   "made": 11,
+   "desc": "如果有一天的晚上，你很累，而你的另一半希望你给他煮一碗粥，那你该怎么办呢？今天在《詹姆士的厨房》教你用不到15分钟就可以把粥煮好！不相信？来看看你就知道了！",
+   "ingredients": [
+    {
+     "name": "盐",
+     "amount": "适量"
+    },
+    {
+     "name": "米饭",
+     "amount": "1碗"
+    },
+    {
+     "name": "鲍鱼",
+     "amount": "5颗"
+    },
+    {
+     "name": "蛤蜊",
+     "amount": "5颗"
+    },
+    {
+     "name": "芝麻油",
+     "amount": "适量"
+    },
+    {
+     "name": "白胡椒",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 13,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 2
+   },
+   "image": {
+    "local": "images/2026-12-02/102262263.jpg",
+    "source": "https://i2.chuimg.com/118017b6233511e7947d0242ac110002_640w_427h.jpg"
+   },
+   "category": "汤羹",
+   "steps": [
+    {
+     "n": 1,
+     "text": "煮米饭可以将隔天的米饭或已经煮好的米饭加入滚水中熬煮。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-1.jpg",
+      "source": "https://i2.chuimg.com/5eff0b82233511e7bc9d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "汆烫鲍鱼烧一锅开水，沸腾后关火，倒入鲍鱼汆烫30秒，然后捞出放入冷水中降温。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-2.jpg",
+      "source": "https://i2.chuimg.com/5cb52848233511e7bc9d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "处理鲍鱼将鲍鱼去壳后，取出鲍鱼肝备用。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-3.jpg",
+      "source": "https://i2.chuimg.com/5a89c8ee233511e7bc9d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "剥鲍鱼嘴将鲍鱼嘴剥除。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-4.jpg",
+      "source": "https://i2.chuimg.com/58b5e192233511e7947d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "切鲍鱼将鲍鱼切片备用。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-5.jpg",
+      "source": "https://i2.chuimg.com/56dbf7da233511e7bc9d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "煎鲍鱼肝将适量的芝麻油倒入锅中，然后煎鲍鱼肝。（煎1分钟后，将盖子盖上焖鲍鱼肝焖出香气。鲍鱼肝是鲍鱼粥香气的重要来源，煎香鲍鱼肝这个步骤很关键。）",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-6.jpg",
+      "source": "https://i2.chuimg.com/54d3bcfc233511e7bc9d0242ac110002_573w_360h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "搅拌食材将鲍鱼肝放入搅拌器中，再倒入适量煮软的米饭搅拌成泥。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-7.jpg",
+      "source": "https://i2.chuimg.com/5213e97e233511e7bc9d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "搅拌米饭将搅拌好的鲍鱼泥倒入锅中与米饭搅拌均匀。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-8.jpg",
+      "source": "https://i2.chuimg.com/501c34e6233511e7947d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "搅拌用搅拌棒将整锅米饭搅拌成泥。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-9.jpg",
+      "source": "https://i2.chuimg.com/4e3f264c233511e7bc9d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "加蛤蜊将适量的蛤蜊放入锅中煮。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-10.jpg",
+      "source": "https://i2.chuimg.com/4c5b03d2233511e7bc9d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "调味将适量的盐、白胡椒、芝麻油放入锅中搅拌均匀。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-11.jpg",
+      "source": "https://i2.chuimg.com/4afd572e233511e7947d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "放鲍鱼关火后，将鲍鱼片放入锅中。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-12.jpg",
+      "source": "https://i2.chuimg.com/49368bea233511e7bc9d0242ac110002_640w_427h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "淋芝麻油将适量芝麻油淋上即可享用美味。",
+     "image": {
+      "local": "images/2026-12-02/steps/102262263-13.jpg",
+      "source": "https://i2.chuimg.com/47e9b71c233511e7947d0242ac110002_640w_427h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107843927",
+   "name": "红薯肉桂猴子面包",
+   "url": "https://www.xiachufang.com/recipe/107843927/",
+   "author": "啊呜511",
+   "score": null,
+   "made": 10,
+   "desc": "做了五遍的猴子面包，最终调整为高含量红薯泥＋30%黄油的版本。这款面包软糯香甜，入口惊艳，既兼具了布里欧修面团极致的绵软和湿润，又因为红薯泥的大量加入，让面包入口带着糯糯的口感，搭配浓郁的肉桂风味，是秋冬专属的限定美味。ps：红薯泥含量大打面前半段会很粘，需有耐心。备注：①、制作前请仔细看好配料比例，根据面粉吸水、红薯泥和环境湿度灵活预留液体；红薯尽量选蜜薯。②、纸盒尺寸长*宽*高大约17*12*5.8㎝，容量约750ml",
+   "ingredients": [
+    {
+     "name": "面包粉",
+     "amount": "500克"
+    },
+    {
+     "name": "盐",
+     "amount": "7克"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "75克"
+    },
+    {
+     "name": "鲜酵母",
+     "amount": "15克"
+    },
+    {
+     "name": "蛋黄",
+     "amount": "50克"
+    },
+    {
+     "name": "全蛋液",
+     "amount": "90克"
+    },
+    {
+     "name": "红薯泥",
+     "amount": "520克"
+    },
+    {
+     "name": "牛奶",
+     "amount": "65克（请根据面团干湿斟酌后加）"
+    },
+    {
+     "name": "黄油",
+     "amount": "150克"
+    },
+    {
+     "name": "烫种",
+     "amount": "100克"
+    }
+   ],
+   "stepCount": 19,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 3
+   },
+   "image": {
+    "local": "images/2026-12-02/107843927.jpg",
+    "source": "https://i2.chuimg.com/cf3ae6a0883048ef902151db2a8ce9aa_2000w_2666h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "蒸红薯红薯去皮切块蒸熟冷却，请尽量提前一天准备，冷藏或者冷冻备用。",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-1.jpg",
+      "source": "https://i2.chuimg.com/a2434128955245d9a8cba690b04d22fc_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "后油法打面面团材料中“黄油”之外的所有食材称重，",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-2.jpg",
+      "source": "https://i2.chuimg.com/7e9884d8fccb481ea9d2bb54a74c2846_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "低速1档搅拌1分钟左右，搅拌至无干粉后提速到6档打面。面团水量较大，搅拌初期状态会比较湿粘，耐心继续搅拌，注意控温；大概6-8分钟左右可以拉开大片、相对厚一点的膜",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-3.jpg",
+      "source": "https://i2.chuimg.com/3cebe61f5f8c4911aecfd768f4db2697_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "加入软化的黄油，3档大概1-2分钟将黄油揉进去。",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-4.jpg",
+      "source": "https://i2.chuimg.com/a08ab4007df64d2a9c956647732cbfcf_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "黄油融入面团后转6档，继续打面至扩展阶段。能拉出比较薄的膜、具有良好的延展性和弹性；ps：红薯含量较高，面筋会弱一点，不需要打太满哈",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-5.jpg",
+      "source": "https://i2.chuimg.com/d01ce1e6a0104e378786bb3d006fc2d5_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "出缸面温要求在26度左右",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-6.jpg",
+      "source": "https://i2.chuimg.com/16b70d4c099649a1ace3dcdc91f9d430_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "放入发酵箱，设置温度28°，湿度75%左右，进行基础发酵60分钟，面团发酵至大约2.5倍；",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-7.jpg",
+      "source": "https://i2.chuimg.com/b21ca161f4294b25a3fe9ab1a7bce08b_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "准备奶酱和肉桂糖①、淡奶油50克+黄油50克隔热水融化即可②、肉桂粉45克+细砂糖30克+红糖45克，混合均匀",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-8.jpg",
+      "source": "https://i2.chuimg.com/00a3b55cacf2433ab541f5e1362fed08_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "取出面团分割，240~250克左右/个面团；",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-9.jpg",
+      "source": "https://i2.chuimg.com/a19120e64cf540539a37ed713b5b0de1_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "拍扁，随意分成5/6/7个小面团都可以，不用称重，大致分分即可；",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-10.jpg",
+      "source": "https://i2.chuimg.com/aff1cc3d6bbd413797d6531d371926eb_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "滚圆",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-11.jpg",
+      "source": "https://i2.chuimg.com/ceede5a9dfe84faa83cffd5f9bbbe5f1_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "也可以根据喜好包入红薯干或者南瓜馅，收口即可。",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-12.jpg",
+      "source": "https://i2.chuimg.com/54524671d0814734988a9d53e23c4b37_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "面团捏住底部蘸奶酱，然后均匀滚上肉桂糖粉",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-13.jpg",
+      "source": "https://i2.chuimg.com/ad29295ecb094b22b2fe7d50da05eba6_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 14,
+     "text": "放入模具",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-14.jpg",
+      "source": "https://i2.chuimg.com/b5041d1338eb4efea3eb0b7f71b9d833_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 15,
+     "text": "放在温度32度左右湿度80%的环境下发酵至接近9分满",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-15.jpg",
+      "source": "https://i2.chuimg.com/0f6146c543014611b33a99ac9ef1d11f_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 16,
+     "text": "放入提前预热好的高比克E9二代平炉烤箱，",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-16.jpg",
+      "source": "https://i2.chuimg.com/4e23d00d699a4adea8b3223da1216c16_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 17,
+     "text": "上火170下火250度烘烤24分钟。",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-17.jpg",
+      "source": "https://i2.chuimg.com/2904db2fb27a45fbae5802c3317cc779_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 18,
+     "text": "出炉震模，会有轻微回落是正常的哈~",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-18.jpg",
+      "source": "https://i2.chuimg.com/8e813e5c0ae14dbfa1c2928ea0e6b0ce_2000w_1333h.jpg"
+     }
+    },
+    {
+     "n": 19,
+     "text": "ヾ ^_^♪",
+     "image": {
+      "local": "images/2026-12-02/steps/107843927-19.jpg",
+      "source": "https://i2.chuimg.com/56844452db8145709928d5a7574bb799_2000w_1333h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107639513",
+   "name": "鹿茸菇炒蛋（减脂一人食）",
+   "url": "https://www.xiachufang.com/recipe/107639513/",
+   "author": "冰糖转世失败",
+   "score": 8.5,
+   "made": 10,
+   "desc": "鹿茸菇食用禁忌：❌海鲜（虾蟹）/高钙食物（牛奶）/刺激性食物（辣椒、花椒）/高脂食物（五花肉）⚠️含有丰富草酸，记得焯水哦⚠️因其营养丰富，过量食用易消化不良和鸡蛋炒是又鲜美又安全的选择哦，这样一份热量大约106卡，适合控制体重的宝子们🤗",
+   "ingredients": [
+    {
+     "name": "鹿茸菇",
+     "amount": "100 克"
+    },
+    {
+     "name": "鸡蛋",
+     "amount": "1 个"
+    },
+    {
+     "name": "蒜",
+     "amount": "1 瓣"
+    },
+    {
+     "name": "生抽",
+     "amount": "1 勺"
+    },
+    {
+     "name": "黑胡椒海盐（盐）",
+     "amount": "少许"
+    },
+    {
+     "name": "醋",
+     "amount": "半勺"
+    },
+    {
+     "name": "零卡糖",
+     "amount": "半勺"
+    },
+    {
+     "name": "橄榄油",
+     "amount": "少许"
+    }
+   ],
+   "stepCount": 5,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 4
+   },
+   "image": {
+    "local": "images/2026-12-02/107639513.jpg",
+    "source": "https://i2.chuimg.com/47209bbd4d1d4727981ac1936fea3f78_1918w_2560h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "鹿茸菇有草酸要焯水（如果是干鹿茸菇得提前泡半小时），捞出控干水分，撕成小条备用",
+     "image": {
+      "local": "images/2026-12-02/steps/107639513-1.jpg",
+      "source": "https://i2.chuimg.com/02528036e6904af4bdbcbeee4e1ce80b_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "1 个鸡蛋搅散（放点点黑胡椒海盐），热锅热油，中火半分钟，滑蛋炒到微微凝固即可，捞出备用",
+     "image": {
+      "local": "images/2026-12-02/steps/107639513-2.jpg",
+      "source": "https://i2.chuimg.com/4662ff4b51c647b1a106bc17cb46b47d_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "（不用洗锅）喷油加蒜末爆香，放鹿茸菇翻炒，炒干水分",
+     "image": {
+      "local": "images/2026-12-02/steps/107639513-3.jpg",
+      "source": "https://i2.chuimg.com/b303befca667427195b908a66087842b_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "放生抽调色翻炒（口味淡这就够了，不够就再加点盐），放鸡蛋翻炒均匀，加醋加糖（也可不加）。这一步全程小火，熟得很快。",
+     "image": {
+      "local": "images/2026-12-02/steps/107639513-4.jpg",
+      "source": "https://i2.chuimg.com/e7c48f25f4bc4a578c746037e0635687_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "出锅",
+     "image": {
+      "local": "images/2026-12-02/steps/107639513-5.jpg",
+      "source": "https://i2.chuimg.com/4ca318cc387d4f9fa93d926a370ec184_1918w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107662330",
+   "name": "五花肉炖白菜粉条",
+   "url": "https://www.xiachufang.com/recipe/107662330/",
+   "author": "美味小食记",
+   "score": 7.7,
+   "made": 11,
+   "desc": "分享一道美味的家常菜——五花肉炖白菜粉条🥬，香辣可口，软糯的粉条白菜搭配香香的五花肉，味道绝了👍，超级下饭，喜欢的朋友赶紧试试吧😊😊",
+   "ingredients": [
+    {
+     "name": "白菜",
+     "amount": "适量"
+    },
+    {
+     "name": "五花肉",
+     "amount": "适量"
+    },
+    {
+     "name": "粉条",
+     "amount": "适量"
+    },
+    {
+     "name": "葱",
+     "amount": "适量"
+    },
+    {
+     "name": "花椒",
+     "amount": "适量"
+    },
+    {
+     "name": "八角",
+     "amount": "1个"
+    },
+    {
+     "name": "干红辣椒",
+     "amount": "根据个人口味添加"
+    },
+    {
+     "name": "味极鲜酱油",
+     "amount": "适量"
+    },
+    {
+     "name": "清水",
+     "amount": "适量"
+    },
+    {
+     "name": "食用油",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 3,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 5
+   },
+   "image": {
+    "local": "images/2026-12-02/107662330.jpg",
+    "source": "https://i2.chuimg.com/9f630c2eff2549cca8329c4e031fb0ec_1920w_2560h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "粉条温水泡软、白菜切好备用。锅中倒油烧热，放适量花椒、八角、干红辣椒、葱、肉翻炒均匀。肉炒变色放适量味极鲜酱油。",
+     "image": {
+      "local": "images/2026-12-02/steps/107662330-1.jpg",
+      "source": "https://i2.chuimg.com/f778bf0c21bc4dd0a2d5c6a758f82fff_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "先放白菜帮子炒出水分后再放白菜叶继续翻炒，放入泡软的粉条，加适量清水。",
+     "image": {
+      "local": "images/2026-12-02/steps/107662330-2.jpg",
+      "source": "https://i2.chuimg.com/accaec86f4fb4407a3ab7700e57298dc_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "水量盖过食材即可，中火煮10分钟左右，白菜变软烂后加入适量盐和味精调味。出锅即可，香喷喷的看起来就很有食欲😋",
+     "image": {
+      "local": "images/2026-12-02/steps/107662330-3.jpg",
+      "source": "https://i2.chuimg.com/f3a6d154a27e4fbb8712b5449a9dff1c_1920w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107772374",
+   "name": "白灼西蓝花｜3分钟低脂清爽家常菜",
+   "url": "https://www.xiachufang.com/recipe/107772374/",
+   "author": "饭小暖-",
+   "score": null,
+   "made": 0,
+   "desc": null,
+   "ingredients": [
+    {
+     "name": "西兰花",
+     "amount": "1颗"
+    },
+    {
+     "name": "油",
+     "amount": "少许"
+    },
+    {
+     "name": "盐",
+     "amount": "少许"
+    },
+    {
+     "name": "蒜头油",
+     "amount": "少许"
+    },
+    {
+     "name": "生抽",
+     "amount": "少许"
+    }
+   ],
+   "stepCount": 3,
+   "lists": [
+    "homestyle"
+   ],
+   "rank": {
+    "homestyle": 37
+   },
+   "image": {
+    "local": "images/2026-12-02/107772374.jpg",
+    "source": "https://i2.chuimg.com/a8171f44191e40b7b5c029d009f277bd_1920w_2560h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "准备食材：西兰花切小朵",
+     "image": {
+      "local": "images/2026-12-02/steps/107772374-1.jpg",
+      "source": "https://i2.chuimg.com/906e998678fc4da0a69c0b930f390a72_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "锅中烧水，加少许盐和油，水开下入西蓝花焯水2分钟，捞出装盘。（时间可根据口感调整）",
+     "image": {
+      "local": "images/2026-12-02/steps/107772374-2.jpg",
+      "source": "https://i2.chuimg.com/6fb39d1f5f3f4bb58342eb79d84f87b6_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "蒜末铺在西蓝花上，摆辣椒；生抽+清水调成料汁淋上去",
+     "image": {
+      "local": "images/2026-12-02/steps/107772374-3.jpg",
+      "source": "https://i2.chuimg.com/148ac191ecf14842b8c611c8bb241628_1920w_2560h.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
