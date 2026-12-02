@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "entries": [
+    {
+      "id": "104711428",
+      "name": "好吃到哭的香蕉烤吐司❗️酥脆香甜❗️零失败❗️",
+      "url": "https://www.xiachufang.com/recipe/104711428/",
+      "author": "青春妹-",
+      "score": 7.9,
+      "made": 942,
+      "desc": "吐司的神仙吃法，真是惊艳到我了，也太好吃了吧❗️简单易做，一学就会，一次就能成功哦❗️做早餐真的太完美了，赶快试试吧～",
+      "ingredients": [
+        {
+          "name": "吐司",
+          "amount": "3片"
+        },
+        {
+          "name": "香蕉",
+          "amount": "1根"
+        },
+        {
+          "name": "黄油",
+          "amount": "10克"
+        },
+        {
+          "name": "鸡蛋",
+          "amount": "1个"
+        },
+        {
+          "name": "糖",
+          "amount": "适量"
+        }
+      ],
+      "stepCount": 11,
+      "lists": [
+        "popular"
+      ],
+      "rank": {
+        "popular": 4
+      },
+      "image": {
+        "local": "images/2026-12-03/104711428.jpg",
+        "source": "https://i2.chuimg.com/a3a046b1392e4341a2e74536c5767aee_1124w_1498h.jpg"
+      },
+      "category": "烘焙甜点",
+      "steps": [
+        {
+          "n": 1,
+          "text": "准备好食材",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-1.jpg",
+            "source": "https://i2.chuimg.com/2f9442beb8d74fc597d282f325d5aea2_1500w_1124h.jpg"
+          }
+        },
+        {
+          "n": 2,
+          "text": "香蕉切片",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-2.jpg",
+            "source": "https://i2.chuimg.com/f03de2706af44fcd8df979d0dc3801cf_1500w_1124h.jpg"
+          }
+        },
+        {
+          "n": 3,
+          "text": "黄油融化成液体",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-3.jpg",
+            "source": "https://i2.chuimg.com/db58b251b2224113bf2563af979aa12c_1500w_1124h.jpg"
+          }
+        },
+        {
+          "n": 4,
+          "text": "吐司刷上一层蛋液",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-4.jpg",
+            "source": "https://i2.chuimg.com/5e1ce6aac8b545fbafa6ce2f1e9ece77_1500w_1124h.jpg"
+          }
+        },
+        {
+          "n": 5,
+          "text": "放上香蕉片",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-5.jpg",
+            "source": "https://i2.chuimg.com/abb0b40433184fd8814a0cd99ba18579_1500w_1124h.jpg"
+          }
+        },
+        {
+          "n": 6,
+          "text": "刷上一层黄油",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-6.jpg",
+            "source": "https://i2.chuimg.com/4b3634b913e643e4acb6ffef38a45bc0_1500w_1124h.jpg"
+          }
+        },
+        {
+          "n": 7,
+          "text": "撒上砂糖，粗一点的",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-7.jpg",
+            "source": "https://i2.chuimg.com/ebe2c78cbcc947b28de40f4b6b7f3e47_1500w_1124h.jpg"
+          }
+        },
+        {
+          "n": 8,
+          "text": "放入预热好的烤箱中层，180度15分钟",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-8.jpg",
+            "source": "https://i2.chuimg.com/a922d13814be49dab87f8f372b77ba11_1500w_1124h.jpg"
+          }
+        },
+        {
+          "n": 9,
+          "text": "外脆里软",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-9.jpg",
+            "source": "https://i2.chuimg.com/71d32be9d00041a89cd437a529b60be3_1596w_1124h.jpg"
+          }
+        },
+        {
+          "n": 10,
+          "text": "太好吃了",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-10.jpg",
+            "source": "https://i2.chuimg.com/ccb167f60c9e48a680f0b334eb2936db_1532w_1126h.jpg"
+          }
+        },
+        {
+          "n": 11,
+          "text": "你们赶快试试吧，",
+          "image": {
+            "local": "images/2026-12-03/steps/104711428-11.jpg",
+            "source": "https://i2.chuimg.com/e3dfa9190b464359b3773fdbcc9e76b2_1536w_1124h.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "107817228",
+      "name": "辣咖喱牛肉碎🔥下饭天花板",
+      "url": "https://www.xiachufang.com/recipe/107817228/",
+      "author": "陈家胖胖青",
+      "score": null,
+      "made": 3,
+      "desc": "谁能拒绝一碗热气腾腾的辣咖喱牛肉碎🥘浓郁带着微微的辣，拌米饭真的可以直接干两大碗！",
+      "ingredients": [
+        {
+          "name": "牛肉馅",
+          "amount": "150克"
+        },
+        {
+          "name": "洋葱",
+          "amount": "半个"
+        },
+        {
+          "name": "蒜",
+          "amount": "2瓣"
+        },
+        {
+          "name": "香菜",
+          "amount": "1把"
+        },
+        {
+          "name": "胡萝卜",
+          "amount": "半根"
+        },
+        {
+          "name": "土豆",
+          "amount": "1个"
+        },
+        {
+          "name": "咖喱",
+          "amount": "1块"
+        }
+      ],
+      "stepCount": 4,
+      "lists": [
+        "popular"
+      ],
+      "rank": {
+        "popular": 23
+      },
+      "image": {
+        "local": "images/2026-12-03/107817228.jpg",
+        "source": "https://i2.chuimg.com/2c8d748e61a74ee3802a0c90361d1dec_1921w_2560h.jpg"
+      },
+      "category": "家常菜",
+      "steps": [
+        {
+          "n": 1,
+          "text": "🍱备菜牛肉末（腌制15分钟：1勺生抽、半勺蚝油、半茶匙盐、一点白胡椒粉、1勺淀粉，搅匀，再加1勺食用油）洋葱碎、蒜末、香菜胡萝卜丁、土豆丁（多冲洗几遍去掉淀粉）1块咖喱稍微切一下（后续可以更快融化）",
+          "image": {
+            "local": "images/2026-12-03/steps/107817228-1.jpg",
+            "source": "https://i2.chuimg.com/15657be67659410285fa28f9b464823e_1913w_2560h.jpg"
+          }
+        },
+        {
+          "n": 2,
+          "text": "🥣提前调好料汁：生抽1勺、蚝油半勺、老抽半勺、白糖半茶匙、胡椒粉1抖、淀粉1勺、半碗清水，搅匀备用",
+          "image": {
+            "local": "images/2026-12-03/steps/107817228-2.jpg",
+            "source": "https://i2.chuimg.com/ddcfa929a56943868c55183f8a4278f0_1913w_2560h.jpg"
+          }
+        },
+        {
+          "n": 3,
+          "text": "🔥开炒1️⃣小火煎土豆和胡萝卜丁大约5分钟，盛出备用2️⃣开大火快速翻炒腌好的牛肉末至散开来3️⃣中小火，下入洋葱碎和蒜末炒出香味，再加1勺辣椒粉翻炒上色4️⃣倒回土豆、胡萝卜丁、咖喱块，翻炒到咖喱完全融化5️⃣淋入调好的料汁，转小火煮到汤汁浓稠收汁6️⃣撒上香菜翻拌几下就可以出锅啦",
+          "image": {
+            "local": "images/2026-12-03/steps/107817228-3.jpg",
+            "source": "https://i2.chuimg.com/d4f96ba4f64e41c3823a7740f9c8dccf_1280w_1713h.jpg"
+          }
+        },
+        {
+          "n": 4,
+          "text": "拌上白米饭，每一口都香辣浓郁，幸福感直接拉满。除了咖喱鸡肉饭，爱吃咖喱的、爱吃香辣的一定要试试这个做法🌶️",
+          "image": {
+            "local": "images/2026-12-03/steps/107817228-4.jpg",
+            "source": "https://i2.chuimg.com/da81566146134dee86fc6f53449a7ac5_1920w_2560h.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "107641198",
+      "name": "肉丝炝锅面(豫菜大师陈进长版)",
+      "url": "https://www.xiachufang.com/recipe/107641198/",
+      "author": "白豆蔻lady",
+      "score": 7.0,
+      "made": 10,
+      "desc": "天一冷，就想来碗热乎乎的汤面条吸溜吸溜。可我却老做不好。就很奇怪啊，明明料给的足，也煮了挺久，但汤头总是很清，吃起来要么太油要么寡淡，面条还是不入味，也不知道哪里出的问题。直到前阵子，看豫菜泰斗陈进长大师的视频，学来一个肉丝面的方子，才算摸着窍门。这方子吧，乍一看也没啥特别，调料比我用的还少，只有生抽十三香。主要就是烹饪顺序。我平常是菜炒好，下全料，煮面出锅；他是先炒肉煮汤，再下面、煮菜，最后调味，还特意强调“不可放白胡椒粉”。可大师就是大师，第一次做，才尝一口我就忍不住给自己鼓掌庆贺，本次煮面大成功！汤头稠稠的，面条之间略有点粘糊，入口是软的，嚼着是筋的，肉的香和娃娃菜的甜，挤挤挨挨的全都在上面，香极了。要是再淋一圈小磨香油和陈醋，就个生蒜瓣，哎哟那就更绝了。酸香生辣，吃的人浑身冒汗，超级无敌适配不想出门，只想窝在家里的日子。强烈推荐爱吃面的厨友们试试，我们一起去给陈老爷子交作业！ps 所列食材为2人份多一点(因为我对象的量比较大，算1个多人)",
+      "ingredients": [
+        {
+          "name": "肉丝",
+          "amount": "200克"
+        },
+        {
+          "name": "娃娃菜",
+          "amount": "1颗"
+        },
+        {
+          "name": "鲜面条",
+          "amount": "250克"
+        },
+        {
+          "name": "开水",
+          "amount": "1.5L"
+        },
+        {
+          "name": "生抽",
+          "amount": "2勺"
+        },
+        {
+          "name": "十三香",
+          "amount": "1调料勺"
+        },
+        {
+          "name": "味精",
+          "amount": "1调料勺"
+        },
+        {
+          "name": "香油",
+          "amount": "1碗放1勺"
+        },
+        {
+          "name": "陈醋",
+          "amount": "1碗放1勺"
+        }
+      ],
+      "stepCount": 6,
+      "lists": [
+        "rising"
+      ],
+      "rank": {
+        "rising": 1
+      },
+      "image": {
+        "local": "images/2026-12-03/107641198.jpg",
+        "source": "https://i2.chuimg.com/060b807bed04465b8229694cde32120d_1280w_1700h.jpg"
+      },
+      "category": "主食面点",
+      "steps": [
+        {
+          "n": 1,
+          "text": "肉丝加少量生抽、十三香抓匀腌制。娃娃菜切段。葱姜蒜切段",
+          "image": {
+            "local": "images/2026-12-03/steps/107641198-1.jpg",
+            "source": "https://i2.chuimg.com/ed0a02443dd540baa31692a2e215bd7c_1280w_1700h.jpg"
+          }
+        },
+        {
+          "n": 2,
+          "text": "起锅烧热油，先下葱姜炒香，炒到微微焦，再下腌好的肉丝，翻炒到变色后，不要恋战，立刻放下锅铲，冲入开水。我家250克鲜面条放1.5L水。",
+          "image": {
+            "local": "images/2026-12-03/steps/107641198-2.jpg",
+            "source": "https://i2.chuimg.com/e39eac81dad34d65b162769bbc899552_1280w_1700h.jpg"
+          }
+        },
+        {
+          "n": 3,
+          "text": "沸腾后，转中小火再煮5分钟左右，把肉的鲜味都煮出来后，再下面条。",
+          "image": {
+            "local": "images/2026-12-03/steps/107641198-3.jpg",
+            "source": "https://i2.chuimg.com/20fbe7d28c7c40f19e15c530ae5d7839_1280w_1700h.jpg"
+          }
+        },
+        {
+          "n": 4,
+          "text": "面煮到八成熟，就是快熟透但还有点硬芯的时候，下娃娃菜。",
+          "image": {
+            "local": "images/2026-12-03/steps/107641198-4.jpg",
+            "source": "https://i2.chuimg.com/8d1f04fefa0f4a35aeb79008f8f4b176_1280w_1700h.jpg"
+          }
+        },
+        {
+          "n": 5,
+          "text": "同时就开始调味，放生抽2调羹勺，十三香1调料勺，味精1调料勺。等锅里再次沸腾，关火即可。",
+          "image": {
+            "local": "images/2026-12-03/steps/107641198-5.jpg",
+            "source": "https://i2.chuimg.com/c9b0428ad5e6468d87593fdffb68abbb_1280w_1700h.jpg"
+          }
+        },
+        {
+          "n": 6,
+          "text": "有条件的再淋上一圈小磨香油和陈醋，酸香酸香的更好吃。",
+          "image": {
+            "local": "images/2026-12-03/steps/107641198-6.jpg",
+            "source": "https://i2.chuimg.com/fdf183e4a23a45cd90e1451895d24bfe_1280w_1700h.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "107472905",
+      "name": "干煸藕条（村驴版）",
+      "url": "https://www.xiachufang.com/recipe/107472905/",
+      "author": "以风花和面",
+      "score": 7.8,
+      "made": 11,
+      "desc": null,
+      "ingredients": [
+        {
+          "name": "莲藕",
+          "amount": "600克"
+        },
+        {
+          "name": "蒜",
+          "amount": "2瓣"
+        },
+        {
+          "name": "干辣椒",
+          "amount": "13克"
+        },
+        {
+          "name": "香菜",
+          "amount": "1根（大根）"
+        }
+      ],
+      "stepCount": 4,
+      "lists": [
+        "rising"
+      ],
+      "rank": {
+        "rising": 2
+      },
+      "image": {
+        "local": "images/2026-12-03/107472905.jpg",
+        "source": "https://i2.chuimg.com/7415bcdc7a6c4556b4134e275a832604_1280w_1706h.jpg"
+      },
+      "category": "家常菜",
+      "steps": [
+        {
+          "n": 1,
+          "text": "备菜：莲藕去皮，竖着切片，切条，筷子粗细莲藕很脏的需要焯水（先煮水）一个碗里：蒜压扁，切末干辣椒切丝一捏花椒粒一个碗里：香菜去叶，切寸段白芝麻多来点水开倒入藕条，大火焯20s",
+          "image": null
+        },
+        {
+          "n": 2,
+          "text": "藕条空干水分，加入蛋黄，加入0.5茶勺白胡椒粉、2/3茶勺盐、1茶勺白糖，抓匀，少量多次加入玉米淀粉，藕条根根分明，表面形成牢固的壳",
+          "image": null
+        },
+        {
+          "n": 3,
+          "text": "炸藕：锅倒入油，拿一个藕条放入油锅，3秒孵出来，就好了，下入定型再扒拉，炸3-4分钟捞出，等2分钟，复炸，炸成金黄",
+          "image": null
+        },
+        {
+          "n": 4,
+          "text": "烹饪：小火🔥，锅中来点底油，倒入干料，炒香，关火🔥，加入1茶勺半白糖、1茶勺十三香、满满一茶勺味精、1茶勺半盐中火🔥把锅里料炒融化，转最小火🔥倒入藕条、芝麻香菜，快速翻匀，淋入一圈香油，再翻",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "106556128",
+      "name": "世界第一煎猪扒",
+      "url": "https://www.xiachufang.com/recipe/106556128/",
+      "author": "Demi呀",
+      "score": 8.5,
+      "made": 11,
+      "desc": "说明：此“世界第一”不具备任何公信力，仅代表是我儿子目前对他最爱的肉类食物的最好评价😄另外，这差不多也算是世界第一简单的煎猪扒了吧😉",
+      "ingredients": [
+        {
+          "name": "猪扒",
+          "amount": "一般我家一起煎两片"
+        },
+        {
+          "name": "盐",
+          "amount": "适量"
+        },
+        {
+          "name": "黑胡椒",
+          "amount": "适量"
+        },
+        {
+          "name": "淀粉",
+          "amount": "适量"
+        },
+        {
+          "name": "糖",
+          "amount": "适量"
+        }
+      ],
+      "stepCount": 4,
+      "lists": [
+        "rising"
+      ],
+      "rank": {
+        "rising": 3
+      },
+      "image": {
+        "local": "images/2026-12-03/106556128.jpg",
+        "source": "https://i2.chuimg.com/37798fd8c6ce4febbe4fcfa055a29682_1280w_960h.jpg"
+      },
+      "category": "家常菜",
+      "steps": [
+        {
+          "n": 1,
+          "text": "挑选新鲜带点油脂的猪扒，用适量盐和黑胡椒腌制。（腌制时间随自己方便）",
+          "image": {
+            "local": "images/2026-12-03/steps/106556128-1.jpg",
+            "source": "https://i2.chuimg.com/e76e5700eb3747e7b9d55a044e4b9b8a_1280w_960h.jpg"
+          }
+        },
+        {
+          "n": 2,
+          "text": "煎制之前用淀粉➕水调成淀粉水，猪扒两边均匀粘满。",
+          "image": {
+            "local": "images/2026-12-03/steps/106556128-2.jpg",
+            "source": "https://i2.chuimg.com/ca04ee273f15461c94dcaa5634433caf_1280w_960h.jpg"
+          }
+        },
+        {
+          "n": 3,
+          "text": "中小火热油下锅煎，煎出油脂，煎至底面金黄，然后翻过一边继续中小火煎，约起微黄色泽之后，撒上薄薄一层白糖，盖上锅盖小火焖煎几分钟。",
+          "image": {
+            "local": "images/2026-12-03/steps/106556128-3.jpg",
+            "source": "https://i2.chuimg.com/5220d616fdec4bb59e417df996ef2afd_1280w_960h.jpg"
+          }
+        },
+        {
+          "n": 4,
+          "text": "揭开锅盖继续慢慢煎到金黄，然后关火装碟。",
+          "image": {
+            "local": "images/2026-12-03/steps/106556128-4.jpg",
+            "source": "https://i2.chuimg.com/de4b0dbc3d0d42edb42cf32200432a25_960w_1280h.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "100593660",
+      "name": "蒜香莳萝鸡胸肉",
+      "url": "https://www.xiachufang.com/recipe/100593660/",
+      "author": "PandaYeung",
+      "score": 8.0,
+      "made": 10,
+      "desc": "鸡胸肉这么健康的食物当然要想办法让它好吃好吃更好吃",
+      "ingredients": [
+        {
+          "name": "鸡胸肉",
+          "amount": ""
+        },
+        {
+          "name": "莳萝",
+          "amount": ""
+        },
+        {
+          "name": "蒜蓉",
+          "amount": ""
+        },
+        {
+          "name": "干指天椒",
+          "amount": ""
+        },
+        {
+          "name": "研磨海盐",
+          "amount": ""
+        },
+        {
+          "name": "研磨黑胡椒",
+          "amount": ""
+        },
+        {
+          "name": "欧芹碎or香草碎",
+          "amount": ""
+        },
+        {
+          "name": "橄榄油or坚果油",
+          "amount": ""
+        },
+        {
+          "name": "生抽",
+          "amount": ""
+        }
+      ],
+      "stepCount": 6,
+      "lists": [
+        "rising"
+      ],
+      "rank": {
+        "rising": 4
+      },
+      "image": {
+        "local": "images/2026-12-03/100593660.jpg",
+        "source": "https://i2.chuimg.com/5cc7474e89ca11e6a9a10242ac110002_1600w_1067h.jpg"
+      },
+      "category": "家常菜",
+      "steps": [
+        {
+          "n": 1,
+          "text": "把鸡胸肉片成相对薄的片",
+          "image": null
+        },
+        {
+          "n": 2,
+          "text": "用刀背把鸡胸肉两面的组织敲松",
+          "image": null
+        },
+        {
+          "n": 3,
+          "text": "将姜蒜蓉、生抽、海盐、胡椒加入鸡胸肉，我是戴上一次性手套把调味和鸡胸肉彻底揉均匀了，腌制20分钟就够了（因为鸡胸肉已经片薄很容易入味）",
+          "image": {
+            "local": "images/2026-12-03/steps/100593660-3.jpg",
+            "source": "https://i2.chuimg.com/e6be5ea899bd11e6b2400242ac110002_1600w_1067h.jpg"
+          }
+        },
+        {
+          "n": 4,
+          "text": "平底锅加热放入油，油热之后把莳萝直接放进去油炸，稍微发干就放入蒜蓉和切碎的干辣椒再下鸡胸肉单面煎黄翻面后转小火继续煎（转小火可以让鸡肉还能保有肉汁）",
+          "image": {
+            "local": "images/2026-12-03/steps/100593660-4.jpg",
+            "source": "https://i2.chuimg.com/e73cf58899bd11e6b2400242ac110002_1600w_1067h.jpg"
+          }
+        },
+        {
+          "n": 5,
+          "text": "在小火煎制的过程中撒上香草碎（干的或者新鲜的都可以，最好是欧芹），喜欢味道重点的这时候再研磨点海盐和黑胡椒",
+          "image": null
+        },
+        {
+          "n": 6,
+          "text": "翻面观察到熟透了就可以出锅了",
+          "image": null
+        }
+      ]
+    },
+    {
+      "id": "106330923",
+      "name": "秘制卤茶叶蛋",
+      "url": "https://www.xiachufang.com/recipe/106330923/",
+      "author": "远方女孩",
+      "score": 8.4,
+      "made": 11,
+      "desc": "外面卖的茶叶蛋千变一律，没味道，自己动手做，味道绝对不一样",
+      "ingredients": [
+        {
+          "name": "食材:鸡蛋",
+          "amount": "10个"
+        },
+        {
+          "name": "香叶",
+          "amount": "5克"
+        },
+        {
+          "name": "八角",
+          "amount": "5克"
+        },
+        {
+          "name": "桂皮",
+          "amount": "5克"
+        },
+        {
+          "name": "红茶",
+          "amount": "5克"
+        },
+        {
+          "name": "盐",
+          "amount": "适量"
+        },
+        {
+          "name": "生抽",
+          "amount": "适量"
+        },
+        {
+          "name": "耗油",
+          "amount": "适量"
+        }
+      ],
+      "stepCount": 5,
+      "lists": [
+        "rising"
+      ],
+      "rank": {
+        "rising": 5
+      },
+      "image": {
+        "local": "images/2026-12-03/106330923.jpg",
+        "source": "https://i2.chuimg.com/20a739e880fb484c93eee67491685a43_750w_1000h.jpg"
+      },
+      "category": "凉菜小吃",
+      "steps": [
+        {
+          "n": 1,
+          "text": "首先把鸡蛋先煮熟",
+          "image": {
+            "local": "images/2026-12-03/steps/106330923-1.jpg",
+            "source": "https://i2.chuimg.com/f14a60fd120d42a8be78b76ac29e3108_750w_1000h.jpg"
+          }
+        },
+        {
+          "n": 2,
+          "text": "出锅把壳每一个都敲碎",
+          "image": {
+            "local": "images/2026-12-03/steps/106330923-2.jpg",
+            "source": "https://i2.chuimg.com/d5e06b13c0da4785ab84e1839cf8087d_750w_1000h.jpg"
+          }
+        },
+        {
+          "n": 3,
+          "text": "电饭锅加水（我是提前烧好了热水倒入点饭锅的，这样快一点)把八角，桂皮，香叶，盐，生抽，耗油，一起放入锅中，调到自己喜欢的咸度就可以",
+          "image": {
+            "local": "images/2026-12-03/steps/106330923-3.jpg",
+            "source": "https://i2.chuimg.com/6b080deb77fa47c2983a06a22719c258_750w_1000h.jpg"
+          }
+        },
+        {
+          "n": 4,
+          "text": "把敲碎的鸡蛋放进去，按煮饭键，煮制自动跳闸，保温，不用捞出，一直让它保温几个小时候后，就特别入味了（我是晚上煮的，保温到第二天早上，真超级入味）",
+          "image": {
+            "local": "images/2026-12-03/steps/106330923-4.jpg",
+            "source": "https://i2.chuimg.com/1c1219367da547bcb577a88fa80ea49d_750w_1000h.jpg"
+          }
+        },
+        {
+          "n": 5,
+          "text": "又香，又入味的茶叶蛋就完成了，赶快按我的方法试试吧，简单易上手，关键是真的好吃入味",
+          "image": {
+            "local": "images/2026-12-03/steps/106330923-5.jpg",
+            "source": "https://i2.chuimg.com/e7fc46a8366d4770a731163cc4de4850_750w_1000h.jpg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "107851105",
+      "name": "家常菜合集",
+      "url": "https://www.xiachufang.com/recipe/107851105/",
+      "author": "厨房里的诗人",
+      "score": null,
+      "made": 0,
+      "desc": "一日三餐，家常便饭。",
+      "ingredients": [
+        {
+          "name": "肉",
+          "amount": "适量"
+        },
+        {
+          "name": "鸡蛋",
+          "amount": "适量"
+        },
+        {
+          "name": "蔬菜",
+          "amount": "适量"
+        },
+        {
+          "name": "鱼",
+          "amount": "适量"
+        }
+      ],
+      "stepCount": 9,
+      "lists": [
+        "homestyle"
+      ],
+      "rank": {
+        "homestyle": 21
+      },
+      "image": {
+        "local": "images/2026-12-03/107851105.jpg",
+        "source": "https://i2.chuimg.com/e705420bdf6845fb943434568766ee2e_1280w_961h.jpg"
+      },
+      "category": "家常菜",
+      "steps": [
+        {
+          "n": 1,
+          "text": "土豆丝炒莜面西葫芦炒肉",
+          "image": {
+            "local": "images/2026-12-03/steps/107851105-1.jpg",
+            "source": "https://i2.chuimg.com/47d526e4ff724006a124f004c4199e53_2077w_2560h.jpg"
+          }
+        },
+        {
+          "n": 2,
+          "text": "辣椒炒鸡胸肉丝瓜鸡蛋",
+          "image": {
+            "local": "images/2026-12-03/steps/107851105-2.jpg",
+            "source": "https://i2.chuimg.com/60c2a3e8ea2b4ae3817019d17b95d813_1846w_2560h.jpg"
+          }
+        },
+        {
+          "n": 3,
+          "text": "小炒黄牛肉清炒空心菜",
+          "image": {
+            "local": "images/2026-12-03/steps/107851105-3.jpg",
+            "source": "https://i2.chuimg.com/98b5ab09f2fd4163bc30e62009fac9a2_1795w_2560h.jpg"
+          }
+        },
+        {
+          "n": 4,
+          "text": "爆炒鱿鱼清炒菠菜",
+          "image": {
+            "local": "images/2026-12-03/steps/107851105-4.jpg",
+            "source": "https://i2.chuimg.com/6c91f5ff84cb405797d9095d85645be4_1884w_2560h.jpg"
+          }
+        },
+        {
+          "n": 5,
+          "text": "辣椒炒鸡胸肉洋葱火腿炒鸡蛋",
+          "image": {
+            "local": "images/2026-12-03/steps/107851105-5.jpg",
+            "source": "https://i2.chuimg.com/d48cb23614e94b3ea76dff741c3f4e23_1441w_2560h.jpg"
+          }
+        },
+        {
+          "n": 6,
+          "text": "辣椒炒肉菠菜面番茄炒蛋菠菜面",
+          "image": {
+            "local": "images/2026-12-03/steps/107851105-6.jpg",
+            "source": "https://i2.chuimg.com/0b0e8f9133404e12831b4a0437acfa72_1441w_2560h.jpg"
+          }
+        },
+        {
+          "n": 7,
+          "text": "红烧鸡翅清炒菠菜",
+          "image": {
+            "local": "images/2026-12-03/steps/107851105-7.jpg",
+            "source": "https://i2.chuimg.com/c89768c08cbd4f64873b223b6b306001_1658w_2560h.jpg"
+          }
+        },
+        {
+          "n": 8,
+          "text": "清蒸鲈鱼白灼秋葵",
+          "image": {
+            "local": "images/2026-12-03/steps/107851105-8.jpg",
+            "source": "https://i2.chuimg.com/99d8aa7a5ecf47319321d09ef1cb3790_1441w_2560h.jpg"
+          }
+        },
+        {
+          "n": 9,
+          "text": "香菇炒肉清炒黄瓜",
+          "image": {
+            "local": "images/2026-12-03/steps/107851105-9.jpg",
+            "source": "https://i2.chuimg.com/a2c22451121d42fcab113018b2e6921a_1895w_2560h.jpg"
+          }
+        }
+      ]
+    }
+  ]
+}
