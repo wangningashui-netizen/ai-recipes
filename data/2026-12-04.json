@@ -1,0 +1,976 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-04",
+ "timezone": "Asia/Shanghai",
+ "entries": [
+  {
+   "id": "107017833",
+   "name": "能干掉几碗饭的黄焖鸡",
+   "url": "https://www.xiachufang.com/recipe/107017833/",
+   "author": "小李子的春天1",
+   "score": 7.1,
+   "made": 71,
+   "desc": "不要在意菜谱的名字🌝…… 好好吃，吃腻了猪肉，换吃鸡肉了，试试看简单容易做，花点时间，成本又低，就可以做出饭店的味道！",
+   "ingredients": [
+    {
+     "name": "小鸡腿",
+     "amount": "500g"
+    },
+    {
+     "name": "青辣椒",
+     "amount": "1个"
+    },
+    {
+     "name": "红辣椒",
+     "amount": "1个"
+    },
+    {
+     "name": "土豆",
+     "amount": "2个"
+    },
+    {
+     "name": "冰糖",
+     "amount": "适量"
+    },
+    {
+     "name": "生抽",
+     "amount": "适量"
+    },
+    {
+     "name": "老抽",
+     "amount": "适量"
+    },
+    {
+     "name": "姜葱",
+     "amount": "适量"
+    },
+    {
+     "name": "干辣椒",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 5,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 3
+   },
+   "image": {
+    "local": "images/2026-12-04/107017833.jpg",
+    "source": "https://i2.chuimg.com/569b52dd52dd4837b19dbfc438d1a9a7_1080w_1440h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "成品图",
+     "image": {
+      "local": "images/2026-12-04/steps/107017833-1.jpg",
+      "source": "https://i2.chuimg.com/f754dc2e245444a59d206474e3815e99_1080w_1440h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "成品图，土豆好好吃好软糯。",
+     "image": {
+      "local": "images/2026-12-04/steps/107017833-2.jpg",
+      "source": "https://i2.chuimg.com/750d6a10bcd64db68f597b291e9f7b16_1080w_1440h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "食材合集，土豆，青红辣椒，小鸡腿，干辣椒，姜葱，冰糖。",
+     "image": {
+      "local": "images/2026-12-04/steps/107017833-3.jpg",
+      "source": "https://i2.chuimg.com/6d42126d772e4cf8a9adab234ba66e3e_1080w_1440h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "小鸡腿切块，凉水下锅放入姜葱料酒焯水3到5分钟捞出。油热放入冰糖熬出糖色，倒入鸡腿翻炒均匀。加一勺生抽，一勺料酒。",
+     "image": {
+      "local": "images/2026-12-04/steps/107017833-4.jpg",
+      "source": "https://i2.chuimg.com/e8cdd21bd00845d69f415efe207cd440_1080w_1440h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "一勺老抽，放入姜，葱，干辣椒。放入土豆块，倒入清水没过食材中小火焖煮20分钟。 最后放入青红辣椒，少许盐，大火收汁即可出锅了。",
+     "image": {
+      "local": "images/2026-12-04/steps/107017833-5.jpg",
+      "source": "https://i2.chuimg.com/5cf7f1a61442460e891537b413db0936_1080w_1440h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "104079427",
+   "name": "超级开胃的酸辣汤❗️10分钟搞定",
+   "url": "https://www.xiachufang.com/recipe/104079427/",
+   "author": "糖宝MM木木",
+   "score": 7.7,
+   "made": 1445,
+   "desc": "今天的这份酸辣汤，酸辣开胃，鲜香无比，做法超简单，分分钟就能搞定，喜欢的一起试试吧～",
+   "ingredients": [
+    {
+     "name": "嫩豆腐",
+     "amount": "1盒"
+    },
+    {
+     "name": "木耳",
+     "amount": "8朵"
+    },
+    {
+     "name": "西红柿",
+     "amount": "1个"
+    },
+    {
+     "name": "鸡蛋",
+     "amount": "2个"
+    },
+    {
+     "name": "香菇",
+     "amount": "2朵"
+    },
+    {
+     "name": "火腿肠",
+     "amount": "1根"
+    },
+    {
+     "name": "小葱香菜",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 4,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 17
+   },
+   "image": {
+    "local": "images/2026-12-04/104079427.jpg",
+    "source": "https://i2.chuimg.com/ee00371e5cf54633bb06252c761a8519_1500w_1124h.jpg"
+   },
+   "category": "汤羹",
+   "steps": [
+    {
+     "n": 1,
+     "text": "超级开胃酸辣汤",
+     "image": {
+      "local": "images/2026-12-04/steps/104079427-1.jpg",
+      "source": "https://i2.chuimg.com/7769ff4d3fa548bd9d50087ba7922587_1500w_1124h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "1⃣️、西红柿去皮切丁；火腿肠、豆腐、木耳香菇洗净切丝2⃣️、锅中油热放西红柿翻炒出浓汁，加2碗热水煮开，放木耳、豆腐、火腿丝、香菇丝煮开3⃣️、加适量盐➕1勺生抽➕半勺老抽",
+     "image": {
+      "local": "images/2026-12-04/steps/104079427-2.jpg",
+      "source": "https://i2.chuimg.com/5e24c330fca9420aa5173dfe03997ee9_1124w_1124h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "➕半勺胡椒粉，淋入适量水淀粉煮沸➕2勺醋，淋入蛋液撒葱花香菜即可",
+     "image": {
+      "local": "images/2026-12-04/steps/104079427-3.jpg",
+      "source": "https://i2.chuimg.com/c9f58be12c4648509a7d58ec6c226d83_1124w_1124h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "真的是巨好吃又快手，超级开胃又下饭吖～",
+     "image": {
+      "local": "images/2026-12-04/steps/104079427-4.jpg",
+      "source": "https://i2.chuimg.com/2248f4af6a3d4caa8657f0c4cf7e7960_1500w_1124h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "104557891",
+   "name": "免烤箱版番茄罗勒法棍",
+   "url": "https://www.xiachufang.com/recipe/104557891/",
+   "author": "阿唷酱呀",
+   "score": 9.0,
+   "made": 11,
+   "desc": "没有烤箱，用小平锅也可以做美味的番茄罗勒法棍🥖",
+   "ingredients": [
+    {
+     "name": "法棍",
+     "amount": "1根"
+    },
+    {
+     "name": "罗勒",
+     "amount": "2把"
+    },
+    {
+     "name": "番茄",
+     "amount": "1个"
+    },
+    {
+     "name": "橄榄油",
+     "amount": "1勺"
+    },
+    {
+     "name": "黄油",
+     "amount": "适量"
+    },
+    {
+     "name": "亚麻籽油",
+     "amount": "1勺"
+    },
+    {
+     "name": "蒜",
+     "amount": "1瓣"
+    },
+    {
+     "name": "盐",
+     "amount": "适量"
+    },
+    {
+     "name": "黑胡椒",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 4,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 1
+   },
+   "image": {
+    "local": "images/2026-12-04/104557891.jpg",
+    "source": "https://i2.chuimg.com/6c4e6cf7dea54650a0762db0baec376c_3022w_2416h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "食材如上～",
+     "image": {
+      "local": "images/2026-12-04/steps/104557891-1.jpg",
+      "source": "https://i2.chuimg.com/adca1dc19cde4714810cbfc4814ba9da_3965w_3023h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "罗勒、大蒜切碎，番茄去籽切碎，然后加入适量亚麻籽油、橄榄油、黑胡椒和盐调味！",
+     "image": {
+      "local": "images/2026-12-04/steps/104557891-2.jpg",
+      "source": "https://i2.chuimg.com/408a04bdf85640afaadbd369a97edaf9_683w_445h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "法棍切片，用黄油或者橄榄油小火烘至变酥脆（随个人喜好控制烘焙时间）",
+     "image": {
+      "local": "images/2026-12-04/steps/104557891-3.jpg",
+      "source": "https://i2.chuimg.com/c09a4e078b994d8699a87048daf03be0_4032w_2789h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "放上腌好的香料开吃～～咔嚓咔嚓～",
+     "image": {
+      "local": "images/2026-12-04/steps/104557891-4.jpg",
+      "source": "https://i2.chuimg.com/d3a299903d0c443180bc534417a6d7a2_4032w_3024h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "106448539",
+   "name": "文火慢炖牛小排",
+   "url": "https://www.xiachufang.com/recipe/106448539/",
+   "author": "红魔鬼小姐",
+   "score": 7.3,
+   "made": 11,
+   "desc": "这道菜来自杭州馒头山的大头隐食小馆。肉多带筋的牛排骨精华，浓油赤酱的甜口儿。陈皮的香气点睛，入口婉转却明媚，勾魂摄魄。吃到第一口就打定主意要复刻。",
+   "ingredients": [
+    {
+     "name": "牛小排（一定要买肉多的）",
+     "amount": "500g"
+    },
+    {
+     "name": "小粒黄冰糖",
+     "amount": "50g"
+    },
+    {
+     "name": "陈皮",
+     "amount": "15g"
+    },
+    {
+     "name": "料酒",
+     "amount": "15ml（一大勺）"
+    },
+    {
+     "name": "生抽",
+     "amount": "30ml（两大勺）"
+    },
+    {
+     "name": "白醋",
+     "amount": "10ml"
+    },
+    {
+     "name": "熟白芝麻",
+     "amount": "少许"
+    }
+   ],
+   "stepCount": 8,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 2
+   },
+   "image": {
+    "local": "images/2026-12-04/106448539.jpg",
+    "source": "https://i2.chuimg.com/a80391cf262f4b03a09283b7cb84e887_1280w_853h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "15g陈皮温水泡10分钟，备用。图中是我用了两种陈皮。有新会陈皮就更好啦。手头刚好有乌梅和山楂，就扔了几颗进去。非必须～",
+     "image": {
+      "local": "images/2026-12-04/steps/106448539-1.jpg",
+      "source": "https://i2.chuimg.com/d80cb9e740d7491fb76862d3ed607c63_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "500g牛小排焯水后捞起。这次还加了一点牛尾同烧～牛小排和牛尾均购于tb“翼云农场生鲜”，品质上佳，推荐💡",
+     "image": {
+      "local": "images/2026-12-04/steps/106448539-2.jpg",
+      "source": "https://i2.chuimg.com/eb1a1f6473be47ff91626fa019cee139_1280w_959h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "焯好的牛小排入锅，小火煎至两面金黄，盛出",
+     "image": {
+      "local": "images/2026-12-04/steps/106448539-3.jpg",
+      "source": "https://i2.chuimg.com/db92c3da7dbe41a99eef47ecbc97802f_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "煎牛小排的锅不用洗。添5-10ml油，下入50g 冰糖，小火炒糖色。秘诀：用刮刀炒，无往不利。",
+     "image": {
+      "local": "images/2026-12-04/steps/106448539-4.jpg",
+      "source": "https://i2.chuimg.com/abecfafeb7e348d6a319de119b984027_1280w_959h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "煎好的牛小排入锅，均匀裹上糖色。",
+     "image": {
+      "local": "images/2026-12-04/steps/106448539-5.jpg",
+      "source": "https://i2.chuimg.com/990b9bbcb29c4ef2b1478eb5b1549fc2_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "倒入开水没过食材。加入陈皮15g以上、料酒15ml，生抽30ml，陈醋10ml。大火煮开。转小火，炖2个半小时，至软烂。（如果有牛尾，最好炖3个小时）",
+     "image": {
+      "local": "images/2026-12-04/steps/106448539-6.jpg",
+      "source": "https://i2.chuimg.com/18ae5eb962b04c58ab4ded1fe12ed4f4_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "当筷子能很轻易插进肉里，说明炖好啦。大火收汁出锅，撒上白芝麻装饰。",
+     "image": {
+      "local": "images/2026-12-04/steps/106448539-7.jpg",
+      "source": "https://i2.chuimg.com/9e23c0af068d4ac48df3587791b1061f_1280w_853h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "大头隐食小馆的出品。改日再去吃吧！",
+     "image": {
+      "local": "images/2026-12-04/steps/106448539-8.jpg",
+      "source": "https://i2.chuimg.com/98e9ff9f6a3544218c44363bb8364f0c_1280w_960h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107378835",
+   "name": "豆皮炒杭白菜",
+   "url": "https://www.xiachufang.com/recipe/107378835/",
+   "author": "卢小团",
+   "score": 7.2,
+   "made": 11,
+   "desc": "超级快手",
+   "ingredients": [
+    {
+     "name": "杭白菜",
+     "amount": "250克"
+    },
+    {
+     "name": "油豆皮",
+     "amount": "适量"
+    },
+    {
+     "name": "盐",
+     "amount": "适量"
+    },
+    {
+     "name": "糖",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 5,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 3
+   },
+   "image": {
+    "local": "images/2026-12-04/107378835.jpg",
+    "source": "https://i2.chuimg.com/e88a0999a2dc4167ae93473cbc6cea9b_1873w_2498h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "杭白菜洗干净，切段",
+     "image": {
+      "local": "images/2026-12-04/steps/107378835-1.jpg",
+      "source": "https://i2.chuimg.com/513a290551864305bd091c7795f07155_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "油豆皮剪成段",
+     "image": {
+      "local": "images/2026-12-04/steps/107378835-2.jpg",
+      "source": "https://i2.chuimg.com/17d4c147a76d425cbc7ea791bda4aae1_1920w_1536h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "用的是👆这个油豆皮，挺好用的，一炒就熟",
+     "image": {
+      "local": "images/2026-12-04/steps/107378835-3.jpg",
+      "source": "https://i2.chuimg.com/243dc86484d4444892b11cb47fd8fae3_1179w_943h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "油热后下杭白菜，翻炒变软之后倒入豆皮，加盐、糖、鸡精调味，杭白菜炒熟即可",
+     "image": {
+      "local": "images/2026-12-04/steps/107378835-4.jpg",
+      "source": "https://i2.chuimg.com/21666ae7acd94553b15d272b7e8c43b7_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "出锅啦～",
+     "image": {
+      "local": "images/2026-12-04/steps/107378835-5.jpg",
+      "source": "https://i2.chuimg.com/d8dfb18052ee421c8b862a24fcfc3bd6_1920w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "103292600",
+   "name": "干煸兔肉",
+   "url": "https://www.xiachufang.com/recipe/103292600/",
+   "author": "手机用户8782_djau",
+   "score": 7.2,
+   "made": 11,
+   "desc": "想吃就自己动手",
+   "ingredients": [
+    {
+     "name": "干辣椒",
+     "amount": "10个"
+    },
+    {
+     "name": "蚝油",
+     "amount": "少量"
+    },
+    {
+     "name": "酱油",
+     "amount": "少量"
+    },
+    {
+     "name": "孜然粉",
+     "amount": "少量"
+    },
+    {
+     "name": "蒜末",
+     "amount": "少量"
+    },
+    {
+     "name": "兔肉",
+     "amount": "四分之一"
+    },
+    {
+     "name": "洋葱",
+     "amount": "1个"
+    },
+    {
+     "name": "蒜苗",
+     "amount": "2根"
+    },
+    {
+     "name": "香菜",
+     "amount": "3棵"
+    }
+   ],
+   "stepCount": 4,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 4
+   },
+   "image": {
+    "local": "images/2026-12-04/103292600.jpg",
+    "source": "https://i2.chuimg.com/207bc4f72ea34da4be8479c4b76cddd6_1152w_864h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "第一步:先将兔肉切小块，用热水洗过去味",
+     "image": null
+    },
+    {
+     "n": 2,
+     "text": "第二步:蒜末，孜然粉，酱油，蚝油腌制30分钟",
+     "image": {
+      "local": "images/2026-12-04/steps/103292600-2.jpg",
+      "source": "https://i2.chuimg.com/292f483a583141faa77528936c5e5e2d_1440w_1080h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "第三步:锅中倒入油，加入锅中爆炒，盖上锅盖闷一个小时，打开盖子，大火收汁，出油了，继续闷半小时",
+     "image": {
+      "local": "images/2026-12-04/steps/103292600-3.jpg",
+      "source": "https://i2.chuimg.com/076a6dac8d404526bf1a4025286213ca_1440w_1080h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "第四步:加入干椒，蒜苗，洋葱，炒五分钟，关火，出锅摆盘，喜欢香菜可以加香菜",
+     "image": {
+      "local": "images/2026-12-04/steps/103292600-4.jpg",
+      "source": "https://i2.chuimg.com/98981b635f59433c8aabc42b946193f4_1152w_864h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "103761891",
+   "name": "山药枸杞汤",
+   "url": "https://www.xiachufang.com/recipe/103761891/",
+   "author": "无锡素食",
+   "score": 7.5,
+   "made": 11,
+   "desc": null,
+   "ingredients": [
+    {
+     "name": "枸杞",
+     "amount": "50克"
+    },
+    {
+     "name": "山药",
+     "amount": "500克"
+    },
+    {
+     "name": "姜末",
+     "amount": "5克"
+    },
+    {
+     "name": "蒜末",
+     "amount": "5克"
+    },
+    {
+     "name": "葱花",
+     "amount": "5克"
+    },
+    {
+     "name": "蘑菇精",
+     "amount": "1/2茶匙"
+    },
+    {
+     "name": "白糖",
+     "amount": "1茶匙"
+    },
+    {
+     "name": "盐",
+     "amount": "1茶匙"
+    },
+    {
+     "name": "油",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 6,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 6
+   },
+   "image": {
+    "local": "images/2026-12-04/103761891.jpg",
+    "source": "https://i2.chuimg.com/4704680d464f40568ca5a85243f37ca1_1122w_1280h.jpg"
+   },
+   "category": "汤羹",
+   "steps": [
+    {
+     "n": 1,
+     "text": "山药去皮，洗净，斜切3毫米左右的薄片待用。",
+     "image": {
+      "local": "images/2026-12-04/steps/103761891-1.jpg",
+      "source": "https://i2.chuimg.com/23cfe0fe4952491ba7a84e5e6c1af242_358w_241h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "枸杞子放入清水中清洗干净，沥去多余水分待用。",
+     "image": {
+      "local": "images/2026-12-04/steps/103761891-2.jpg",
+      "source": "https://i2.chuimg.com/d6cd44e10fa84461abd69fd9e61e5c0e_358w_241h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "炒锅内倒入适量油，烧至七成热，放入姜末、蒜末爆出香味。",
+     "image": {
+      "local": "images/2026-12-04/steps/103761891-3.jpg",
+      "source": "https://i2.chuimg.com/61fb8aacacc74449a16c6a4f7e462cae_363w_241h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "然后放入切好的山药片，中大火翻炒1分钟后，加入适量清水。",
+     "image": {
+      "local": "images/2026-12-04/steps/103761891-4.jpg",
+      "source": "https://i2.chuimg.com/471a2e1f59684009b033216a723c93dd_358w_237h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "大火煮至开锅后继续煮2分钟左右；接着放入洗净的枸杞子煮半分钟。",
+     "image": {
+      "local": "images/2026-12-04/steps/103761891-5.jpg",
+      "source": "https://i2.chuimg.com/73c9b8085bf343e5acdfd3f79c949b5d_358w_237h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "最后加入蘑菇精、盐、白糖调味，撒入葱花后即可关火出锅。",
+     "image": {
+      "local": "images/2026-12-04/steps/103761891-6.jpg",
+      "source": "https://i2.chuimg.com/9b9cee2cb2e44e458ac76a8388903804_363w_237h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "1079425",
+   "name": "蒜香龙利鱼炒饭",
+   "url": "https://www.xiachufang.com/recipe/1079425/",
+   "author": "cocaine",
+   "score": 7.5,
+   "made": 11,
+   "desc": "胧利鱼没有鱼刺，没有鱼腥味，放在冰箱里当存货，作为快手食材，料理起来非常方便。",
+   "ingredients": [
+    {
+     "name": "胧利鱼",
+     "amount": "半条鱼柳"
+    },
+    {
+     "name": "隔夜白饭",
+     "amount": "一碗"
+    },
+    {
+     "name": "蒜",
+     "amount": "四五粒"
+    },
+    {
+     "name": "刀豆",
+     "amount": "两三根"
+    },
+    {
+     "name": "鸡蛋",
+     "amount": "一颗"
+    },
+    {
+     "name": "红椒",
+     "amount": ""
+    },
+    {
+     "name": "生抽",
+     "amount": ""
+    },
+    {
+     "name": "料酒",
+     "amount": ""
+    }
+   ],
+   "stepCount": 6,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 7
+   },
+   "image": {
+    "local": "images/2026-12-04/1079425.jpg",
+    "source": "https://i2.chuimg.com/718f07a2879a11e6a9a10242ac110002_2448w_3264h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "胧利鱼解冻，洗净，切小块后加入料酒，盐，黑胡椒，少许鸡蛋清。",
+     "image": null
+    },
+    {
+     "n": 2,
+     "text": "刀豆开水淖一分钟左右切丁待用。",
+     "image": null
+    },
+    {
+     "n": 3,
+     "text": "蒜切成蒜蓉，红椒切成丁。",
+     "image": null
+    },
+    {
+     "n": 4,
+     "text": "鸡蛋打散，锅内倒入油，油热后，倒入鸡蛋翻炒，成型后盛出待用",
+     "image": null
+    },
+    {
+     "n": 5,
+     "text": "锅内倒油，油热后倒入蒜蓉，煸炒出香味后，加入红椒丁，刀豆丁翻炒。炒匀后倒入隔夜米饭，翻炒，加入胧利鱼、炒好的鸡蛋 继续翻炒。",
+     "image": null
+    },
+    {
+     "n": 6,
+     "text": "加入少量生抽、糖、鸡精、盐调味。加入一小勺水。待米饭炒至粒粒分明后，盛出。",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "103951013",
+   "name": "舟山海鲜——红烧杂鱼",
+   "url": "https://www.xiachufang.com/recipe/103951013/",
+   "author": "於晨妈",
+   "score": 8.4,
+   "made": 11,
+   "desc": null,
+   "ingredients": [
+    {
+     "name": "鱼",
+     "amount": "4条"
+    },
+    {
+     "name": "老抽",
+     "amount": "半勺"
+    },
+    {
+     "name": "盐",
+     "amount": "少许"
+    },
+    {
+     "name": "糖",
+     "amount": "一小勺"
+    },
+    {
+     "name": "生抽",
+     "amount": "2勺"
+    },
+    {
+     "name": "料酒",
+     "amount": "适量"
+    },
+    {
+     "name": "醋",
+     "amount": "少许"
+    },
+    {
+     "name": "葱",
+     "amount": "1根"
+    },
+    {
+     "name": "蒜",
+     "amount": "3瓣"
+    }
+   ],
+   "stepCount": 7,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 8
+   },
+   "image": {
+    "local": "images/2026-12-04/103951013.jpg",
+    "source": "https://i2.chuimg.com/5c3df6da2d824a308f73c4d3b29fa5ec_1080w_864h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "1.鱼去鳞，去内脏洗净(鲳鱼可以两面都划一刀，为了能更好的入味)。",
+     "image": {
+      "local": "images/2026-12-04/steps/103951013-1.jpg",
+      "source": "https://i2.chuimg.com/a8fa92d751b3437fba01acb86fd09e8a_1080w_864h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "2.葱切成葱花，蒜切末。",
+     "image": {
+      "local": "images/2026-12-04/steps/103951013-2.jpg",
+      "source": "https://i2.chuimg.com/0568a55af3a0407b8ba270b7331c5ce4_1080w_864h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "3.锅里倒入少许油，放入蒜末煸香。",
+     "image": {
+      "local": "images/2026-12-04/steps/103951013-3.jpg",
+      "source": "https://i2.chuimg.com/76c5e9b44a2e4a618429bd2cd4ce86bf_780w_1052h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "4.放入鱼，依次倒入半勺老抽上色，2勺生抽调味，半勺糖，小半勺盐，适量料酒(料酒可以多加一点)去腥，一点点醋（醋不用放太多，不然会太酸，掩盖鱼本身的鲜味）。",
+     "image": {
+      "local": "images/2026-12-04/steps/103951013-4.jpg",
+      "source": "https://i2.chuimg.com/035792c066404c5aad380fa772e09a0c_1080w_864h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "5.倒入大半碗水（吃饭的那种碗），盖上锅盖焖煮.",
+     "image": {
+      "local": "images/2026-12-04/steps/103951013-5.jpg",
+      "source": "https://i2.chuimg.com/19319526480049179ac2ea3d9fd36fb6_1080w_864h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "6.等汤汁收的差不多时，撒上葱花即可。",
+     "image": {
+      "local": "images/2026-12-04/steps/103951013-6.jpg",
+      "source": "https://i2.chuimg.com/a7136ac45804419e90e10aabdb5d684f_1080w_864h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "7.出锅喽。",
+     "image": {
+      "local": "images/2026-12-04/steps/103951013-7.jpg",
+      "source": "https://i2.chuimg.com/6ccac54a0f5e4600a3bf25e6545ca65f_780w_1052h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107777357",
+   "name": "♥【手撕包菜】下饭菜",
+   "url": "https://www.xiachufang.com/recipe/107777357/",
+   "author": "大隐于食一徐行",
+   "score": 6.8,
+   "made": 6,
+   "desc": null,
+   "ingredients": [
+    {
+     "name": "包菜",
+     "amount": "500克"
+    },
+    {
+     "name": "小米椒(不吃辣椒🌶️不放)",
+     "amount": "适量"
+    },
+    {
+     "name": "大蒜",
+     "amount": "2个"
+    },
+    {
+     "name": "蚝油",
+     "amount": "适量"
+    },
+    {
+     "name": "酱油(可以不放)",
+     "amount": "适量"
+    },
+    {
+     "name": "盐",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 5,
+   "lists": [
+    "homestyle"
+   ],
+   "rank": {
+    "homestyle": 39
+   },
+   "image": {
+    "local": "images/2026-12-04/107777357.jpg",
+    "source": "https://i2.chuimg.com/e467f1d468b349789ca89bd0b170abe1_1220w_1374h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "用手撕包菜备用 (用手撕出来的包菜更好吃)",
+     "image": {
+      "local": "images/2026-12-04/steps/107777357-1.jpg",
+      "source": "https://i2.chuimg.com/f6c7c0592845456cb5768b449fac14f9_1220w_1757h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "油热放小米辣、大蒜炒香，",
+     "image": {
+      "local": "images/2026-12-04/steps/107777357-2.jpg",
+      "source": "https://i2.chuimg.com/151bfdaef6384d14948585801fe778ad_1220w_1510h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "倒入包菜大火🔥炒断生(可以加一点点水)，加入盐、酱油、蚝油，",
+     "image": {
+      "local": "images/2026-12-04/steps/107777357-3.jpg",
+      "source": "https://i2.chuimg.com/50af630bcec548faa1385472a9b09f3d_1220w_1695h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "用大火翻炒均匀马上出锅。",
+     "image": {
+      "local": "images/2026-12-04/steps/107777357-4.jpg",
+      "source": "https://i2.chuimg.com/38e2fe80b891402ea8277cf9c42290fd_1220w_1374h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "包心菜图片",
+     "image": {
+      "local": "images/2026-12-04/steps/107777357-5.jpg",
+      "source": "https://i2.chuimg.com/16246509cae64e15bee3f41946c0434d_1220w_1142h.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
