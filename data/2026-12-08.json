@@ -1,0 +1,1591 @@
+{
+ "schemaVersion": 1,
+ "date": "2026-12-08",
+ "timezone": "Asia/Shanghai",
+ "entries": [
+  {
+   "id": "107825770",
+   "name": "电饭锅卤鸡腿，无油无水",
+   "url": "https://www.xiachufang.com/recipe/107825770/",
+   "author": "刘小PPP",
+   "score": null,
+   "made": 1,
+   "desc": "用电饭锅就能做卤鸡腿，不加一滴油一滴水，卤出来的鸡腿软烂入味，带点甜口，孩子直呼好吃！",
+   "ingredients": [
+    {
+     "name": "鸡腿",
+     "amount": "6个"
+    },
+    {
+     "name": "苹果",
+     "amount": "一个"
+    },
+    {
+     "name": "洋葱",
+     "amount": "一个"
+    }
+   ],
+   "stepCount": 4,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 9
+   },
+   "image": {
+    "local": "images/2026-12-08/107825770.jpg",
+    "source": "https://i2.chuimg.com/27313a8583664c34b269e753a2d34911_1280w_1441h.jpg"
+   },
+   "category": "凉菜小吃",
+   "steps": [
+    {
+     "n": 1,
+     "text": "鸡腿切几个口好入味，冷水煮开焯水",
+     "image": {
+      "local": "images/2026-12-08/steps/107825770-1.jpg",
+      "source": "https://i2.chuimg.com/21fc090e737a4de993c52d4b4fe73f1c_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "电饭锅内放入切好的苹果、洋葱",
+     "image": {
+      "local": "images/2026-12-08/steps/107825770-2.jpg",
+      "source": "https://i2.chuimg.com/ea01020d68174491825b72fc95afedc0_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "放入焯水后的鸡腿，分别放入姜片，花椒，八角，生抽一大勺，老抽一大勺，蚝油适量，料酒适量，口味重的再加一点点盐抓拌均匀，按煮饭键",
+     "image": {
+      "local": "images/2026-12-08/steps/107825770-3.jpg",
+      "source": "https://i2.chuimg.com/3358ad903f2f4d85839ea2b5b1a9173f_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "出锅啦！非常软烂，香气扑鼻！",
+     "image": {
+      "local": "images/2026-12-08/steps/107825770-4.jpg",
+      "source": "https://i2.chuimg.com/215a19b62b77474aa7dfc85bec9042bb_1080w_1446h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107815652",
+   "name": "早餐店爽口的凉拌圆白菜丝",
+   "url": "https://www.xiachufang.com/recipe/107815652/",
+   "author": "爱心大厨印印妈",
+   "score": null,
+   "made": 2,
+   "desc": "婆婆牌中秋凉菜一道特别简单但是味道好极了！",
+   "ingredients": [
+    {
+     "name": "包菜",
+     "amount": "四分之一个"
+    },
+    {
+     "name": "干辣椒面",
+     "amount": "适量（根据自己接受程度）"
+    },
+    {
+     "name": "白糖",
+     "amount": "3克"
+    },
+    {
+     "name": "盐",
+     "amount": "5克"
+    },
+    {
+     "name": "生抽",
+     "amount": "2勺"
+    },
+    {
+     "name": "醋",
+     "amount": "1勺"
+    },
+    {
+     "name": "花椒",
+     "amount": "3克"
+    },
+    {
+     "name": "鸡精",
+     "amount": "3克"
+    },
+    {
+     "name": "蒜",
+     "amount": "10克"
+    }
+   ],
+   "stepCount": 6,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 14
+   },
+   "image": {
+    "local": "images/2026-12-08/107815652.jpg",
+    "source": "https://i2.chuimg.com/9fb6555ab0864fe2abf15ae85837d433_1280w_1280h.jpg"
+   },
+   "category": "凉菜小吃",
+   "steps": [
+    {
+     "n": 1,
+     "text": "圆白菜，胡萝卜切丝，放醋，生抽，蒜🧄拍碎放上",
+     "image": {
+      "local": "images/2026-12-08/steps/107815652-1.jpg",
+      "source": "https://i2.chuimg.com/f1aa967d46f14641957b37b069e3ae74_1280w_1280h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "放点辣椒面",
+     "image": {
+      "local": "images/2026-12-08/steps/107815652-2.jpg",
+      "source": "https://i2.chuimg.com/f2a6955d7eaa43f78b7ebb76ba481c70_1280w_1280h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "糖，盐",
+     "image": {
+      "local": "images/2026-12-08/steps/107815652-3.jpg",
+      "source": "https://i2.chuimg.com/38873f41d69242929e126394f7dcbfc2_1280w_1280h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "炸花椒油，这是灵魂",
+     "image": {
+      "local": "images/2026-12-08/steps/107815652-4.jpg",
+      "source": "https://i2.chuimg.com/4ba9757665794de3a104ed1a47c1f22e_1280w_1280h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "趁热浇到辣椒面上",
+     "image": {
+      "local": "images/2026-12-08/steps/107815652-5.jpg",
+      "source": "https://i2.chuimg.com/7a652344e03249309cbd0ccf62945f31_1280w_1280h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "完成，清脆爽口",
+     "image": {
+      "local": "images/2026-12-08/steps/107815652-6.jpg",
+      "source": "https://i2.chuimg.com/39380f675cc7488aa83de45d47ab98a3_1280w_1280h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107740299",
+   "name": "香到舔壳的茶叶蛋！",
+   "url": "https://www.xiachufang.com/recipe/107740299/",
+   "author": "爱做饭的小郭郭",
+   "score": null,
+   "made": 4,
+   "desc": "在家做的茶叶蛋，真的比外面的还香，我家小朋友一次都能吃三个。喜欢的朋友可以试试哦！",
+   "ingredients": [
+    {
+     "name": "鸡蛋",
+     "amount": ""
+    },
+    {
+     "name": "老抽",
+     "amount": ""
+    },
+    {
+     "name": "生抽",
+     "amount": ""
+    },
+    {
+     "name": "桂皮",
+     "amount": ""
+    },
+    {
+     "name": "盐",
+     "amount": ""
+    },
+    {
+     "name": "茶叶（红茶绿茶）",
+     "amount": ""
+    },
+    {
+     "name": "花椒",
+     "amount": ""
+    },
+    {
+     "name": "冰糖",
+     "amount": ""
+    },
+    {
+     "name": "干辣椒",
+     "amount": ""
+    }
+   ],
+   "stepCount": 6,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 16
+   },
+   "image": {
+    "local": "images/2026-12-08/107740299.jpg",
+    "source": "https://i2.chuimg.com/9db46823304f41f0869c3257fff3b4b0_1921w_2560h.jpg"
+   },
+   "category": "凉菜小吃",
+   "steps": [
+    {
+     "n": 1,
+     "text": "",
+     "image": {
+      "local": "images/2026-12-08/steps/107740299-1.jpg",
+      "source": "https://i2.chuimg.com/6512c4b565f343528a4695ce08f29860_1921w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "",
+     "image": {
+      "local": "images/2026-12-08/steps/107740299-2.jpg",
+      "source": "https://i2.chuimg.com/ae0433aa0f5a4b75a777d7f4e6da804d_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "",
+     "image": {
+      "local": "images/2026-12-08/steps/107740299-3.jpg",
+      "source": "https://i2.chuimg.com/33cb66d0d921491f9b1e19c0baf39d77_1921w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "✅ 做法简单，4步搞定：1️⃣ 鸡蛋冷水下锅，中小火煮10分钟（⚠️冰箱刚拿出的鸡蛋，先室温放20分钟再煮，温差大易裂！）2️⃣ 煮好捞出，用勺子背面轻轻敲裂蛋壳（别敲碎！），形成细密裂纹，卤汁才能渗透入味～3️⃣ 调料汁：八角2个、香叶2片、花椒少许、干辣椒2个（可选）、冰糖几粒、茶叶10g（红茶绿茶都行）、生抽5勺、老抽4勺、盐少许，加水搅匀备用。4️⃣ 鸡蛋放入电饭锅，倒入卤汁（没过鸡蛋），按煮饭键，焖煮1小时以上更入味！（⏰冷藏一晚，味道直接翻倍！）—📌 小贴士：✔️ 图中配方约12个鸡蛋量，可按需增减✔️ 冷藏后更入味，早餐配粥、午餐加餐、夜宵解馋，一颗治愈你的胃～",
+     "image": {
+      "local": "images/2026-12-08/steps/107740299-4.jpg",
+      "source": "https://i2.chuimg.com/61702bcd591f41fe936bda9fbb227641_1280w_1707h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "",
+     "image": {
+      "local": "images/2026-12-08/steps/107740299-5.jpg",
+      "source": "https://i2.chuimg.com/faafb39e0e454e8c9ae479aee67ab7f8_1280w_1707h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "",
+     "image": {
+      "local": "images/2026-12-08/steps/107740299-6.jpg",
+      "source": "https://i2.chuimg.com/3d0e477605274cc6be483336cf1247f9_1280w_1707h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107840346",
+   "name": "电饭锅版番茄牛肋条🔥",
+   "url": "https://www.xiachufang.com/recipe/107840346/",
+   "author": "陈家胖胖青",
+   "score": null,
+   "made": 1,
+   "desc": "天冷就想吃一点暖呼呼的东西，这道菜绝对是懒人焖肉天花板！番茄熬出绵密酸甜，牛肉焖得软而不烂，不用守在灶台前翻炒收汁，交给电饭锅一键搞定，省心又好吃😋",
+   "ingredients": [
+    {
+     "name": "牛肋条",
+     "amount": "约500克"
+    },
+    {
+     "name": "番茄",
+     "amount": "2个"
+    },
+    {
+     "name": "洋葱",
+     "amount": "半个"
+    },
+    {
+     "name": "小葱",
+     "amount": "2根"
+    },
+    {
+     "name": "姜",
+     "amount": "1块"
+    },
+    {
+     "name": "大蒜",
+     "amount": "3瓣"
+    },
+    {
+     "name": "桂皮",
+     "amount": "1段"
+    },
+    {
+     "name": "香叶",
+     "amount": "2片"
+    },
+    {
+     "name": "八角",
+     "amount": "1颗"
+    },
+    {
+     "name": "苹果",
+     "amount": "半个"
+    },
+    {
+     "name": "冰糖",
+     "amount": "1小把"
+    }
+   ],
+   "stepCount": 6,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 17
+   },
+   "image": {
+    "local": "images/2026-12-08/107840346.jpg",
+    "source": "https://i2.chuimg.com/c477873dbf7f4d3597713afcfb397d56_1921w_2560h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "✅备菜清单牛肋条500g（提前泡血水）、番茄2个洋葱半个、葱结、姜片、大蒜桂皮、八角、香叶、干辣椒半个苹果（强烈建议放，可以软化肉质）",
+     "image": {
+      "local": "images/2026-12-08/steps/107840346-1.jpg",
+      "source": "https://i2.chuimg.com/395fb5223fa743978564795be3e326f0_1913w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "✅酱汁调配生抽2勺、老抽1勺、蚝油1勺、豆瓣酱半勺、黄豆酱半勺、冰糖几颗、少许白胡椒粉",
+     "image": {
+      "local": "images/2026-12-08/steps/107840346-2.jpg",
+      "source": "https://i2.chuimg.com/b7daa234d79b4a9b81541ceb4a7938a8_1913w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "1️⃣牛肋条冷水下锅，加姜片、葱结煮开，撇去浮沫后捞出，切成自己喜欢的小块。",
+     "image": {
+      "local": "images/2026-12-08/steps/107840346-3.jpg",
+      "source": "https://i2.chuimg.com/152efc7a681943919307b5cb10ed3970_1280w_1713h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "2️⃣电饭锅里放入焯完水的牛肋条、洋葱丝、一半番茄块、姜蒜和全部香料，倒入调好的酱汁，加一小碗清水（喜欢超浓汁可以不放水），放入半个苹果，翻拌均匀，按下煮饭键。",
+     "image": {
+      "local": "images/2026-12-08/steps/107840346-4.jpg",
+      "source": "https://i2.chuimg.com/4b0f3ac9cb6f40ad8e88fe71746c702b_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "3️⃣第一轮煮饭程序结束后，倒入剩下一半番茄块，再次焖煮30分钟，就可以出锅啦。",
+     "image": {
+      "local": "images/2026-12-08/steps/107840346-5.jpg",
+      "source": "https://i2.chuimg.com/c4d37bc90eda4984816f2ed14b8189cb_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "💡苹果为什么能让牛肉更软烂❓苹果里面含有蛋白酶，这种酶可以分解牛肉里的结缔组织和粗硬纤维，焖煮之后肉质不容易发柴。最后不会吃出苹果味，放心～💡Tips：喜欢汤汁多一点就倒一小碗水；豆瓣酱、黄豆酱本身有咸味，一般不用额外加盐了哦。汤汁拌米饭，香到起飞～再坚定的减肥人士都能多吃一碗！",
+     "image": {
+      "local": "images/2026-12-08/steps/107840346-6.jpg",
+      "source": "https://i2.chuimg.com/cd9863cd1a5b469f8daf4af8fd362f4f_1921w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107241880",
+   "name": "教你做胖嘟嘟的空气蛋糕❗️轻盈松软敲好吃😋",
+   "url": "https://www.xiachufang.com/recipe/107241880/",
+   "author": "米粒mili_",
+   "score": 8.1,
+   "made": 115,
+   "desc": "空口吃都好吃到停不下来的空气蛋糕胚，说是吃了又像没吃哈哈哈这个配方在原来的基础上改良了一下（新手更友好）做出来更加胖嘟嘟不会回缩！其实做法非常简单，只要记住一点：蛋白打硬点❗️💛食材💛鸡蛋2个（每个带壳55克左右）玉米油 20克低筋面粉22克牛奶 20克细砂糖18克柠檬汁数滴💛做法💛1⃣️玉米油+牛奶搅拌至乳化，筛入低筋面粉搅拌至无干粉再加入蛋黄搅拌至顺滑2⃣️蛋清+柠檬汁，细砂糖分3次加入打至硬性小弯钩状态（新手可以打成直立小尖钩，接近戚风的状态）3⃣️取部分蛋白霜加入蛋黄糊翻拌均匀，再倒回乘余的蛋白霜中用刮刀翻拌均匀后装进裱花袋挤入烤盘里（挤完可以用牙签划掉表面小尖尖，烤出来更圆更好看）4⃣️送入提前预热好的烤箱上下火150度25分钟（最后5分钟开热风）表面烤的更干爽可以防止掉皮问题",
+   "ingredients": [
+    {
+     "name": "鸡蛋",
+     "amount": "2个「55g左右」"
+    },
+    {
+     "name": "玉米油",
+     "amount": "20g"
+    },
+    {
+     "name": "低筋面粉",
+     "amount": "22g"
+    },
+    {
+     "name": "细砂糖",
+     "amount": "18g"
+    },
+    {
+     "name": "柠檬汁",
+     "amount": ""
+    }
+   ],
+   "stepCount": 4,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 19
+   },
+   "image": {
+    "local": "images/2026-12-08/107241880.jpg",
+    "source": "https://i2.chuimg.com/6351aa6aac52499f90d0a5096f016b7e_1920w_2560h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "玉米油+牛奶搅拌至乳化，筛入低筋面粉搅拌至无干粉再加入蛋黄搅拌至顺滑",
+     "image": {
+      "local": "images/2026-12-08/steps/107241880-1.jpg",
+      "source": "https://i2.chuimg.com/48f97bb4412643d894aafe64c27a5f3e_1280w_1707h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "蛋清+柠檬汁，细砂糖分3次加入打至硬性小弯钩状态（新手可以打成直立小尖钩，接近戚风的状态）取部分蛋白霜加入蛋黄糊翻拌均匀，再倒回乘余的蛋白霜中用刮刀翻拌均匀后装进裱花袋挤入烤盘里（挤完可以用牙签划掉表面小尖尖，烤出来更圆更好看）",
+     "image": {
+      "local": "images/2026-12-08/steps/107241880-2.jpg",
+      "source": "https://i2.chuimg.com/a2aba7c4238447839396750f5cd05731_1280w_1707h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "送入提前预热好的烤箱上下火150度25分钟（最后5分钟开热风）表面烤的更干爽可以防止掉皮问题",
+     "image": {
+      "local": "images/2026-12-08/steps/107241880-3.jpg",
+      "source": "https://i2.chuimg.com/11ef6fdcab8f48ed8f52de322d1b2730_1280w_1707h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "圆鼓鼓的",
+     "image": {
+      "local": "images/2026-12-08/steps/107241880-4.jpg",
+      "source": "https://i2.chuimg.com/5cc9535c44ab43c887d4c79c1a106354_1280w_1707h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "106591440",
+   "name": "自制萝卜糕（原汁原味一做就成）",
+   "url": "https://www.xiachufang.com/recipe/106591440/",
+   "author": "Suki书勤",
+   "score": 7.1,
+   "made": 93,
+   "desc": "冬吃萝卜夏吃姜那就来盘萝卜糕香一香呗生为广东人对广式早茶情有独钟，萝卜糕又是广式早茶的经典，于是抱着自己动手丰衣足食的态度广式萝卜糕就诞生了，正不正宗不知道，反正对自己的口味就好了，大家觉得呢",
+   "ingredients": [
+    {
+     "name": "白萝卜",
+     "amount": "2个（1000克左右）"
+    },
+    {
+     "name": "粘米粉",
+     "amount": "500克"
+    },
+    {
+     "name": "腊肠",
+     "amount": "2根"
+    },
+    {
+     "name": "香菇",
+     "amount": "8朵"
+    },
+    {
+     "name": "虾米🦐",
+     "amount": "1把"
+    },
+    {
+     "name": "盐（腌萝卜丝）",
+     "amount": "10克"
+    },
+    {
+     "name": "糖",
+     "amount": "20-30克"
+    },
+    {
+     "name": "鸡精",
+     "amount": "半勺"
+    },
+    {
+     "name": "胡椒粉",
+     "amount": "少许"
+    },
+    {
+     "name": "油（抹蒸盘用）",
+     "amount": "少许"
+    }
+   ],
+   "stepCount": 24,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 21
+   },
+   "image": {
+    "local": "images/2026-12-08/106591440.jpg",
+    "source": "https://i2.chuimg.com/090fbf75360f4fc8b57b2efce09e3432_2160w_1728h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "萝卜两根大概1000克左右",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-1.jpg",
+      "source": "https://i2.chuimg.com/d1dd1e47eaae4e1d924393c45647331f_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "糖20-30克，盐10克，鸡精1勺，胡椒粉少许",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-2.jpg",
+      "source": "https://i2.chuimg.com/46824201d08347a79dda037d2041e5c6_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "8朵香菇泡发",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-3.jpg",
+      "source": "https://i2.chuimg.com/3cb21bc23c48484088af5000ebc01de4_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "泡发好的香菇水",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-4.jpg",
+      "source": "https://i2.chuimg.com/bc89a09561aa4396bc69d85d55ec53b3_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "萝卜洗净地皮刨丝",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-5.jpg",
+      "source": "https://i2.chuimg.com/f4151e82fc824fce9ab8542b0ac76d74_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "刨好的萝卜丝放10克盐抓匀腌制一会等出水",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-6.jpg",
+      "source": "https://i2.chuimg.com/2b45cf8c06e04a2e8e3fe5b7b5b60284_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "出水的萝卜丝抓干放一盘，萝卜水留着备用",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-7.jpg",
+      "source": "https://i2.chuimg.com/f0f8f9faadd64acdb6aba722fe36577e_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "水磨粘米粉一包500克（最好买三象牌的，没买到所以用这个替代）",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-8.jpg",
+      "source": "https://i2.chuimg.com/4951954fa20b43c6b72c830b7ad6a4b5_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "虾米一把，香菇和腊肠切粒备用",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-9.jpg",
+      "source": "https://i2.chuimg.com/b19d071096dd4168aa92820dae0cc61b_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "锅内热油后放入腊肠香菇虾米粒炒香盛盘备用",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-10.jpg",
+      "source": "https://i2.chuimg.com/247fae53e8a341518ef24a3b4080c08d_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "接着放入挤干水的萝卜丝炒至变干变软",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-11.jpg",
+      "source": "https://i2.chuimg.com/4999732ed36b414e96a8af1b9481d0ec_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "之后放入刚才炒香盛出的腊肠香菇虾米粒一起炒香",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-12.jpg",
+      "source": "https://i2.chuimg.com/d1429a44616142feab5dab4a9568d8c9_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "一边炒一边加入预先准备的糖 胡椒粉 鸡精调味后炒均匀（腊味虾米是咸的可以不用放盐）待萝卜丝炒软后出锅盛盘备用；",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-13.jpg",
+      "source": "https://i2.chuimg.com/3ff252fdb4be4438b46d6346ed31a4f8_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 14,
+     "text": "粘米粉加入刚才的萝卜水和香菇水调成粘稠度合适的粉浆拌匀",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-14.jpg",
+      "source": "https://i2.chuimg.com/78e8c08de2804ce6a4dc18bb8d7ac37b_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 15,
+     "text": "调成浓稠度刚刚好的米浆糊",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-15.jpg",
+      "source": "https://i2.chuimg.com/138c06e8d8ec4c79835e303782cdebf7_480w_384h.jpg"
+     }
+    },
+    {
+     "n": 16,
+     "text": "搅拌匀后把刚才的炒好的腊味萝卜丝放入粉浆内搅拌均匀",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-16.jpg",
+      "source": "https://i2.chuimg.com/1f3f1e719bc84393bd63b515465a4137_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 17,
+     "text": "之后把拌好的粉浆倒入抹了油的蒸盘中",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-17.jpg",
+      "source": "https://i2.chuimg.com/9b7a3f2e171e4d32b9b10c53cd0d8e3b_480w_384h.jpg"
+     }
+    },
+    {
+     "n": 18,
+     "text": "放入蒸锅里",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-18.jpg",
+      "source": "https://i2.chuimg.com/617d81d15a404058a55dead01d62db2b_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 19,
+     "text": "锅里水开后隔水蒸30分钟左右（这个时候等也是等就可以清洗刚才用的锅碗盘碟或者是想干嘛就干嘛，合理利用时间啦）",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-19.jpg",
+      "source": "https://i2.chuimg.com/46663fb92a054cad969070a24edef879_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 20,
+     "text": "蒸好出锅啦",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-20.jpg",
+      "source": "https://i2.chuimg.com/630cd18cf41c4bc79e4dffac2362a988_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 21,
+     "text": "再来一张图（如果有花生碎或葱花芝麻之类的，在刚蒸好趁着有蒸汽的时候可以洒上，如果跟我一样都没有，那就不用也无所啦……）",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-21.jpg",
+      "source": "https://i2.chuimg.com/a524d5f6409344229be426fa96bf3b93_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 22,
+     "text": "稍微放凉后就可切来吃了（千万不要出锅就切哦，因为会粘的哈） ，隔天还可以煎来吃更香哦，我就喜欢隔天煎着粘甜辣酱一起吃😄",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-22.jpg",
+      "source": "https://i2.chuimg.com/394e3842065548eb871471d42caedeb3_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 23,
+     "text": "昨天做了吃不完的萝卜糕放冰箱，今天切块煎来吃更好，也可以加鸡蛋一块煎，金黄金黄的，既有外表又有内涵！",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-23.jpg",
+      "source": "https://i2.chuimg.com/deb0a7615dfe432ba8c37159cd2cdf90_2160w_2160h.jpg"
+     }
+    },
+    {
+     "n": 24,
+     "text": "https://www.xiachufang.com/recipe/106580418/之前做的",
+     "image": {
+      "local": "images/2026-12-08/steps/106591440-24.jpg",
+      "source": "https://i2.chuimg.com/97dd950ed2bd4abb86fbc1a501d9cd3c_2160w_2160h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107721212",
+   "name": "香橙派",
+   "url": "https://www.xiachufang.com/recipe/107721212/",
+   "author": "一焙欢喜",
+   "score": null,
+   "made": 1,
+   "desc": "慢熬果酱，细编酥皮，酥香混着橙香，每一口都是温暖的治愈。",
+   "ingredients": [
+    {
+     "name": "低筋面粉",
+     "amount": "200克"
+    },
+    {
+     "name": "糖粉",
+     "amount": "25克"
+    },
+    {
+     "name": "泡打粉",
+     "amount": "1克"
+    },
+    {
+     "name": "黄油",
+     "amount": "80克"
+    },
+    {
+     "name": "蛋黄",
+     "amount": "1个"
+    },
+    {
+     "name": "牛奶",
+     "amount": "45毫升"
+    },
+    {
+     "name": "香橙酱",
+     "amount": "适量"
+    }
+   ],
+   "stepCount": 16,
+   "lists": [
+    "popular"
+   ],
+   "rank": {
+    "popular": 25
+   },
+   "image": {
+    "local": "images/2026-12-08/107721212.jpg",
+    "source": "https://i2.chuimg.com/6f9fdf18386f4e069bc563ed763d9f2d_1280w_961h.jpg"
+   },
+   "category": "烘焙甜点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "香橙酱提前做好备用，也可以换成其他口味果酱；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-1.jpg",
+      "source": "https://i2.chuimg.com/b98ae04068394ae28df5255e576d5e77_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "低粉、糖粉和泡打粉混合过筛；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-2.jpg",
+      "source": "https://i2.chuimg.com/09eb1cc40f93454794f2924b433bab0b_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "加入软化的黄油，搓成颗粒状，加入蛋黄和牛奶；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-3.jpg",
+      "source": "https://i2.chuimg.com/42ddddcc896b422b8bb4d69be745236d_3413w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "翻拌成团，用保鲜膜包裹住，冷藏松弛20分钟；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-4.jpg",
+      "source": "https://i2.chuimg.com/d925362adad44f07af224c6208e412b8_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "取出松弛好的面团，均分3等份；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-5.jpg",
+      "source": "https://i2.chuimg.com/26a4dbdd990a46cea3b8acb917fe6e8a_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "面团上下垫油纸，擀成18×18cm的正方形面片，菱形摆放，左右两侧切割成宽窄一致的长条；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-6.jpg",
+      "source": "https://i2.chuimg.com/e606100c0b214c40b9faaa8c15f439da_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "在下方完整的面片上平铺一层香橙酱；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-7.jpg",
+      "source": "https://i2.chuimg.com/e8edbbf2c46a41e6a44dd66842226b0a_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "将上方面片覆盖下来；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-8.jpg",
+      "source": "https://i2.chuimg.com/8f9558bb32db49c9acdb0cb0ae89db74_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "再平铺一层香橙酱；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-9.jpg",
+      "source": "https://i2.chuimg.com/69322256b0a2443a89d64697049f3306_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "将左右切好的长条交错相搭；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-10.jpg",
+      "source": "https://i2.chuimg.com/237a2f13375b48bf8b052976a71abaca_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 11,
+     "text": "最后长条相搭之前，把底边捏紧、整理平整；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-11.jpg",
+      "source": "https://i2.chuimg.com/9c5431b43ad94b56b5897ff5b9167e38_3413w_2560h.jpg"
+     }
+    },
+    {
+     "n": 12,
+     "text": "再完成最后一条的编织；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-12.jpg",
+      "source": "https://i2.chuimg.com/a69b26e85d624fbba5573854aa4f6b3e_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 13,
+     "text": "全部做好后，稍加整理，送入提前预热的烤箱；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-13.jpg",
+      "source": "https://i2.chuimg.com/c3765a038151444a9eadd8d9cec011d6_1280w_961h.jpg"
+     }
+    },
+    {
+     "n": 14,
+     "text": "中层，上下火180°C，烘烤至表面上色即可，取出，表面筛少许糖粉；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-14.jpg",
+      "source": "https://i2.chuimg.com/273cab6cb7354b4c96499b7dd74d38f3_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 15,
+     "text": "稍加冷却即可食用；",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-15.jpg",
+      "source": "https://i2.chuimg.com/b2cc08566e4e43b78dc80429372b9c89_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 16,
+     "text": "果香浓郁的香橙派完成。",
+     "image": {
+      "local": "images/2026-12-08/steps/107721212-16.jpg",
+      "source": "https://i2.chuimg.com/36a4f25cb893450aa57a74bf755bcc9b_1280w_961h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107244778",
+   "name": "山药蒸肉饼",
+   "url": "https://www.xiachufang.com/recipe/107244778/",
+   "author": "龙宝宝陈诺",
+   "score": 9.1,
+   "made": 10,
+   "desc": "山药的吃法多种多样，可以用来制作各种美食，我家最喜欢的是用山药蒸肉饼，好吃又滋补。",
+   "ingredients": [
+    {
+     "name": "瘦肉",
+     "amount": "半斤"
+    },
+    {
+     "name": "铁棍山药",
+     "amount": "1/3根"
+    },
+    {
+     "name": "葱花",
+     "amount": "适量"
+    },
+    {
+     "name": "生抽",
+     "amount": "2勺"
+    },
+    {
+     "name": "蚝油",
+     "amount": "2勺"
+    },
+    {
+     "name": "玉米淀粉",
+     "amount": "1勺"
+    },
+    {
+     "name": "白胡椒粉",
+     "amount": "适量"
+    },
+    {
+     "name": "食用油",
+     "amount": "2勺"
+    },
+    {
+     "name": "水",
+     "amount": "小半碗"
+    }
+   ],
+   "stepCount": 10,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 1
+   },
+   "image": {
+    "local": "images/2026-12-08/107244778.jpg",
+    "source": "https://i2.chuimg.com/2ac8100c317645069420a0308867ae97_2664w_2000h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "猪肉切成小块，简单清洗一下，沥干水分。",
+     "image": {
+      "local": "images/2026-12-08/steps/107244778-1.jpg",
+      "source": "https://i2.chuimg.com/6be7e4b25e094f5782c8963e1e4dc592_2667w_2000h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "猪肉放入料理机中打成肉馅，不要打太细腻，带一点颗粒，吃起来口感更好。",
+     "image": {
+      "local": "images/2026-12-08/steps/107244778-2.jpg",
+      "source": "https://i2.chuimg.com/2a39b77cbcdf4463b4a3c067e24b27d9_2667w_2000h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "猪肉馅放到大碗里，加入生抽、蚝油、玉米淀粉和白胡椒粉翻拌均匀。",
+     "image": {
+      "local": "images/2026-12-08/steps/107244778-3.jpg",
+      "source": "https://i2.chuimg.com/0f53a249f85e43bf89e3b368bb78648f_2667w_2000h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "加入水混合均匀，加入食用油锁住水分，腌制5分钟，这样蒸出来的肉饼不会太干。",
+     "image": {
+      "local": "images/2026-12-08/steps/107244778-4.jpg",
+      "source": "https://i2.chuimg.com/0f121b6faf8542c4a4c647ae9da0617c_2667w_2000h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "铁棍山药去皮切成薄片，改刀切成颗粒。不建议用绞肉机打，容易打成糊糊。",
+     "image": {
+      "local": "images/2026-12-08/steps/107244778-5.jpg",
+      "source": "https://i2.chuimg.com/dd51e4ac8db442fcba40bbbe1d078246_2667w_2000h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "把山药粒跟肉馅一起混合均匀。",
+     "image": {
+      "local": "images/2026-12-08/steps/107244778-6.jpg",
+      "source": "https://i2.chuimg.com/4547eba773f94399885914a422491091_2667w_2000h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "混合好的山药肉馅重新放回浅盘里，把表面抹平。",
+     "image": {
+      "local": "images/2026-12-08/steps/107244778-7.jpg",
+      "source": "https://i2.chuimg.com/95e6a9a449c04687803df679c06d6656_2667w_2000h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "烧一锅热开水，把山药肉馅放到锅里，隔水蒸15-20分钟，不同的锅具加热时间也不同，根据自家锅具灵活调整时间。",
+     "image": {
+      "local": "images/2026-12-08/steps/107244778-8.jpg",
+      "source": "https://i2.chuimg.com/3e937dd9fcd8437a9c358d8650b56615_2667w_2000h.jpg"
+     }
+    },
+    {
+     "n": 9,
+     "text": "20分钟后，山药肉饼蒸熟，趁热撒上一些葱花，一碗营养好吃的山药肉饼就做好了。蒸好的山药肉饼，有汤汁渗出是正常的。",
+     "image": {
+      "local": "images/2026-12-08/steps/107244778-9.jpg",
+      "source": "https://i2.chuimg.com/6e21e74f6d6842b0a9ffbb2ce767ddde_2667w_2000h.jpg"
+     }
+    },
+    {
+     "n": 10,
+     "text": "每次做这道菜，孩子都喜欢用米饭拌着吃。",
+     "image": {
+      "local": "images/2026-12-08/steps/107244778-10.jpg",
+      "source": "https://i2.chuimg.com/82d62711a0354a0190ca605cf2a60bac_2664w_2000h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107330743",
+   "name": "超鲜皮蛋白菜汤",
+   "url": "https://www.xiachufang.com/recipe/107330743/",
+   "author": "唯一爱水果",
+   "score": 8.6,
+   "made": 11,
+   "desc": "皮蛋除了做凉拌以外，做汤也非常好喝哦！简单又快手✌️没想到那么多人收藏点赞，太开心了😁",
+   "ingredients": [
+    {
+     "name": "午餐肉",
+     "amount": ""
+    },
+    {
+     "name": "皮蛋",
+     "amount": ""
+    },
+    {
+     "name": "娃娃菜",
+     "amount": ""
+    },
+    {
+     "name": "盐",
+     "amount": ""
+    },
+    {
+     "name": "姜",
+     "amount": ""
+    },
+    {
+     "name": "白胡椒（可不放）",
+     "amount": ""
+    }
+   ],
+   "stepCount": 7,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 2
+   },
+   "image": {
+    "local": "images/2026-12-08/107330743.jpg",
+    "source": "https://i2.chuimg.com/3c01704930b147ec84f266b0d4f74aec_1921w_2560h.jpg"
+   },
+   "category": "汤羹",
+   "steps": [
+    {
+     "n": 1,
+     "text": "白菜洗净切小块，午餐肉切丁儿，皮蛋切小块，姜切丝",
+     "image": {
+      "local": "images/2026-12-08/steps/107330743-1.jpg",
+      "source": "https://i2.chuimg.com/cd089f725ef549639a16bd7e10aac0e7_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "用的这个辰颐物语的午餐肉，没什么添加剂",
+     "image": {
+      "local": "images/2026-12-08/steps/107330743-2.jpg",
+      "source": "https://i2.chuimg.com/7bb2a36ba2f143f1b41f8315a805cc97_1920w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "热油下姜丝炒一会儿",
+     "image": {
+      "local": "images/2026-12-08/steps/107330743-3.jpg",
+      "source": "https://i2.chuimg.com/45bf1f65f54b46929d15182803cca3d6_1921w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "加午餐肉炒到有点焦的程度，皮蛋在这里一起加入更香，我忘记了🤦‍♂️",
+     "image": {
+      "local": "images/2026-12-08/steps/107330743-4.jpg",
+      "source": "https://i2.chuimg.com/338d79f625924537ba64162cce0423ad_1921w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "加白菜一起炒一会儿",
+     "image": {
+      "local": "images/2026-12-08/steps/107330743-5.jpg",
+      "source": "https://i2.chuimg.com/f0afdad472aa4a5d9fa428e8738c8351_1921w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "加热水，没过食材煮开，关小火煮到白菜软就可以了",
+     "image": {
+      "local": "images/2026-12-08/steps/107330743-6.jpg",
+      "source": "https://i2.chuimg.com/08135311bf5b48dca0f7762a55d5fcaf_1921w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "加盐和白胡椒调味，也可以不放白胡椒，起锅完成",
+     "image": {
+      "local": "images/2026-12-08/steps/107330743-7.jpg",
+      "source": "https://i2.chuimg.com/70769de41904462ab135907a1f6d1d47_1921w_2560h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "106712944",
+   "name": "超级无敌好吃的豆腐包子",
+   "url": "https://www.xiachufang.com/recipe/106712944/",
+   "author": "七格",
+   "score": 7.4,
+   "made": 11,
+   "desc": "偶然间在老妈家吃过一次豆腐包子，觉得非常好吃，妈妈说那家卖包子的店铺很忙，豆腐包子卖的最快。我回家后经过反复实验，最终敲定了这个方子，分享给大家。但是我想说的是众口难调，不喜勿喷，谢谢🙏",
+   "ingredients": [
+    {
+     "name": "馅料",
+     "amount": ""
+    },
+    {
+     "name": "豆腐",
+     "amount": "1块（4块钱的）"
+    },
+    {
+     "name": "胡萝卜",
+     "amount": "1根（小）"
+    },
+    {
+     "name": "香菇",
+     "amount": "6朵"
+    },
+    {
+     "name": "木耳",
+     "amount": "适量"
+    },
+    {
+     "name": "鸡蛋",
+     "amount": "3个"
+    },
+    {
+     "name": "大葱",
+     "amount": "1根"
+    },
+    {
+     "name": "粉丝",
+     "amount": "1把"
+    },
+    {
+     "name": "海米",
+     "amount": "1把"
+    },
+    {
+     "name": "蚝油",
+     "amount": "3勺"
+    },
+    {
+     "name": "酱油",
+     "amount": "2勺"
+    },
+    {
+     "name": "鸡精",
+     "amount": "2勺"
+    },
+    {
+     "name": "盐",
+     "amount": "适量"
+    },
+    {
+     "name": "香油",
+     "amount": "2勺"
+    },
+    {
+     "name": "和面",
+     "amount": ""
+    },
+    {
+     "name": "面粉",
+     "amount": "750克"
+    },
+    {
+     "name": "酵母",
+     "amount": "7.5克"
+    },
+    {
+     "name": "白糖",
+     "amount": "4.5克"
+    },
+    {
+     "name": "牛奶",
+     "amount": "390克左右"
+    }
+   ],
+   "stepCount": 8,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 3
+   },
+   "image": {
+    "local": "images/2026-12-08/106712944.jpg",
+    "source": "https://i2.chuimg.com/a8b848fbed024e279f29fa72312c5059_2263w_2560h.jpg"
+   },
+   "category": "主食面点",
+   "steps": [
+    {
+     "n": 1,
+     "text": "豆腐洗净切小块",
+     "image": {
+      "local": "images/2026-12-08/steps/106712944-1.jpg",
+      "source": "https://i2.chuimg.com/9dc5e613928747e0b15d44d305a55bce_3414w_2560h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "胡萝卜擦成细丝，香菇切小块，粉丝泡发切短，木耳切碎，海米放到一个盆里。",
+     "image": {
+      "local": "images/2026-12-08/steps/106712944-2.jpg",
+      "source": "https://i2.chuimg.com/d11ee89309d14508a6de3783c2503fa4_3289w_2560h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "一颗葱切碎，三个鸡蛋搅散。",
+     "image": {
+      "local": "images/2026-12-08/steps/106712944-3.jpg",
+      "source": "https://i2.chuimg.com/f71f2e23bfa1407c818f1a6fbc26eaa5_3416w_2560h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "锅中倒油，葱花爆香，倒入鸡蛋，先来个葱炒鸡蛋备用。",
+     "image": {
+      "local": "images/2026-12-08/steps/106712944-4.jpg",
+      "source": "https://i2.chuimg.com/4340e559ba31474aafd1e0eba6f22748_1921w_2560h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "另起锅倒油，把所有食材放进去翻炒均匀，加蚝油、酱油和鸡精，全程中小火，最后加盐调味，放香油。",
+     "image": {
+      "local": "images/2026-12-08/steps/106712944-5.jpg",
+      "source": "https://i2.chuimg.com/545432cc691a47c1b219a73b6334cb27_2044w_2560h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "炒好的馅料还是很有食欲的",
+     "image": {
+      "local": "images/2026-12-08/steps/106712944-6.jpg",
+      "source": "https://i2.chuimg.com/39a099604b644daab949ecfe436cab7f_2453w_2560h.jpg"
+     }
+    },
+    {
+     "n": 7,
+     "text": "原谅我和面和包包子的过程忘了拍😂下次补上。文字解说：和好的面团不用醒发，直接包就可以。蒸屉刷一层油，包好的包子放蒸屉上醒发半小时，大火烧开蒸12分钟，焖3分钟出锅。",
+     "image": {
+      "local": "images/2026-12-08/steps/106712944-7.jpg",
+      "source": "https://i2.chuimg.com/0fddde53ee804da288da8471dc81d04c_3177w_2560h.jpg"
+     }
+    },
+    {
+     "n": 8,
+     "text": "超好吃😋",
+     "image": {
+      "local": "images/2026-12-08/steps/106712944-8.jpg",
+      "source": "https://i2.chuimg.com/e41d6e9f327a4515bdc7daf4a94f2d1c_1280w_1025h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "102243695",
+   "name": "菠菜山药粥（健脾养肝血）",
+   "url": "https://www.xiachufang.com/recipe/102243695/",
+   "author": "程程小厨",
+   "score": 9.2,
+   "made": 11,
+   "desc": "在电视上看到的养生粥，和大家分享一下",
+   "ingredients": [
+    {
+     "name": "大米",
+     "amount": "适量"
+    },
+    {
+     "name": "铁棍山药",
+     "amount": "一根（一尺长左右）"
+    },
+    {
+     "name": "菠菜",
+     "amount": "适量"
+    },
+    {
+     "name": "枸杞",
+     "amount": "适量"
+    },
+    {
+     "name": "盐",
+     "amount": "少许"
+    },
+    {
+     "name": "油",
+     "amount": "少许"
+    }
+   ],
+   "stepCount": 4,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 4
+   },
+   "image": {
+    "local": "images/2026-12-08/102243695.jpg",
+    "source": "https://i2.chuimg.com/19c01a24143111e7947d0242ac110002_480w_384h.jpg"
+   },
+   "category": "汤羹",
+   "steps": [
+    {
+     "n": 1,
+     "text": "大米洗净放砂锅里加水（水要多放点）煮开后转小火煮20分钟左右，期间用汤勺搅动几次，防止粘底",
+     "image": null
+    },
+    {
+     "n": 2,
+     "text": "山药去皮切条（切块。切片都可以）加入砂锅中继续熬到山药糯烂。期间得搅拌几次，（防止粘底）",
+     "image": null
+    },
+    {
+     "n": 3,
+     "text": "枸杞提前用水泡开，菠菜放入加了点盐和油的烧开水里焯二分钟，冲凉水沥干水分，切段",
+     "image": null
+    },
+    {
+     "n": 4,
+     "text": "山药熬熟后加入菠菜和枸杞，加适量盐，再小火熬五分钟。",
+     "image": {
+      "local": "images/2026-12-08/steps/102243695-4.jpg",
+      "source": "https://i2.chuimg.com/217945a4143311e7bc9d0242ac110002_3024w_3024h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107232194",
+   "name": "榆黄蘑炒鸡蛋",
+   "url": "https://www.xiachufang.com/recipe/107232194/",
+   "author": "知足的奶酪",
+   "score": 8.1,
+   "made": 11,
+   "desc": null,
+   "ingredients": [
+    {
+     "name": "鸡蛋",
+     "amount": "3个"
+    },
+    {
+     "name": "生抽",
+     "amount": "适量"
+    },
+    {
+     "name": "蚝油",
+     "amount": "适量"
+    },
+    {
+     "name": "盐",
+     "amount": "适量"
+    },
+    {
+     "name": "榆黄蘑",
+     "amount": "1盒"
+    }
+   ],
+   "stepCount": 5,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 5
+   },
+   "image": {
+    "local": "images/2026-12-08/107232194.jpg",
+    "source": "https://i2.chuimg.com/40b252b3a93c49519ecacddd8a191ad1_1280w_960h.jpg"
+   },
+   "category": "家常菜",
+   "steps": [
+    {
+     "n": 1,
+     "text": "鸡蛋打散，锅里放油炒一下，盛出",
+     "image": {
+      "local": "images/2026-12-08/steps/107232194-1.jpg",
+      "source": "https://i2.chuimg.com/4af7850e69094a3696c096bc5ba09086_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "榆黄蘑洗净",
+     "image": {
+      "local": "images/2026-12-08/steps/107232194-2.jpg",
+      "source": "https://i2.chuimg.com/4c8fc135ca834914a1edbbe228461e92_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "开水焯一下1分钟左右",
+     "image": {
+      "local": "images/2026-12-08/steps/107232194-3.jpg",
+      "source": "https://i2.chuimg.com/b9895f15d2864ef79e5f969634c59e3d_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "锅里放油，放入蘑菇和鸡蛋，加生抽耗油盐适量",
+     "image": {
+      "local": "images/2026-12-08/steps/107232194-4.jpg",
+      "source": "https://i2.chuimg.com/eb4508da77fb4a468a1c483e8242fda3_1280w_960h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "出锅～",
+     "image": {
+      "local": "images/2026-12-08/steps/107232194-5.jpg",
+      "source": "https://i2.chuimg.com/e9c6c835a2724f3f960b4374ca635d0a_1280w_960h.jpg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "107679031",
+   "name": "鸡蛋青菜汤年糕",
+   "url": "https://www.xiachufang.com/recipe/107679031/",
+   "author": "豆_dd",
+   "score": 9.1,
+   "made": 11,
+   "desc": "天冷了，快烧碗汤年糕吃吧。简单又美味，全身暖暖的。",
+   "ingredients": [
+    {
+     "name": "年糕",
+     "amount": "半只"
+    },
+    {
+     "name": "鸭蛋",
+     "amount": "1只"
+    },
+    {
+     "name": "青菜",
+     "amount": "适量"
+    },
+    {
+     "name": "盐",
+     "amount": "适里"
+    },
+    {
+     "name": "火腿肠",
+     "amount": "1根"
+    },
+    {
+     "name": "红萝卜",
+     "amount": "小半个"
+    }
+   ],
+   "stepCount": 6,
+   "lists": [
+    "rising"
+   ],
+   "rank": {
+    "rising": 6
+   },
+   "image": {
+    "local": "images/2026-12-08/107679031.jpg",
+    "source": "https://i2.chuimg.com/51924362109740c1831f4355cfc3504f_1280w_1706h.jpg"
+   },
+   "category": "汤羹",
+   "steps": [
+    {
+     "n": 1,
+     "text": "将以上菜全部弄好备用。",
+     "image": {
+      "local": "images/2026-12-08/steps/107679031-1.jpg",
+      "source": "https://i2.chuimg.com/18858a2c89ad4cffbce4dffffec775ef_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 2,
+     "text": "油热放入打散的蛋，煎好盛出备用",
+     "image": {
+      "local": "images/2026-12-08/steps/107679031-2.jpg",
+      "source": "https://i2.chuimg.com/9caba605d1a04983aeb4b8051d553e94_1280w_816h.jpg"
+     }
+    },
+    {
+     "n": 3,
+     "text": "锅中留底油，放红萝卜进去稍微煎炒一下，再把年糕和火腿肠也放进翻炒一下后加入开水。",
+     "image": {
+      "local": "images/2026-12-08/steps/107679031-3.jpg",
+      "source": "https://i2.chuimg.com/d5d32a1cbffc4858b529047a19d3816a_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 4,
+     "text": "然后把煎好的蛋放进去，加上适量的盐，和生抽或蚝油，也可以放一点点的胡椒粉，煮它个1分钟样子煮出蛋味来（汤会很鲜），快铲的时候把青菜放下去，青菜转青断生后就可以盛出装碗了。",
+     "image": {
+      "local": "images/2026-12-08/steps/107679031-4.jpg",
+      "source": "https://i2.chuimg.com/b296a6414a3449f39b132096924ead1b_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 5,
+     "text": "真好吃。烧法也简单，家有什么菜就放什么进去，也没有那多复杂的调料，就随便烧。",
+     "image": {
+      "local": "images/2026-12-08/steps/107679031-5.jpg",
+      "source": "https://i2.chuimg.com/ce557b2315e74c5a98be599313a4abeb_1280w_1706h.jpg"
+     }
+    },
+    {
+     "n": 6,
+     "text": "青菜是我自已种的😁。这汤真的很鲜美。我个人觉得鸭蛋比鸡蛋好吃",
+     "image": {
+      "local": "images/2026-12-08/steps/107679031-6.jpg",
+      "source": "https://i2.chuimg.com/2ac1c69f75584c43a21f3f7975c0d982_1280w_708h.jpg"
+     }
+    }
+   ]
+  }
+ ]
+}
